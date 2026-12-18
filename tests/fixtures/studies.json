@@ -1,0 +1,3267 @@
+{
+ "studies": [
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07613307",
+     "orgStudyIdInfo": {
+      "id": "27746"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "J2A-MC-GZPV",
+       "type": "OTHER",
+       "domain": "Eli Lilly and Company"
+      }
+     ],
+     "organization": {
+      "fullName": "Eli Lilly and Company",
+      "class": "INDUSTRY"
+     },
+     "briefTitle": "A Study of Orforglipron (LY3502970) in Participants With Type 2 Diabetes Who Observe Ramadan Fasting",
+     "officialTitle": "A Phase 3b, Multicenter, Multi-Country, Open-Label, Single-Arm Study to Investigate the Efficacy and Safety of Orforglipron in Adult Participants With Type 2 Diabetes Who Observe Ramadan Fasting (ACHIEVE-RAM)",
+     "acronym": "ACHIEVE-RAM"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-10",
+     "overallStatus": "RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2026-07-15",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2027-05",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2027-05",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2026-05-22",
+     "studyFirstSubmitQcDate": "2026-05-22",
+     "studyFirstPostDateStruct": {
+      "date": "2026-05-29",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-10-07",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-10-08",
+      "type": "ACTUAL"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "The purpose of this study is to test the efficacy and safety of orforglipron in participants with T2D (type 2 diabetes) who participate in fasting during Ramadan. For each participant, the study will last up to 48 weeks with a minimum of 7 in clinic visits and 4 virtual visits."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Diabetes Mellitus, Type 2",
+      "Diabetes Melletus",
+      "Glucose Metabolism Disorders",
+      "Metabolic Disorders",
+      "Nutritional and Metabolic Diseases",
+      "Endocrine System Diseases",
+      "Feeding Behavior",
+      "Behavior",
+      "Fasting",
+      "Glucagon-Like Peptide-1 Receptor",
+      "Glucagon-Like Peptide Receptors",
+      "Receptors, G-Protein-Coupled",
+      "Receptors, Cell Surface",
+      "Membrane Proteins",
+      "Proteins",
+      "Receptors, Peptide"
+     ],
+     "keywords": [
+      "Ramadan",
+      "Fasting"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "designInfo": {
+      "allocation": "NA",
+      "interventionModel": "SINGLE_GROUP",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 130,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Orforglipron",
+       "type": "EXPERIMENTAL",
+       "description": "Administered orally",
+       "interventionNames": [
+        "Drug: Orforglipron"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "Orforglipron",
+       "description": "Administered orally",
+       "armGroupLabels": [
+        "Orforglipron"
+       ],
+       "otherNames": [
+        "LY3502970"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Change from Baseline in Hemoglobin A1C (HbA1c)",
+       "timeFrame": "Baseline, up to 8 Weeks after Start of Ramadan"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "Percentage of Participants with an HbA1c of less than (<) 7 Percent (%) (53 millimeters per mole (mmol/mol))",
+       "timeFrame": "Baseline, Up to 8 Weeks after Start of Ramadan"
+      },
+      {
+       "measure": "Change From Baseline in Fasting Serum Glucose (FSG)",
+       "timeFrame": "Baseline, Up to 8 Weeks after Start of Ramadan"
+      },
+      {
+       "measure": "Percent Change from Baseline in Body Weight",
+       "timeFrame": "Baseline, Up to 8 Weeks after Start of Ramadan"
+      },
+      {
+       "measure": "Change in EuroQol 5-Dimension 5-Level (EQ-5D-5L) Index",
+       "timeFrame": "Baseline, Up to 8 Weeks after Start of Ramadan"
+      },
+      {
+       "measure": "Percent Change in HbA1c",
+       "timeFrame": "4 Weeks Prior to Ramadan, Up to Week 8 after Start of Ramadan]"
+      },
+      {
+       "measure": "Percent Change in Body Weight",
+       "timeFrame": "4 Weeks Prior to Ramadan, Up to Week 8 after Start of Ramadan]"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Have a clinical diagnosis of T2D based on the World Health Organization (WHO) classification or other locally applicable diagnostic standards.\n* Have an HbA1c value of at least 7.0% (53 millimoles per mole (mmol/mol)) to less than 9.5% (91 mmol/mol) at screening.\n* Intend to be compliant with the fast during the Ramadan period.\n* Have had stable body weight self-reported change of 5 kilograms (kg) or lower during the 90 days prior to screening.\n* Have body mass index (BMI) of 25 kilograms per meter square (kg/m2) or higher at screening.\n\nExclusion Criteria:\n\n* Have any form of diabetes other than T2D, including type 1 diabetes (T1D), gestational diabetes, latent autoimmune diabetes, maturity-onset diabetes of the young, and medication-induced diabetes\n* Have a family (first-degree relative) or personal history of medullary thyroid carcinoma or multiple endocrine neoplasia syndrome type 2.\n* Have a history of chronic or acute pancreatitis any time prior to screening\n* Have evidence of a significant, uncontrolled endocrine abnormality, for example, thyrotoxic or adrenal crises, in the opinion of the investigator\n* Have a history of an active or untreated malignancy or are in remission from a clinically significant malignancy for less than 5 years.\n* Have a history of cholecystectomy (surgically removed gallbladder)\n* Have New York Heart Association Functional Classification IV congestive heart-failure.",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "maximumAge": "65 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "facility": "Sarojini Naidu Medical College",
+       "status": "RECRUITING",
+       "city": "Agra",
+       "country": "India"
+      },
+      {
+       "facility": "Osmania General Hospital",
+       "status": "RECRUITING",
+       "city": "Hyderabad",
+       "country": "India"
+      },
+      {
+       "facility": "Brij Medical Centre Pvt. Ltd.",
+       "status": "RECRUITING",
+       "city": "Kanpur",
+       "country": "India"
+      },
+      {
+       "facility": "Apollo Multispeciality Hospitals limited",
+       "status": "RECRUITING",
+       "city": "Kolkata",
+       "country": "India"
+      },
+      {
+       "facility": "KGN Diabetes and Endocrinology Centre",
+       "status": "RECRUITING",
+       "city": "Mumbai",
+       "country": "India"
+      },
+      {
+       "facility": "Mysore Medical College and Research Institute",
+       "status": "RECRUITING",
+       "city": "Mysore",
+       "country": "India"
+      },
+      {
+       "facility": "Supe Heart & Diabetes Hospital & Research Centre",
+       "status": "RECRUITING",
+       "city": "Nashik",
+       "country": "India"
+      },
+      {
+       "facility": "Diabetes Clinic",
+       "status": "RECRUITING",
+       "city": "Nellore",
+       "country": "India"
+      },
+      {
+       "facility": "Visakha Institute of Medical Sciences",
+       "status": "RECRUITING",
+       "city": "Visakhapatna",
+       "country": "India"
+      },
+      {
+       "facility": "King Abdulaziz University for Health Sciences Ministry of National Guard Health Affairs",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Al-Ahsa",
+       "country": "Saudi Arabia"
+      },
+      {
+       "facility": "King Fahad Specialist Hospital",
+       "status": "RECRUITING",
+       "city": "Dammam",
+       "country": "Saudi Arabia"
+      },
+      {
+       "facility": "Imam Abdulrahman Bin Faisal University",
+       "status": "RECRUITING",
+       "city": "Dammam",
+       "country": "Saudi Arabia"
+      },
+      {
+       "facility": "National Guard Health Affairs: King Abdulaziz Medical City",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Jeddah",
+       "country": "Saudi Arabia"
+      },
+      {
+       "facility": "King Abdulaziz University Hospital",
+       "status": "RECRUITING",
+       "city": "Jeddah",
+       "country": "Saudi Arabia"
+      },
+      {
+       "facility": "King Fahad Armed Forces Hospital Jeddah",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Jeddah",
+       "country": "Saudi Arabia"
+      },
+      {
+       "facility": "Dr. Soliman Fakeeh Hospital",
+       "status": "RECRUITING",
+       "city": "Jeddah",
+       "country": "Saudi Arabia"
+      },
+      {
+       "facility": "King Saud University Medical City",
+       "status": "RECRUITING",
+       "city": "Riyadh",
+       "country": "Saudi Arabia"
+      },
+      {
+       "facility": "Dr. Soliman Fakeeh Hospital",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Riyadh",
+       "country": "Saudi Arabia"
+      },
+      {
+       "facility": "Osepdale Fatebenefratelli e Oftalmico",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Riyadh",
+       "country": "Saudi Arabia"
+      },
+      {
+       "facility": "JOSHA Research",
+       "status": "RECRUITING",
+       "city": "Bloemfontein",
+       "country": "South Africa"
+      },
+      {
+       "facility": "TREAD Research",
+       "status": "RECRUITING",
+       "city": "Cape Town",
+       "country": "South Africa"
+      },
+      {
+       "facility": "TASK Central",
+       "status": "RECRUITING",
+       "city": "Cape Town",
+       "country": "South Africa"
+      },
+      {
+       "facility": "Tiervlei Trial Centre",
+       "status": "RECRUITING",
+       "city": "Cape Town",
+       "country": "South Africa"
+      },
+      {
+       "facility": "Synopsis Research",
+       "status": "RECRUITING",
+       "city": "Cape Town",
+       "country": "South Africa"
+      },
+      {
+       "facility": "Synergy Biomed Research Institute (SBRI)",
+       "status": "RECRUITING",
+       "city": "East London",
+       "country": "South Africa"
+      },
+      {
+       "facility": "Aliwal Shoal Medical Centre",
+       "status": "RECRUITING",
+       "city": "eMkhomazi",
+       "country": "South Africa"
+      },
+      {
+       "facility": "Fola Health",
+       "status": "RECRUITING",
+       "city": "Johannesburg",
+       "country": "South Africa"
+      },
+      {
+       "facility": "Trident Clinical",
+       "status": "RECRUITING",
+       "city": "Kimberley",
+       "country": "South Africa"
+      },
+      {
+       "facility": "Ubuntu Clinical Research Krugersdorp",
+       "status": "RECRUITING",
+       "city": "Krugersdorp",
+       "country": "South Africa"
+      },
+      {
+       "facility": "Drs H & V Makan Centre for Diabetes",
+       "status": "RECRUITING",
+       "city": "Lenasia",
+       "country": "South Africa"
+      },
+      {
+       "facility": "Be Part Research (PTY) LTD",
+       "status": "RECRUITING",
+       "city": "Paarl",
+       "country": "South Africa"
+      },
+      {
+       "facility": "Emmed Research",
+       "status": "RECRUITING",
+       "city": "Pretoria",
+       "country": "South Africa"
+      },
+      {
+       "facility": "Dr JM Engelbrecht Trial Site",
+       "status": "RECRUITING",
+       "city": "Somerset West",
+       "country": "South Africa"
+      },
+      {
+       "facility": "Burjeel Medical City",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Abu Dhabi",
+       "country": "United Arab Emirates"
+      },
+      {
+       "facility": "NMC Royal hospital",
+       "status": "RECRUITING",
+       "city": "Abu Dhabi",
+       "country": "United Arab Emirates"
+      },
+      {
+       "facility": "Sheikh Khalifa Medical City",
+       "status": "RECRUITING",
+       "city": "Abu Dhabi",
+       "country": "United Arab Emirates"
+      },
+      {
+       "facility": "NMC Abu Dhabi",
+       "status": "RECRUITING",
+       "city": "Abu Dhabi",
+       "country": "United Arab Emirates"
+      },
+      {
+       "facility": "Tawam Hospital",
+       "status": "RECRUITING",
+       "city": "Al Ain City",
+       "country": "United Arab Emirates"
+      },
+      {
+       "facility": "Emirates Hospital Dubai",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Dubai",
+       "country": "United Arab Emirates"
+      },
+      {
+       "facility": "Dubai Hospital",
+       "status": "RECRUITING",
+       "city": "Dubai",
+       "country": "United Arab Emirates"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07668336",
+     "orgStudyIdInfo": {
+      "id": "18654"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "J2A-MC-GZGY",
+       "type": "OTHER",
+       "domain": "Eli Lilly and Company"
+      },
+      {
+       "id": "2025-524811-35-00",
+       "type": "CTIS"
+      }
+     ],
+     "organization": {
+      "fullName": "Eli Lilly and Company",
+      "class": "INDUSTRY"
+     },
+     "briefTitle": "A Study of Orforglipron (LY3502970) Compared With Dulaglutide in Pediatric Participants With Type 2 Diabetes",
+     "officialTitle": "A Phase 3, Randomized, Open-Label Study to Investigate the Efficacy, Safety, and Pharmacokinetics of Once-Daily Oral Orforglipron Compared With Once-Weekly Dulaglutide in Pediatric Participants 10 to Less Than 18 Years of Age With Type 2 Diabetes",
+     "acronym": "ACHIEVE-PEDS"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-12",
+     "overallStatus": "RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2026-07-08",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2030-03",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2030-03",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2026-06-22",
+     "studyFirstSubmitQcDate": "2026-06-22",
+     "studyFirstPostDateStruct": {
+      "date": "2026-06-25",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-12-02",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-12-03",
+      "type": "ACTUAL"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "This study looks at how well a medicine called orforglipron works compared to another medicine called dulaglutide in pediatric participants aged 10 to less than 18 years with type 2 diabetes. The study will also check how safe these medicines are and how the body processes them.\n\nParticipation in the study will last about 61 weeks."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Diabetes Mellitus, Type 2"
+     ],
+     "keywords": [
+      "Pediatric trial",
+      "GLP-1 receptor agonist",
+      "Oral GLP-1",
+      "Small molecule GLP-1",
+      "Youth-onset type 2 diabetes",
+      "Glycemic control",
+      "Continuous glucose monitoring",
+      "Non-inferior",
+      "Active-controlled"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "designInfo": {
+      "allocation": "RANDOMIZED",
+      "interventionModel": "PARALLEL",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 170,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Orforglipron",
+       "type": "EXPERIMENTAL",
+       "description": "Participants will receive orforglipron orally",
+       "interventionNames": [
+        "Drug: Orforglipron"
+       ]
+      },
+      {
+       "label": "Dulaglutide",
+       "type": "ACTIVE_COMPARATOR",
+       "description": "Participants will receive dulaglutide subcutaneously (SC)",
+       "interventionNames": [
+        "Drug: Dulaglutide"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "Orforglipron",
+       "description": "Administered orally",
+       "armGroupLabels": [
+        "Orforglipron"
+       ],
+       "otherNames": [
+        "LY3502970"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Dulaglutide",
+       "description": "Administered SC",
+       "armGroupLabels": [
+        "Dulaglutide"
+       ],
+       "otherNames": [
+        "LY2189265"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Change from Baseline in Hemoglobin A1c (HbA1c)",
+       "timeFrame": "Baseline, Week 40"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "Change from Baseline in HbA1c",
+       "timeFrame": "Baseline, Week 52"
+      },
+      {
+       "measure": "Percentage of Participants with HbA1c \u22646.5%",
+       "timeFrame": "Week 40"
+      },
+      {
+       "measure": "Percent Change from Baseline in Body Mass Index (BMI)",
+       "timeFrame": "Baseline, Week 40"
+      },
+      {
+       "measure": "Change from Baseline in Glucose Time in Range Between 70 and 180 mg/dL",
+       "timeFrame": "Baseline, during 2 weeks prior to Week 40"
+      },
+      {
+       "measure": "Percent Change from Baseline in Body Weight",
+       "timeFrame": "Baseline, Week 40"
+      },
+      {
+       "measure": "Change from Baseline in Blood Pressure",
+       "timeFrame": "Baseline, Week 40"
+      },
+      {
+       "measure": "Percent Change from Baseline in Total Cholesterol",
+       "timeFrame": "Baseline, Week 40"
+      },
+      {
+       "measure": "Change from Baseline in Waist Circumference",
+       "timeFrame": "Baseline, Week 40"
+      },
+      {
+       "measure": "Change from Baseline in Tanner Staging",
+       "timeFrame": "Baseline, Week 52"
+      },
+      {
+       "measure": "Change from Baseline in Homeostatic Model Assessment of Beta-cell (HOMA2-B)",
+       "timeFrame": "Baseline, Week 40"
+      },
+      {
+       "measure": "Change from Baseline in the EQ-5D-Y-5L",
+       "timeFrame": "Baseline, Week 40"
+      },
+      {
+       "measure": "Number of Participants by Acceptability Response Category",
+       "timeFrame": "Baseline, Week 52"
+      },
+      {
+       "measure": "Pharmacokinetics (PK): Area Under the Concentration Versus Time Curve (AUC) of Orforglipron",
+       "timeFrame": "Predose through Week 30"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Have type 2 diabetes treated with diet and exercise and metformin and/or basal insulin\n* Have HbA1c \\> 6.5% to \u2264 11.0% at screening\n* Have a body weight \u226550 kilograms (kg) (110 pounds) and a body mass index (BMI) of \\>85th percentile\n\nExclusion Criteria:\n\n* Have type 1 diabetes\n* After the type 2 diabetes diagnosis, have a history of diabetic ketoacidosis or hyperosmolar syndrome\n* Have had at least one episode of severe hypoglycemia and/or at least one episode of hypoglycemic unawareness within the last 6 months before screening\n* Have a history of pancreatitis or gallbladder disease\n* Have a personal or family history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia syndrome type 2 (MEN2)\n* Have received treatment with any glucose-lowering agent(s) other than metformin, basal insulin, or (SGLT2) inhibitors within 90 days prior to screening\n* Have been treated with prescription drugs or over-the-counter medications that promote weight loss within 90 days prior to screening",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "10 Years",
+     "maximumAge": "17 Years",
+     "stdAges": [
+      "CHILD"
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "facility": "Sutter Valley Medical Foundation (SVMF) Pediatric Endocrinology",
+       "status": "RECRUITING",
+       "city": "Sacramento",
+       "country": "United States"
+      },
+      {
+       "facility": "Rady Children's Hospital",
+       "status": "NOT_YET_RECRUITING",
+       "city": "San Diego",
+       "country": "United States"
+      },
+      {
+       "facility": "Stamford Therapeutics Consortium",
+       "status": "RECRUITING",
+       "city": "Stamford",
+       "country": "United States"
+      },
+      {
+       "facility": "Children's Healthcare of Atlanta - Center for Advanced Pediatrics (CAP)",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Atlanta",
+       "country": "United States"
+      },
+      {
+       "facility": "CenExel iResearch, LLC",
+       "status": "RECRUITING",
+       "city": "Decatur",
+       "country": "United States"
+      },
+      {
+       "facility": "Medical Research Partners",
+       "status": "RECRUITING",
+       "city": "Ammon",
+       "country": "United States"
+      },
+      {
+       "facility": "Cotton O'Neil Diabetes & Endocrinology",
+       "status": "RECRUITING",
+       "city": "Topeka",
+       "country": "United States"
+      },
+      {
+       "facility": "SUNY Upstate Medical University",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Syracuse",
+       "country": "United States"
+      },
+      {
+       "facility": "Advantage Clinical Trials",
+       "status": "RECRUITING",
+       "city": "The Bronx",
+       "country": "United States"
+      },
+      {
+       "facility": "Central States Research",
+       "status": "RECRUITING",
+       "city": "Tulsa",
+       "country": "United States"
+      },
+      {
+       "facility": "Frontier Clinical Research, LLC",
+       "status": "RECRUITING",
+       "city": "Smithfield",
+       "country": "United States"
+      },
+      {
+       "facility": "Vanderbilt Health One Hundred Oaks",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Nashville",
+       "country": "United States"
+      },
+      {
+       "facility": "Gadolin Research",
+       "status": "RECRUITING",
+       "city": "Beaumont",
+       "country": "United States"
+      },
+      {
+       "facility": "Driscoll Children's Hospital",
+       "status": "RECRUITING",
+       "city": "Corpus Christi",
+       "country": "United States"
+      },
+      {
+       "facility": "Proactive Clinical Research LLC",
+       "status": "RECRUITING",
+       "city": "Edinburg",
+       "country": "United States"
+      },
+      {
+       "facility": "Consano Clinical Research, LLC",
+       "status": "RECRUITING",
+       "city": "Shavano Park",
+       "country": "United States"
+      },
+      {
+       "facility": "Victoria Clinical Research Group",
+       "status": "RECRUITING",
+       "city": "Victoria",
+       "country": "United States"
+      },
+      {
+       "facility": "Cliniques universitaires Saint-Luc",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Brussels",
+       "country": "Belgium"
+      },
+      {
+       "facility": "UZ Gent",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Ghent",
+       "country": "Belgium"
+      },
+      {
+       "facility": "UZ Leuven",
+       "status": "RECRUITING",
+       "city": "Leuven",
+       "country": "Belgium"
+      },
+      {
+       "facility": "Instituto de Pesquisa clinica de Campinas",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Campinas",
+       "country": "Brazil"
+      },
+      {
+       "facility": "Centro de Pesquisa Sao Lucas",
+       "status": "RECRUITING",
+       "city": "Campinas",
+       "country": "Brazil"
+      },
+      {
+       "facility": "Cendi - Endocrinologia e Diabetes",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Goi\u00e2nia",
+       "country": "Brazil"
+      },
+      {
+       "facility": "Instituto M\u00e9deri de Pesquisa e Sa\u00fade",
+       "status": "RECRUITING",
+       "city": "Passo Fundo",
+       "country": "Brazil"
+      },
+      {
+       "facility": "Instituto de Pesquisas Avan\u00e7adas do Rio Grande do Sul (IPARGS)",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Porto Alegre",
+       "country": "Brazil"
+      },
+      {
+       "facility": "Instituto de Pesquisa Clinica",
+       "status": "RECRUITING",
+       "city": "S\u00e3o Paulo",
+       "country": "Brazil"
+      },
+      {
+       "facility": "IBTED - Tecnologia e Educa\u00e7\u00e3o em Diabetes",
+       "status": "NOT_YET_RECRUITING",
+       "city": "S\u00e3o Paulo",
+       "country": "Brazil"
+      },
+      {
+       "facility": "Avron Hospitals",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Ahmedabad",
+       "country": "India"
+      },
+      {
+       "facility": "Gujarat Endocrin Pvt Ltd",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Ahmedabad",
+       "country": "India"
+      },
+      {
+       "facility": "Jawaharlal Nehru Medical College",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Aligarh",
+       "country": "India"
+      },
+      {
+       "facility": "All India Institute of Medical Sciences",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Bhubaneswar",
+       "country": "India"
+      },
+      {
+       "facility": "Endolife Speciality Hospitals",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Guntur",
+       "country": "India"
+      },
+      {
+       "facility": "King Edward Memorial Hospital & Seth Gordhandas Sunderdas Medical College",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Mumbai",
+       "country": "India"
+      },
+      {
+       "facility": "Harmony Health Hub",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Nashik",
+       "country": "India"
+      },
+      {
+       "facility": "All India Institute of Medical Sciences",
+       "status": "NOT_YET_RECRUITING",
+       "city": "New Delhi",
+       "country": "India"
+      },
+      {
+       "facility": "Ospedale Pediatrico Salesi",
+       "status": "RECRUITING",
+       "city": "Ancona",
+       "country": "Italy"
+      },
+      {
+       "facility": "Azienda Ospedaliera Universitaria Meyer IRCCS",
+       "status": "RECRUITING",
+       "city": "Florence",
+       "country": "Italy"
+      },
+      {
+       "facility": "IRCCS Istituto Giannina Gaslini",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Genova",
+       "country": "Italy"
+      },
+      {
+       "facility": "Azienda Ospedaliera Universitaria Di Messina G. Martino",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Messina",
+       "country": "Italy"
+      },
+      {
+       "facility": "Ospedale San Raffaele",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Milan",
+       "country": "Italy"
+      },
+      {
+       "facility": "University of Naples Federico II",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Naples",
+       "country": "Italy"
+      },
+      {
+       "facility": "Azienda Ospedaliera Universitaria Integrata Verona - Ospedale Borgo Trento",
+       "status": "RECRUITING",
+       "city": "Verona",
+       "country": "Italy"
+      },
+      {
+       "facility": "Nihon University Hospital",
+       "status": "RECRUITING",
+       "city": "Chiyoda-ku",
+       "country": "Japan"
+      },
+      {
+       "facility": "Fukuoka Children's Hospital",
+       "status": "RECRUITING",
+       "city": "Fukuoka",
+       "country": "Japan"
+      },
+      {
+       "facility": "Saitama Medical University Hospital",
+       "status": "RECRUITING",
+       "city": "Iruma",
+       "country": "Japan"
+      },
+      {
+       "facility": "Shiga General Hospital",
+       "status": "RECRUITING",
+       "city": "Moriyama",
+       "country": "Japan"
+      },
+      {
+       "facility": "Niigata University Medical & Dental Hospital",
+       "status": "RECRUITING",
+       "city": "Niigata",
+       "country": "Japan"
+      },
+      {
+       "facility": "Osaka City General Hospital",
+       "status": "RECRUITING",
+       "city": "Osaka",
+       "country": "Japan"
+      },
+      {
+       "facility": "Saitama City Hospital",
+       "status": "RECRUITING",
+       "city": "Saitama",
+       "country": "Japan"
+      },
+      {
+       "facility": "Sendai City Hospital - Asutonagamachi",
+       "status": "RECRUITING",
+       "city": "Sendai",
+       "country": "Japan"
+      },
+      {
+       "facility": "Shizuoka Children's Hospital",
+       "status": "RECRUITING",
+       "city": "Shizuoka",
+       "country": "Japan"
+      },
+      {
+       "facility": "Urakami Pediatric Endocrinology and Diabetes Clinic",
+       "status": "RECRUITING",
+       "city": "Tokyo",
+       "country": "Japan"
+      },
+      {
+       "facility": "Juntendo University Urayasu Hospital",
+       "status": "RECRUITING",
+       "city": "Urayasu",
+       "country": "Japan"
+      },
+      {
+       "facility": "Centro de Estudios de Investigacion Metabolicos y Cardiovasculares, S.C.",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Ciudad Madero",
+       "country": "Mexico"
+      },
+      {
+       "facility": "Centro de Investigacion Medica de Occidente, S.C.",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Guadalajara",
+       "country": "Mexico"
+      },
+      {
+       "facility": "UBAM Unidad Biomedica Avanzada Monterrey",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Monterrey",
+       "country": "Mexico"
+      },
+      {
+       "facility": "Cl\u00ednica Garc\u00eda Flores SC",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Monterrey",
+       "country": "Mexico"
+      },
+      {
+       "facility": "Centro de investigaci\u00f3n y control metab\u00f3lico",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Monterrey",
+       "country": "Mexico"
+      },
+      {
+       "facility": "Soon Chun Hyang University Bucheon Hospital",
+       "status": "RECRUITING",
+       "city": "Bucheon-si",
+       "country": "South Korea"
+      },
+      {
+       "facility": "Kyungpook National University Chilgok Hospital",
+       "status": "RECRUITING",
+       "city": "Deagu",
+       "country": "South Korea"
+      },
+      {
+       "facility": "Chungnam national university hospital",
+       "status": "RECRUITING",
+       "city": "Junggu",
+       "country": "South Korea"
+      },
+      {
+       "facility": "Seoul National University Bundang Hospital",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Seongnam",
+       "country": "South Korea"
+      },
+      {
+       "facility": "Seoul National University Hospital",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Seoul",
+       "country": "South Korea"
+      },
+      {
+       "facility": "Hospital Universitari Vall d'Hebron",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Barcelona",
+       "country": "Spain"
+      },
+      {
+       "facility": "H.R.U M\u00e1laga - Hospital General",
+       "status": "RECRUITING",
+       "city": "M\u00e1laga",
+       "country": "Spain"
+      },
+      {
+       "facility": "Hospital Universitario Virgen Del Rocio",
+       "status": "RECRUITING",
+       "city": "Seville",
+       "country": "Spain"
+      },
+      {
+       "facility": "China Medical University Hospital",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Taichung",
+       "country": "Taiwan"
+      },
+      {
+       "facility": "Chang Gung Medical Foundation-Linkou Branch",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Taoyuan",
+       "country": "Taiwan"
+      },
+      {
+       "facility": "Hull Royal Infirmary",
+       "status": "RECRUITING",
+       "city": "Hull",
+       "country": "United Kingdom"
+      },
+      {
+       "facility": "Alder Hey Children's Hospital",
+       "status": "RECRUITING",
+       "city": "Liverpool",
+       "country": "United Kingdom"
+      },
+      {
+       "facility": "Royal London Hospital",
+       "status": "RECRUITING",
+       "city": "London",
+       "country": "United Kingdom"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07664553",
+     "orgStudyIdInfo": {
+      "id": "D7261C00006"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "2025-523935-20-00",
+       "type": "CTIS"
+      }
+     ],
+     "organization": {
+      "fullName": "AstraZeneca",
+      "class": "INDUSTRY"
+     },
+     "briefTitle": "A Phase III Study to Investigate the Efficacy and Safety of Elecoglipron Compared With Placebo in Adults With Type 2 Diabetes Mellitus on Background Insulin",
+     "officialTitle": "A Randomized, Double-blind, Parallel-group Phase III Study to Evaluate the Efficacy, Safety, and Tolerability of Elecoglipron Compared With Placebo in Adults With Type 2 Diabetes Mellitus on Background Insulin (Eluminate-3)",
+     "acronym": "Eluminate-3"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-07",
+     "overallStatus": "RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2026-07-08",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2028-05-23",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2028-05-23",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2026-06-18",
+     "studyFirstSubmitQcDate": "2026-06-18",
+     "studyFirstPostDateStruct": {
+      "date": "2026-06-24",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-08-03",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-08-04",
+      "type": "ACTUAL"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "The purpose of this study is to evaluate the efficacy, safety, and tolerability of elecoglipron compared with placebo in adults with Type 2 Diabetes Mellitus (T2DM), treated with a background insulin and other background glucose-lowering medication(s)"
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type 2 Diabetes Mellitus"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "designInfo": {
+      "allocation": "RANDOMIZED",
+      "interventionModel": "PARALLEL",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "QUADRUPLE",
+       "whoMasked": [
+        "PARTICIPANT",
+        "CARE_PROVIDER",
+        "INVESTIGATOR",
+        "OUTCOMES_ASSESSOR"
+       ]
+      }
+     },
+     "enrollmentInfo": {
+      "count": 600,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Elecoglipron dose level 1",
+       "type": "EXPERIMENTAL",
+       "description": "Participants will receive elecoglipron at dose level 1 administered orally once daily.",
+       "interventionNames": [
+        "Drug: Elecoglipron"
+       ]
+      },
+      {
+       "label": "Elecoglipron dose level 2",
+       "type": "EXPERIMENTAL",
+       "description": "Participants will receive elecoglipron at dose level 2 administered orally once daily.",
+       "interventionNames": [
+        "Drug: Elecoglipron"
+       ]
+      },
+      {
+       "label": "Placebo",
+       "type": "PLACEBO_COMPARATOR",
+       "description": "Participants will receive placebo administered orally once daily.",
+       "interventionNames": [
+        "Drug: Placebo"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "Elecoglipron",
+       "description": "Elecoglipron is administered orally once daily.",
+       "armGroupLabels": [
+        "Elecoglipron dose level 1",
+        "Elecoglipron dose level 2"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Placebo",
+       "description": "Placebo is administered orally once daily.",
+       "armGroupLabels": [
+        "Placebo"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Change from baseline in Hemoglobin A1c (HbA1c)",
+       "description": "Summary statistics",
+       "timeFrame": "Baseline to Week 40"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "Achieved HbA1c < 7% (53 mmol/mol) at Week 40",
+       "timeFrame": "Week 40"
+      },
+      {
+       "measure": "Achieved HbA1c \u2264 6.5% (48 mmol/mol) at Week 40",
+       "timeFrame": "Week 40"
+      },
+      {
+       "measure": "Percent change from baseline to Week 40 in body weight",
+       "timeFrame": "Baseline to Week 40"
+      },
+      {
+       "measure": "Change from baseline to Week 40 in body weight (kg)",
+       "timeFrame": "Baseline to Week 40"
+      },
+      {
+       "measure": "Change from baseline to Week 40 in Systolic blood pressure (SBP)",
+       "timeFrame": "Baseline to Week 40"
+      },
+      {
+       "measure": "Change from baseline to Week 40 in fasting plasma glucose (FPG)",
+       "timeFrame": "Baseline to Week 40"
+      },
+      {
+       "measure": "Achieved HbA1c < 7% (53 mmol/mol) at Week 40 without hypoglycemia (glucose < 54 mg/dL [3.0 mmol/L] or severe hypoglycemia)",
+       "timeFrame": "Baseline to Week 40"
+      },
+      {
+       "measure": "Change from baseline to Week 40 in daily mean 7-point self-monitoring blood glucose (SMBG)",
+       "timeFrame": "Baseline to Week 40"
+      },
+      {
+       "measure": "Change from baseline to Week 40 in diastolic blood pressure (DBP)",
+       "timeFrame": "Baseline to Week 40"
+      },
+      {
+       "measure": "Change from baseline to Week 40 in total daily insulin dose (IU)",
+       "timeFrame": "Baseline to Week 40"
+      },
+      {
+       "measure": "Discontinued insulin by Week 40",
+       "timeFrame": "Baseline to Week 40"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosed with T2DM for at least 90 days prior to screening\n* Stable treatment with background insulin and other background glucose-lowering medication(s)\n* HbA1c value of \u2265 7% to \u2264 10.5%\n* Body mass index (BMI) of \u2265 23 kg/m2 at screening\n* Stable body weight (self-reported or documented) for 90 days prior to screening\n\nExclusion Criteria:\n\n* T1DM, secondary forms of diabetes (including congenital forms), or history of ketoacidosis or hyperosmolar coma\n* Currently receiving or anticipated to receive, therapeutic intervention for diabetic retinopathy and/or macular edema\n* Have had more than one episode of severe hypoglycemia within 180 days prior to screening or has a history of hypoglycemia unawareness or poor recognition of hypoglycemic symptoms\n* Clinically significant condition affecting the upper GI tract or chronic use of any medication that affects gastric motility or gastric emptying\n* History of acute or chronic pancreatitis.\n* Severe congestive heart failure (NYHA IV)\n* History/family history of medullary thyroid cancer or multiple endocrine neoplasia type 2",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Little Rock",
+       "country": "United States"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Sacramento",
+       "country": "United States"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Aurora",
+       "country": "United States"
+      },
+      {
+       "facility": "Research Site",
+       "status": "SUSPENDED",
+       "city": "DeLand",
+       "country": "United States"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Doral",
+       "country": "United States"
+      },
+      {
+       "facility": "Research Site",
+       "status": "RECRUITING",
+       "city": "Ocoee",
+       "country": "United States"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Decatur",
+       "country": "United States"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Potomac",
+       "country": "United States"
+      },
+      {
+       "facility": "Research Site",
+       "status": "SUSPENDED",
+       "city": "Brooklyn",
+       "country": "United States"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Cary",
+       "country": "United States"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Morehead City",
+       "country": "United States"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Myrtle Beach",
+       "country": "United States"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Memphis",
+       "country": "United States"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Houston",
+       "country": "United States"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Round Rock",
+       "country": "United States"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "San Antonio",
+       "country": "United States"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Renton",
+       "country": "United States"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Campbelltown",
+       "country": "Australia"
+      },
+      {
+       "facility": "Research Site",
+       "status": "RECRUITING",
+       "city": "East Toowoomba",
+       "country": "Australia"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Heidelberg Heights",
+       "country": "Australia"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Parkville",
+       "country": "Australia"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "St Leonards",
+       "country": "Australia"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Dupnitsa",
+       "country": "Bulgaria"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Kozloduy",
+       "country": "Bulgaria"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Plovdiv",
+       "country": "Bulgaria"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Sofia",
+       "country": "Bulgaria"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Stara Zagora",
+       "country": "Bulgaria"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Veliko Tarnovo",
+       "country": "Bulgaria"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Yambol",
+       "country": "Bulgaria"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Surrey",
+       "country": "Canada"
+      },
+      {
+       "facility": "Research Site",
+       "status": "RECRUITING",
+       "city": "Vancouver",
+       "country": "Canada"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Brampton",
+       "country": "Canada"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "North York",
+       "country": "Canada"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Sarnia",
+       "country": "Canada"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Scarborough",
+       "country": "Canada"
+      },
+      {
+       "facility": "Research Site",
+       "status": "RECRUITING",
+       "city": "Toronto",
+       "country": "Canada"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Saint-Charles-Borrom\u00e9e",
+       "country": "Canada"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Changsha",
+       "country": "China"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Changsha",
+       "country": "China"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Hefei",
+       "country": "China"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Hefei",
+       "country": "China"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Huai'an",
+       "country": "China"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Langfang",
+       "country": "China"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Liangyugang",
+       "country": "China"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Luoyang",
+       "country": "China"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Nanjing",
+       "country": "China"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Nanyang",
+       "country": "China"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Pinggu",
+       "country": "China"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Pingxiang",
+       "country": "China"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Shijiazhuang",
+       "country": "China"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Tianjin",
+       "country": "China"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Yueyang",
+       "country": "China"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Broumov",
+       "country": "Czechia"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "\u010cesk\u00e9 Bud\u011bjovice",
+       "country": "Czechia"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Ostrava",
+       "country": "Czechia"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Pilsen",
+       "country": "Czechia"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Prague",
+       "country": "Czechia"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Prague",
+       "country": "Czechia"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Prague",
+       "country": "Czechia"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Amberg",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Bad Oeynhausen",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "WITHDRAWN",
+       "city": "Berlin",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "WITHDRAWN",
+       "city": "Bochum",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "WITHDRAWN",
+       "city": "Brandenburg an der Havel",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "WITHDRAWN",
+       "city": "Daaden",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Duisburg",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Eisenach",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Elsterwerda",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Falkensee",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Frankfurt",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "WITHDRAWN",
+       "city": "Fulda",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Gladbeck",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Hamburg",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "WITHDRAWN",
+       "city": "Hannoversch M\u00fcnden",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Magdeburg",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Mannheim",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "M\u00fcnster",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Nittendorf",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Obertshausen",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "WITHDRAWN",
+       "city": "Oldenburg",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "WITHDRAWN",
+       "city": "Pirna",
+       "country": "Germany"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Bangalore",
+       "country": "India"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Belagavi",
+       "country": "India"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Chennai",
+       "country": "India"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Coimbatore",
+       "country": "India"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Guntur",
+       "country": "India"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Hyderabad",
+       "country": "India"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Indore",
+       "country": "India"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Kochi",
+       "country": "India"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Madurai",
+       "country": "India"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Mumbai",
+       "country": "India"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "New Delhi",
+       "country": "India"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Pune",
+       "country": "India"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Asahikawa-shi",
+       "country": "Japan"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Kamakura-shi",
+       "country": "Japan"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Kashiwa-shi",
+       "country": "Japan"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Kobe",
+       "country": "Japan"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Komoro",
+       "country": "Japan"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Kumamoto",
+       "country": "Japan"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Kyoto",
+       "country": "Japan"
+      },
+      {
+       "facility": "Research Site",
+       "status": "RECRUITING",
+       "city": "Miyazaki",
+       "country": "Japan"
+      },
+      {
+       "facility": "Research Site",
+       "status": "RECRUITING",
+       "city": "Naka",
+       "country": "Japan"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Sapporo",
+       "country": "Japan"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Yokohama",
+       "country": "Japan"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Batu Caves",
+       "country": "Malaysia"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Kuala Lumpur",
+       "country": "Malaysia"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Miri",
+       "country": "Malaysia"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Putrajaya",
+       "country": "Malaysia"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Seremban",
+       "country": "Malaysia"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Bialystok",
+       "country": "Poland"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Cz\u0119stochowa",
+       "country": "Poland"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Kielce",
+       "country": "Poland"
+      },
+      {
+       "facility": "Research Site",
+       "status": "WITHDRAWN",
+       "city": "Krakow",
+       "country": "Poland"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Lodz",
+       "country": "Poland"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Poznan",
+       "country": "Poland"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Radom",
+       "country": "Poland"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Warsaw",
+       "country": "Poland"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Warsaw",
+       "country": "Poland"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Bucheon-si",
+       "country": "South Korea"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Gyeonggi-do",
+       "country": "South Korea"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Jongno-gu",
+       "country": "South Korea"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Junggu",
+       "country": "South Korea"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Seoul",
+       "country": "South Korea"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Seoul",
+       "country": "South Korea"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Seoul",
+       "country": "South Korea"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Seoul",
+       "country": "South Korea"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Bangkok",
+       "country": "Thailand"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Bangkok",
+       "country": "Thailand"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Bangkok",
+       "country": "Thailand"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Hat Yai",
+       "country": "Thailand"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Muang",
+       "country": "Thailand"
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Mueang",
+       "country": "Thailand"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT02060916",
+     "orgStudyIdInfo": {
+      "id": "PAZ320-002"
+     },
+     "organization": {
+      "fullName": "Boston Therapeutics",
+      "class": "INDUSTRY"
+     },
+     "briefTitle": "Study to Evaluate the Safety and Efficacy of PAZ320 in Patients With Type 2 Diabetes",
+     "officialTitle": "Study to Evaluate the Safety and Efficacy of PAZ320 When Added to Oral Agents or Insulin in Patients With Type 2 Diabetes Mellitus",
+     "acronym": "PAZ320"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2014-02",
+     "overallStatus": "COMPLETED",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2011-03"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2011-08",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2011-08",
+      "type": "ACTUAL"
+     },
+     "studyFirstSubmitDate": "2013-11-18",
+     "studyFirstSubmitQcDate": "2014-02-11",
+     "studyFirstPostDateStruct": {
+      "date": "2014-02-12",
+      "type": "ESTIMATED"
+     },
+     "lastUpdateSubmitDate": "2014-02-12",
+     "lastUpdatePostDateStruct": {
+      "date": "2014-02-13",
+      "type": "ESTIMATED"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "This study is to evaluate the effect that PAZ320 has on post-prandial glucose excursions measured via continuous glucose monitoring and its adverse effect profile in humans.",
+     "detailedDescription": "In this study, the investigators seek to evaluate the effect that PAZ320 has on post-prandial glucose excursions measured via continuous glucose monitoring and its adverse effect profile in humans. Continuous glucose monitors (CGM) are minimally invasive devices that measure glucose levels in interstitial fluid. A small wire is inserted subcutaneously which transmits the ambient subcutaneous glucose concentration every 5 minutes to a wireless recorder. In usual use, the patient can see these data and graph the previous 1, 3 or 9 hours to identify trends or look back over time (ie over night). In our study, the patient will be blinded to the data so as not to confound results, as it has been noted in another study that patient's blood sugar control was better when they were able to see CGM results and modified their diet. CGM's have been shown to have clinical accuracies of 95.5-98.9% and have been used in clinical trials and found to be safe. Having the patient do a finger-stick glucose intermittently during the time they are wearing the CGM improves accuracy."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type 2 Diabetes Treated With Insulin"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2"
+     ],
+     "designInfo": {
+      "allocation": "NA",
+      "interventionModel": "SINGLE_GROUP",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "SINGLE",
+       "whoMasked": [
+        "PARTICIPANT"
+       ]
+      }
+     },
+     "enrollmentInfo": {
+      "count": 24,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "PAZ320",
+       "type": "EXPERIMENTAL",
+       "description": "Patients will all take part in the control arm of the study and then be crossed over into treatment with PAZ320 at two different dosages.",
+       "interventionNames": [
+        "Drug: PAZ320"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "PAZ320",
+       "description": "Single-center pilot study, open label dose escalation design",
+       "armGroupLabels": [
+        "PAZ320"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "To evaluate the efficacy of the food supplement PAZ320 on post-prandial glucose excursion",
+       "timeFrame": "1 week"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "Number of Subjects with Adverse Events as a Measure of Safety and Tolerability",
+       "timeFrame": "1 week"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female subjects, aged 18-75 years;\n* Subjects diagnosed with Type 2 Diabetes mellitus;\n* Subjects currently on oral agents or insulin;\n* Body mass index 25 to 40 kg/m2;\n* Subjects able to comply with study procedures and sign informed consent\n* A1c less than or equal to 9%\n\nExclusion Criteria:\n\n* Medication (other than diabetes medications or insulin) or dietary supplement known to affect glucose or galactose metabolism\n* Use of acetaminophen-containing products\n* Lactose or galactose intolerance\n* History of eating disorder\n* Food allergy or severe food intolerance\n* Pregnant or lactating female\n* Subjects with diabetes mellitus treated with very high dose of sulfonylureas (glyburide\\>20 mg/day, , glimepiride \\>8 mg per day, and glipizide \\>20 mg per day) \u03b1-glucosidase inhibitors (acarbose ), or meglitinides (repaglinide \\>6 mg per day)), ;\n* Subject with gastrointestinal disease that may interfere with absorption of the investigational products at discretion of investigator, including but are not limited to malabsorption syndromes and gastric ulcer;\n* Subject has received any investigational agent within 30 days prior to the first dose of investigational product",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "maximumAge": "75 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "facility": "Dartmouth-Hitchcock Medical Center",
+       "city": "Jefferson",
+       "country": "United States"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT01452451",
+     "orgStudyIdInfo": {
+      "id": "HM-EXC-202"
+     },
+     "organization": {
+      "fullName": "Hanmi Pharmaceutical Company Limited",
+      "class": "INDUSTRY"
+     },
+     "briefTitle": "Safety, Tolerability, Pharmacokinetics,Pharmacodynamics Study of LAPS-Exendin in Subjects of Type 2 Diabetes Mellitus",
+     "officialTitle": "A Double-Masked, Randomized, Placebo-Controlled, Multiple Ascending Dose Phase 2 Study to Determine the Tolerability, Pharmacokinetics, and Pharmacodynamics of the GLP 1 Agonist HM11260C in Adult Subjects With Type 2 Diabetes Mellitus on Stable Metformin Monotherapy"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2016-08",
+     "overallStatus": "COMPLETED",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2011-12"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2013-06",
+      "type": "ACTUAL"
+     },
+     "studyFirstSubmitDate": "2011-10-04",
+     "studyFirstSubmitQcDate": "2011-10-13",
+     "studyFirstPostDateStruct": {
+      "date": "2011-10-14",
+      "type": "ESTIMATED"
+     },
+     "dispFirstSubmitDate": "2016-08-08",
+     "dispFirstSubmitQcDate": "2016-08-08",
+     "dispFirstPostDateStruct": {
+      "date": "2016-08-09",
+      "type": "ESTIMATED"
+     },
+     "lastUpdateSubmitDate": "2016-08-08",
+     "lastUpdatePostDateStruct": {
+      "date": "2016-08-09",
+      "type": "ESTIMATED"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "The purpose of this study is to investigate the safety and tolerability of repeated doses of HM11260C when given different regimens in subjects with type 2 diabetes mellitus (T2DM) on stable metformin monotherapy."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Diabetes Mellitus"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2"
+     ],
+     "designInfo": {
+      "allocation": "RANDOMIZED",
+      "interventionModel": "PARALLEL",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "TRIPLE",
+       "whoMasked": [
+        "PARTICIPANT",
+        "CARE_PROVIDER",
+        "INVESTIGATOR"
+       ]
+      }
+     },
+     "enrollmentInfo": {
+      "count": 72,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Placebo",
+       "type": "PLACEBO_COMPARATOR",
+       "description": "Placebo",
+       "interventionNames": [
+        "Drug: Placebo"
+       ]
+      },
+      {
+       "label": "HM11260C",
+       "type": "ACTIVE_COMPARATOR",
+       "description": "HM11260C",
+       "interventionNames": [
+        "Drug: HM11260C"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "HM11260C",
+       "description": "1, 2, and 4 mg for 8 weekly subcutaneous injections for cohorts W1, W2 and W3. 8, 12 and 16 mg for 3 monthly subcutaneous injections for cohorts M1, M2 and M3",
+       "armGroupLabels": [
+        "HM11260C"
+       ],
+       "otherNames": [
+        "LAPS-Exendin4"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Placebo",
+       "description": "Placebo for 8 weekly subcutaneous injections for cohorts W1, W2 and W3. Placebo for 3 monthly subcutaneous injections for for cohorts M1, M2 and M3",
+       "armGroupLabels": [
+        "Placebo"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Number of subjects with adverse events as a measure of safety and tolerability",
+       "description": "Number of subjects with adverse events as a measure of safety and tolerability when given different regimens to subjects in T2DM with metformin monotherapy",
+       "timeFrame": "Up to 106 days"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "The pharmacokinetics in repeat-dose",
+       "description": "* Before dosing on the first dosing day (Day 1)\n* After the first dose: 8, 24, 48, 72, 96, 120, and 144 hours after dosing\n* Trough samples (ie, immediately before dosing) will be taken prior to dosing on Days 8, 22, 36, 57, 71, and 85\n* After the last dose (thirteenth dose) at 8, 24, 48, 72, 96, 120, and 144 hours after dosing and 7, 10, 14, 21, 28, and 35 days after dosing to define the elimination period of HM11260C",
+       "timeFrame": "Day 1 up to Day 92"
+      },
+      {
+       "measure": "The pharmacodynamics in repeat-dose",
+       "description": "HbA1c, glycosylated albumin, fructosamine, insulin, and fasting glucose: For all cohorts: screening; Day -1; before dosing on Days 29, 57, and 85; and at follow-up.",
+       "timeFrame": "Up to 106 days"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Is male or female and 18 to 65 years of age, inclusive, at screening\n* Has a history of T2DM and a stable dose of metformin\n* Has HbA1c levels at screening between 7% and 10%\n\nExclusion Criteria:\n\n* Is pregnant or lactating\n* Has type 1 diabetes\n* Has a significant change in body weight in the 3 months before screening\n* Has a fasting plasma glucose level greater than 240 mg/dL (13.3 mmol/L) at screening\n* Has an estimated glomerular filtration rate rate \\<75 mL/min/1.73 m2 or has \u226575 mL/min/1.73 m2 \\<estimated glomerular filtration rate \\<90 mL/min/1.73 m2 with a urine albumin to urine creatinine ratio \\>30 mg/g.\n* Has alanine aminotransferase or aspartate aminotransferase values \\>2.0 \u00d7 upper limit of normal or total bilirubin \\>1.5 \u00d7 upper limit of normal unless the subject has a known history of Gilbert's syndrome\n* Has fasting serum triglycerides \\>400 mg/dL (\\>4.52 mmol/L) or \\>250 mg/dL (\\>2.85 mmol/L) if not on stable lipid-lowering therapy for at least 4 weeks prior to screening, or has calcitonin \u226550 ng/L. Subjects with a history of Fredrickson's Type I, IV or V hyperlipidemia will be excluded.\n* Has any history of GI intolerance, chronic diarrhea, inflammatory bowel disease, partial bypass or gastric banding\n* Has any acute illness within 5 days before first study drug administration\n* Has elevated amylase, ongoing cholelithiasis, cholecystitis at screening, or history of pancreatitis\n* Is a heavy tobacco user(more than 10 cigarettes a day)\n* Is a heavy alcohol user\n* Has a positive screen for drugs of abuse",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "maximumAge": "65 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "city": "Ohio City",
+       "country": "United States"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07669467",
+     "orgStudyIdInfo": {
+      "id": "EBCT003"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "NatureCeuticals Sdn Bhd",
+       "type": "OTHER_GRANT",
+       "domain": "NatureCeuticals Sdn Bhd"
+      }
+     ],
+     "organization": {
+      "fullName": "Natureceuticals Sdn Bhd",
+      "class": "INDUSTRY"
+     },
+     "briefTitle": "Nuvastatic\u00ae Phase III Trial for Fatigue in Triple-Negative Breast Cancer",
+     "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled, Multicenter, Phase III Study to Evaluate the Efficacy and Safety of Nuvastatic\u00ae 300 mg Capsules in Reducing Chemotherapy-Induced Fatigue in Patients With Metastatic Triple-Negative Breast Cancer Receiving Standard Chemotherapy",
+     "acronym": "NuvastaticTM"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-06",
+     "overallStatus": "RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2025-10-01",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2026-10-30",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2026-10-30",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2026-01-07",
+     "studyFirstSubmitQcDate": "2026-06-22",
+     "studyFirstPostDateStruct": {
+      "date": "2026-06-25",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-08-23",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-08-25",
+      "type": "ACTUAL"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "The goal of this clinical trial is to evaluate whether Nuvastatic 300 mg capsules can reduce cancer-related fatigue in adult patients with colon cancer undergoing first-line chemotherapy.\n\nThe main questions it aims to answer are:\n\n* Does Nuvastatic 300 mg capsules significantly reduce cancer-related fatigue compared to placebo?\n* Is Nuvastatic 300 mg capsules safe and well tolerated in this patient population?\n\nResearchers will compare Nuvastatic 300 mg capsules vs placebo to see if Nuvastatic 300 capsule improves fatigue scores and maintains an acceptable safety profile.\n\nParticipants will:\n\n* Receive Nuvastatic 300 mg capsules or placebo capsules (3 times per day) for 3 cycles of 20 days each (total \\~60 treatment days).\n* Continue their standard first-line chemotherapy regimen.\n* Provide blood sample assessments at Screening and End of Treatment.\n* Complete patient diaries and fatigue assessments as per protocol."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Fatigue Related to Cancer Treatment",
+      "Breast Cancer"
+     ],
+     "keywords": [
+      "Nuvastatic",
+      "Breast Cancer",
+      "Cancer related fatigue",
+      "Randomized double blind placebo controlled trail",
+      "First-Line Chemotherapy"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "designInfo": {
+      "allocation": "RANDOMIZED",
+      "interventionModel": "PARALLEL",
+      "interventionModelDescription": "Randomized, Double-blind, Placebo-controlled, Parallel-group study",
+      "primaryPurpose": "SUPPORTIVE_CARE",
+      "maskingInfo": {
+       "masking": "DOUBLE",
+       "maskingDescription": "Details of the investigational product (Nuvastatic or placebo) are concealed from both the study investigators and the trial participants. Each enrolled subject receives a randomization code allocated sequentially through IWRS.",
+       "whoMasked": [
+        "PARTICIPANT",
+        "INVESTIGATOR"
+       ]
+      }
+     },
+     "enrollmentInfo": {
+      "count": 250,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Placebo",
+       "type": "PLACEBO_COMPARATOR",
+       "description": "Placebo capsule",
+       "interventionNames": [
+        "Drug: Placebo"
+       ]
+      },
+      {
+       "label": "Nuvastatic 300",
+       "type": "EXPERIMENTAL",
+       "description": "Nuvastatic\u2122 300 capsule",
+       "interventionNames": [
+        "Drug: Nuvastatic 300"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "Nuvastatic 300",
+       "description": "300mg capsule, (3 capsules X 3 times a day)",
+       "armGroupLabels": [
+        "Nuvastatic 300"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Placebo",
+       "description": "300mg capsule, (3 capsules X 3 times a day)",
+       "armGroupLabels": [
+        "Placebo"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Reduction in cancer-related fatigue in breast cancer patients undergoing first-line chemotherapy, assessed after treatment with Nuvastatic versus placebo.",
+       "description": "The primary outcome measure is the intra-individual changes in the Brief Fatigue Inventory (BFI) fatigue scale.",
+       "timeFrame": "From Screening to EOT (about 6 months)"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "Overall QoL and functional improvement",
+       "description": "The secondary outcome measure is the overall QoL improvement using the medical outcome scale Short Form-36 (SF-36).",
+       "timeFrame": "at baseline and at end of the study (about 6 months)"
+      },
+      {
+       "measure": "Overall QoL and functional improvement",
+       "description": "The secondary outcome measure is the overall QoL improvement using the ECOG scores that will be compared at baseline and at end of the study.",
+       "timeFrame": "At baseline and at end of the study (about 6 months)"
+      },
+      {
+       "measure": "Reduction in cancer-related fatigue in breast cancer patients undergoing first-line chemotherapy, assessed after treatment with Nuvastatic versus placebo.",
+       "description": "The primary outcome measure is the intra-individual changes in the Visual Analogue Fatigue Scale (VAFS).",
+       "timeFrame": "From Screening to EOT (about 6 months)"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Female patients aged \u2265 18 years and \u2264 65 years who are willing to voluntarily provide consent for participation in the study.\n* Patients with confirmed triple negative metastatic breast cancer who are planned or scheduled to receive standard chemotherapy treatment for at least 4 to 6 cycles respectively.\n* Patients must have a confirmed diagnosis of triple negative metastatic breast cancer as per standard guidelines.\n* Patients must have at least one tumour lesion with \u2265 1cm in one dimension that is radiographically apparent on computed tomography (CT) or magnetic resonance imaging (MRI).\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0-2 at screening.\n* The patient has stable haemoglobin (\u2265 9 g/dL) throughout the screening.\n* Life expectancy \u2265 6 months, as per the investigator's judgment.\n* Patients with co-morbidities or medical conditions including Type 2 diabetes mellitus (DM) and hypertension who are deemed stable by the investigator can be included in the study.\n* At screening, patients with stable fatigue, newly developed fatigue, or worsening fatigue scores as assessed by the Brief Fatigue Inventory (BFI) should be included.\n\nExclusion Criteria:\n\n* Patients who have any untreated reversible medical condition which may cause fatigue (e.g. major metabolic or electrolyte disturbance, active infection, endocrine abnormalities) as per the investigator's clinical judgment.\n* Patients with an inability to understand local language(s) for scales used for evaluations i.e. VAFS, BFI AND SF-36.\n* Patients who have received concurrent stimulant medication (e.g. dextroamphetamine or methylphenidate) during the screening period or any medication which may interfere with the study drug.\n* Patients with any delay in chemotherapy treatment such that the screening period extends beyond 21 days.\n* Patients with known central nervous system (CNS) involvement.\n* Patients with any serious, uncontrolled, non-malignant medical or psychiatric disorder, or any other medical condition which in the opinion of the investigator, may affect the patient's safety or study participation and conduct.\n* Female patients who are pregnant or breastfeeding.\n* Patients with known hepatitis C virus, hepatitis B virus, HIV infection.\n* Patients who have nausea and vomiting or any gastrointestinal disorder that is severe enough to interfere with study drug absorption in the opinion of the investigator.\n* Patients with uncontrolled pain, who in the opinion of the investigator are not eligible for the study.\n* Patients with known hypersensitivity or intolerance of rosmarinic acid, caffeic acid, and other related phenolic compounds as well as excipients in the Nuvastatic\u00ae 300 mg or placebo treatment.\n* Patients with planned therapy or treatment with another investigational agent.\n* Previous exposure to any investigational agent within 4 weeks prior to screening, or planned administration of an investigational agent, other than as specified by this protocol, during the study period.",
+     "healthyVolunteers": false,
+     "sex": "FEMALE",
+     "minimumAge": "18 Years",
+     "maximumAge": "65 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "facility": "Omega Hospital Chinna Gadhili",
+       "status": "RECRUITING",
+       "city": "Visakhapatnam",
+       "country": "India"
+      },
+      {
+       "facility": "K R Hospital",
+       "status": "ACTIVE_NOT_RECRUITING",
+       "city": "Mysore",
+       "country": "India"
+      },
+      {
+       "facility": "Jeevanjyoti Cancer Hospital",
+       "status": "ACTIVE_NOT_RECRUITING",
+       "city": "Jalgaon",
+       "country": "India"
+      },
+      {
+       "facility": "Sangavi Multispeciality Hospital Pvt. Ltd,",
+       "status": "RECRUITING",
+       "city": "Pune",
+       "country": "India"
+      },
+      {
+       "facility": "Erode Cancer Care Centre",
+       "status": "RECRUITING",
+       "city": "Erode",
+       "country": "India"
+      },
+      {
+       "facility": "International Oncology Cancer Tower 1",
+       "status": "ACTIVE_NOT_RECRUITING",
+       "city": "Kanpur",
+       "country": "India"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06926543",
+     "orgStudyIdInfo": {
+      "id": "4131"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "CTRI/2023/06/054280",
+       "type": "REGISTRY",
+       "domain": "Clinical Trials Registry - India (ICMR-NIMS)"
+      }
+     ],
+     "organization": {
+      "fullName": "Tata Memorial Centre",
+      "class": "OTHER"
+     },
+     "briefTitle": "Postoperative Radiotherapy in Breast Cancer- Concurrent or Sequential With Chemotherapy",
+     "officialTitle": "Phase III Randomized Controlled Trial of Sequential Chemotherapy and Radiotherapy Versus Concurrent Chemoradiotherapy in Adjuvant Treatment of Breast Cancer (CONCERT)",
+     "acronym": "CONCERT"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2025-04",
+     "overallStatus": "RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2024-05-14",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2031-05",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2031-05",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2025-02-14",
+     "studyFirstSubmitQcDate": "2025-04-07",
+     "studyFirstPostDateStruct": {
+      "date": "2025-04-13",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2025-04-07",
+     "lastUpdatePostDateStruct": {
+      "date": "2025-04-13",
+      "type": "ACTUAL"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "This clinical research aims to determine if concurrent chemotherapy and radiation therapy is more effective than sequential chemotherapy and radiation therapy for patients with stage IIB-III breast cancer. It seeks to answer the following key questions:\n\n1. When compared to sequential treatment, does concurrent chemoradiotherapy increase disease-free survival?\n2. What effects does concurrent treatment have on post-operative look, quality of life, and side effects including arm swelling (lymphoedema)?\n3. What are each treatment approach's financial costs?\n\nResearchers will compare the following to groups:\n\nArm A: Participants in the sequential treatment group will first undergo chemotherapy and then radiation.\n\nand Arm B: Participants in the concurrent treatment group will undergo radiation therapy while undergoing chemotherapy.\n\nParticipants are going to:\n\n1. Get the usual chemotherapy (taxanes and/or anthracyclines).\n2. Receive radiation therapy for three to four weeks.\n3. Have follow-up visits every 6months for 5years to check for cancer recurrence, side effects, and quality of life."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Invasive Breast Cancer",
+      "Stage III Breast Cancer",
+      "Stage IIB Breast Cancer"
+     ],
+     "keywords": [
+      "Invasive breast cancer",
+      "Chemoradiation",
+      "Sequential",
+      "Concurrent",
+      "adjuvant therapy"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "designInfo": {
+      "allocation": "RANDOMIZED",
+      "interventionModel": "PARALLEL",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 858,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Arm A: Standard Arm",
+       "type": "ACTIVE_COMPARATOR",
+       "description": "Participants randomized to arm A arm will receive sequential chemotherapy and radiotherapy",
+       "interventionNames": [
+        "Drug: Chemoradiation"
+       ]
+      },
+      {
+       "label": "Arm B: Experimental arm",
+       "type": "EXPERIMENTAL",
+       "description": "Participants randomized to arm B will receive concurrent chemotherapy and radiotherapy",
+       "interventionNames": [
+        "Drug: Chemoradiation"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "Chemoradiation",
+       "description": "This intervention will consist of getting chemotherapy followed by radiotherapy, i.e, in a sequential manner",
+       "armGroupLabels": [
+        "Arm A: Standard Arm"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Chemoradiation",
+       "description": "This intervention will consist of getting chemotherapy and radiotherapy at the same time, i.e, in a concurrent manner.",
+       "armGroupLabels": [
+        "Arm B: Experimental arm"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Study the 3-year Disease Free Survival.",
+       "timeFrame": "From enrollment to 3 years after treatment at six months intervals."
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "Impact of concurrent regimen on patient's Quality of life using the EORTC QLQ 30 and BR 23 and EQ5D5L questionnaire.",
+       "timeFrame": "From enrollment at pre-raditherapy, post-radiotherapy completion and on follow up at 12-monthly interval up to 3 years."
+      },
+      {
+       "measure": "Subjective and objective assessment of cosmesis in breast-conserving surgery patients, utilizing the Harvard scale and the BCCT core photographic evaluation, respectively.",
+       "description": "All patients who undergo breast conservation surgery will be eligible for this sub-study in which we intend to collect frontal breast photographs for objective assessment of breast cosmesis.",
+       "timeFrame": "From enrollment at pre-raditherapy, post-radiotherapy completion and on follow up at 12-monthly interval up to 3 years."
+      },
+      {
+       "measure": "The difference in direct and indirect cost of treatment in the two arms will be assessed using the FACT-COST.",
+       "description": "As patients in the intervention arm will complete their treatment at least 6-8 weeks before the patients in the standard arm, it will have huge impact on the expenditure that the patient bears for staying, food as well as transport to the hospital. Hence, we would like to collect data pertaining to patient's daily expenditure during their adjuvant treatment.",
+       "timeFrame": "From enrollment at start of adjuvant chemotherapy, pre-radiotherapy and at post radiotherapy treatment."
+      },
+      {
+       "measure": "To assess the rate of lymphedema in the two arms of the trial using subjective and objective methods",
+       "description": "As the breast cancer treatment increases the risk of swelling in the upper limb, we would like to assess for the same. This will help us to diagnose lymphedema at an early stage and will be able to treat it more effectively.",
+       "timeFrame": "From enrollment at pre-radiotherapy, post-radiotherapy completion and annually thereafter till 3 years"
+      },
+      {
+       "measure": "Overall survival (OS)outcome assessment in the two arms.",
+       "timeFrame": "From enrollment to 5 years after treatment at 6 months intervals"
+      },
+      {
+       "measure": "Breast Cancer Specific Survival (BCSS) will be assessed with regular follow-ups.",
+       "timeFrame": "From enrollment to 5 years after treatment at 6 months intervals"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n1. Pathologically confirmed invasive breast cancer\n2. Stage IIB-III invasive breast cancer (AJCC 8th edition)\n3. Patients planned for adjuvant chemotherapy and adjuvant radiotherapy\n4. Patients fit to receive adjuvant chemotherapy and radiotherapy\n5. Age \\> 18 years\n\nExclusion Criteria:\n\n1. Hypersensitivity to taxanes\n2. Patients receiving entire chemotherapy prior to surgery (neoadjuvant setting)\n3. Unable or unwilling for regular follow up\n4. Bilateral tumour needed RT to both sides\n5. Patients planned for RT to oligometastatic sites\n6. Unfavourable anatomical factors potentially leading to higher radiotherapy dose to heart and/or lungs (Exceeding the protocol specific mandatory dose constraints).\n7. Pregnant patient",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "facility": "Homi Bhabha Cancer Hospital & Research Centre",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Vishkhapatnam",
+       "country": "India"
+      },
+      {
+       "facility": "Tata Memorial Centre",
+       "status": "RECRUITING",
+       "city": "Mumbai",
+       "country": "India"
+      },
+      {
+       "facility": "Homi Bhabha Cancer Hospital and Research Centre",
+       "status": "NOT_YET_RECRUITING",
+       "city": "New Chandigarh",
+       "country": "India"
+      },
+      {
+       "facility": "Homi Bhabha Cancer Hospital, Sangrur",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Sangrur",
+       "country": "India"
+      },
+      {
+       "facility": "Mahamana Pandit Madan Mohan Malviya Cancer Centre",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Varanasi",
+       "country": "India"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT05033756",
+     "orgStudyIdInfo": {
+      "id": "IFG-05-2019"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "AGO-B-051",
+       "type": "OTHER",
+       "domain": "AGO Study Group"
+      },
+      {
+       "id": "2020-001940-25",
+       "type": "EUDRACT_NUMBER"
+      }
+     ],
+     "organization": {
+      "fullName": "Institut fuer Frauengesundheit",
+      "class": "OTHER"
+     },
+     "briefTitle": "Comprehensive Analysis of Predictors of the Treatment With Pembrolizumab and Olaparib in Patients With Unresectable or Metastatic HER2 Negative Breast Cancer and a Deleterious Germline Mutation or a Homologous Recombination Deficiency (COMPRENDO",
+     "officialTitle": "A Phase II Open-Label Study for the Comprehensive Analysis of Predictors of the Treatment With Pembrolizumab and Olaparib in Patients With Unresectable or Metastatic HER2 Negative Breast Cancer and a Deleterious Germline Mutation in BRCA1/2, ATM, BARD1, CHEK2, FANCC, PALB2, RAD51C, RAD51D, SLX4, XRCC2 or a Homologous Recombination Deficiency",
+     "acronym": "COMPRENDO"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2024-05",
+     "overallStatus": "ACTIVE_NOT_RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2022-07-30",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2025-01",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2026-02",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2021-04-03",
+     "studyFirstSubmitQcDate": "2021-08-30",
+     "studyFirstPostDateStruct": {
+      "date": "2021-09-05",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2024-05-06",
+     "lastUpdatePostDateStruct": {
+      "date": "2024-05-07",
+      "type": "ACTUAL"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "This study will examine the combination of pembrolizumab and olaparib in three populations.\n\n* Cohort 1: aBC patients with a germline mutation in BRCA1 or BRCA2,\n* cohort 2: aBC patients with a germline mutation in one of the moderate penetrance homologous repair genes (ATM, BARD1, CHEK2, FANCC, PALB2, RAD51C, RAD51D, SLX4, XRCC2), and\n* cohort 3: aBC patients with a HRD as assessed by whole genome sequencing.",
+     "detailedDescription": "This is a multicenter, prospective, phase II, one-arm, three-cohort, open-label study of pembrolizumab in combination with olaparib in patients with advanced HER2 negative breast cancer who have either\n\n* a deleterious germline mutation in BRCA1/2 irrespective of tumor HRD status (Cohort 1),\n* or a deleterious germline mutation in ATM, BARD1, CHEK2, FANCC, PALB2, RAD51C, RAD51D, SLX4, XRCC2 irrespective of tumor HRD status (Cohort 2),\n* or a centrally confirmed high tumor HRD status, but no deleterious germline mutation in BRCA1/2, ATM, BARD1, CHEK2, FANCC, PALB2, RAD51C, RAD51D, SLX4, XRCC2 (Cohort 3). HRD assessment needs to be performed on a tumor biopsy not more than 12 months before study entry.\n\nAll eligible participants according to the definition of cohorts 1-3 will receive pembrolizumab i.v. 200 mg q3w in combination with olaparib tablets 300 mg twice daily (total dose 600 mg per day).\n\nStudy medication will be withdrawn/ended in case of onset of unacceptable toxicities, progression, withdrawal of consent, death, or end of study, whichever occurs first. Safety follow-up is planned for 90 days after the last application of study medication. Participants will be followed for survival for a maximum of 18 months after therapy start."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Malignant Neoplasm of Breast",
+      "Breast Cancer"
+     ],
+     "keywords": [
+      "Germline mutation",
+      "Homologous Recombination Deficiency"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2"
+     ],
+     "designInfo": {
+      "allocation": "NA",
+      "interventionModel": "SINGLE_GROUP",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 11,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Pembrolizumab / Olaparib",
+       "type": "EXPERIMENTAL",
+       "description": "All eligible participants according to the definition of cohorts 1-3 will receive pembrolizumab i.v. 200 mg q3w in combination with olaparib tablets 300 mg twice daily (total dose 600 mg per day).",
+       "interventionNames": [
+        "Drug: Pembrolizumab Injection [Keytruda]",
+        "Drug: Olaparib Oral Tablet [Lynparza]"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "Pembrolizumab Injection [Keytruda]",
+       "description": "The planned dose of pembrolizumab for this study is 200 mg every 3 weeks (Q3W). Based on the totality of data generated in the Keytruda development program, 200 mg Q3W is the appropriate dose of pembrolizumab for adults across all indications and regardless of tumor type.",
+       "armGroupLabels": [
+        "Pembrolizumab / Olaparib"
+       ],
+       "otherNames": [
+        "Keytruda"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Olaparib Oral Tablet [Lynparza]",
+       "description": "All patients will receive olaparib treatment as an addition to pembrolizumab. The dose of olaparib used in this study is 300 mg twice daily (total daily dose of 600 mg) which is the currently approved dose.",
+       "armGroupLabels": [
+        "Pembrolizumab / Olaparib"
+       ],
+       "otherNames": [
+        "Lynparza"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Efficacy of the combination of pembrolizumab and olaparib via overall response rate",
+       "description": "Overall response rate (ORR) is defined as the number of participants with a confirmed best response of complete response (CR) or partial response (PR) per RECIST v1.1.",
+       "timeFrame": "baseline up to 27 weeks"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "duration of response (DOR) time",
+       "description": "DOR is defined as the time between the date of first response (CR or PR) to the date of first tumor progression per RECIST v1.1.",
+       "timeFrame": "between the date of first response to the date of first tumor progression for up to 18 months after therapy start"
+      },
+      {
+       "measure": "progression free survival (PFS) time",
+       "description": "PFS is defined as the time between the date of study entry and the first date of progression or death due to any cause, whichever occurs first",
+       "timeFrame": "between the date of study entry and the first date of progression or death for up to 18 months after therapy start"
+      },
+      {
+       "measure": "overall survival (OS) time",
+       "description": "OS is defined as the time between the date of study entry and the date of death due to any cause",
+       "timeFrame": "between the date of study entry and the date of death for up to 18 months after therapy start"
+      },
+      {
+       "measure": "safety and tolerability of pembrolizumab in combination with olaparib",
+       "description": "Incidence of adverse events (AEs) and serious adverse events (SAEs), incidence of deaths, and incidence of abnormalities in the laboratory diagnostics",
+       "timeFrame": "study start until 90 days post last dose"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n1. The participant must provide written informed consent.\n2. Male/Female participants must be \u226518 years of age at the day of signing informed consent and must be willing to comply with the study specific procedures.\n3. Histologically confirmed metastatic or advanced, unresectable HER2 negative (0, 1+ by IHC or ISH amplified \\< 2.0) breast cancer which is not eligible for curative treatment.\n4. Cohort 1: Germline mutation in BRCA1 or BRCA2 that is predicted to be deleterious (known or predicted to be detrimental/lead to loss of function) irrespective of HRD status.\n5. Cohort 2: Germline mutation in ATM, BARD1, CHEK2, FANCC, PALB2, RAD51C, RAD51D, SLX4, XRCC2 that is predicted to be deleterious (known or predicted to be detrimental/lead to loss of function) irrespective of HRD status.\n6. Cohort 3: High HRD status and no germline mutation in one of the above mentioned genes of cohort 1 or cohort 2.\n7. Cohort 3: Availability of FFPE tumor material for further validation of HRD status (bridging tests).\n8. Cohorts 2 and 3: Patients must have been treated with first line chemotherapy, if this chemotherapy is standard of care in this therapy situation.\n9. Prior platinum in the (neo)adjuvant setting is allowed as long as 12 months from last dose to study entry have elapsed.\n10. Participants with ER/PR positive breast cancer must have exhausted previous combination therapy of CDK4/6 inhibitors with endocrine treatment.\n11. Measurable disease based on RECIST v1.1.\n12. Provision of a recently obtained (within 12 months before study inclusion) core or excisional biopsy of a tumor lesion. Note: If submitting unstained cut slides, newly cut slides should be submitted to the testing laboratory within 14 days from the date slides are cut.\n13. ECOG performance status 0-1.\n14. Female participants must have a negative urine or serum pregnancy test within 72 h prior to first dose of trial treatment, no breastfeeding.\n15. Female participants of childbearing potential must agree to use sufficient methods of contraception as outlined in section 12.3.2 Contraception Requirements during treatment plus an additional 120 days after the last dose of study medication.\n16. Male participants must agree to use sufficient methods of contraception as outlined in section 12.3.2 Contraception Requirements during treatment plus an additional 120 days after the last dose of study medication.\n17. Adequate organ function defined as:\n\n    * Absolute neutrophile count \u22651500/\u00b5L\n    * Platelets \u2265100 000/\u00b5L\n    * Hemoglobin \u226510.0 g/dL or \u22656.2 mmol/L\n    * Gesch\u00e4tzte Kreatinin-Clearance \u226551 mL/min berechnet mit der Cockcroft-Gault-Gleichung oder basierend auf dem 24-Stunden-Sammelurin\n    * Total bilirubin \u22641.5 \u00d7ULN OR direct bilirubin \u2264ULN for participants with total bilirubin levels \\>1.5 \u00d7 ULN\n    * AST (SGOT) and ALT (SGPT) \u22642.5 \u00d7 ULN (\u22645 \u00d7 ULN for participants with liver metastases)\n    * International normalized ratio (INR) OR prothrombin time (PT) \u22641.5 \u00d7 ULN unless participant is receiving anticoagulant therapy as long as PT or aPTT is within therapeutic range of intended use of anticoagulants\n\nExclusion Criteria:\n\n1. Has histologically confirmed HER2 positive (3+ by IHC or ISH amplified \u2265 2.0) breast cancer.\n2. Cohorts 1 and 2: germline mutations in BRCA1, BRCA2, ATM, BARD1, CHEK2, FANCC, PALB2, RAD51C, RAD51D, SLX4, XRCC2 that are considered to be non-detrimental (e.g., \"variants of uncertain/unknown clinical significance\" or \"benign polymorphism\" etc.).\n3. Cohort 3: no high tumor HRD.\n4. Rapidly progressive disease which requires combination chemotherapy.\n5. Current participation in another investigational trial within 4 weeks prior to the first dose of trial treatment\n6. Known hypersensitivity to pembrolizumab or olaparib or any of its excipients.\n7. Prior systemic anti-cancer therapy within 4 weeks prior to allocation or no recovery from all AEs due to previous therapies to \u2264 grade 1, excluding alopecia and \u2264 grade 2 peripheral neuropathy.\n8. Prior treatment with a checkpoint inhibitor or a PARP inhibitor.\n9. No complete recovery from prior surgery or radiotherapy. Starting study treatment is allowed not before 2 weeks after major surgery.\n10. Prior malignancy unless curatively treated and disease-free for less than 3 years prior to study entry. Within this timeframe, prior adequately treated non-melanoma skin cancer, transitional cell carcinoma, carcinoma in situ of the prostate, of the cervix, of the breast or in situ or stage I grade 1 endometrial cancer is eligible.\n11. Uncontrolled brain metastases (Participants with previously treated brain metastases may participate provided they are radiologically stable, i.e. without evidence of progression for at least 4 weeks (note that the assessment of the brain metastases should be performed during study screening for this purpose), clinically stable and without requirement of steroid treatment for at least 14 days prior to first dose of study treatment).\n12. Live vaccination within 30 days prior to study entry.\n13. Has active autoimmune disease that has required systemic treatment in the past 2 years (i.e. with use of disease modifying agents, corticosteroids or immunosuppressive drugs). Replacement therapy (e.g., thyroxine, insulin, or physiologic corticosteroid replacement therapy for adrenal or pituitary insufficiency, etc.) is not considered a form of systemic treatment.\n14. Has an active infection requiring systemic therapy.\n15. Has a history of (non-infectious) pneumonitis that required steroids or has current pneumonitis.\n16. Known history of the following infections:\n\n    * Human Immunodeficiency Virus (HIV).\n    * Acute or chronic Hepatitis B or Hepatitis C\n    * Active Tuberculosis\n17. Resting ECG indicating uncontrolled, potentially reversible cardiac conditions, as judged by the investigator (e.g., unstable ischemia, uncontrolled symptomatic arrhythmia, congestive heart failure, QTcF prolongation \\>500 ms, electrolyte disturbances, etc.), or patients with congenital long QT syndrome.\n18. Patients with myelodysplastic syndrome (MDS) or acute myeloid leukaemia (AML) or with features suggestive of MDS/AML.\n19. Preexisting use of known strong CYP3A inhibitors (e.g. itraconazole, telithromycin, clarithromycin, protease inhibitors boosted with ritonavir or cobicistat, indinavir, saquinavir, nelfinavir, boceprevir, telaprevir) or moderate CYP3A inhibitors (e.g. ciprofloxacin, erythromycin, diltiazem, fluconazole, verapamil). The required washout period prior to starting trial treatment is 2 weeks.\n20. Preexisting use of known strong (e.g. phenobarbital, enzalutamide, phenytoin, rifampicin, rifabutin, rifapentine, carbamazepine, nevirapine and St John's Wort ) or moderate CYP3A inducers (e.g. bosentan, efavirenz, modafinil). The required washout period prior to starting trial treatment is 5 weeks for enzalutamide or phenobarbital and 3 weeks for other agents.\n21. Previous allogenic bone marrow transplant or double umbilical cord blood transplantation (dUCBT).\n22. Poor medical risk due to a serious, uncontrolled medical disorder, non-malignant systemic disease or active, uncontrolled infection; any condition that interferes with pembrolizumab or olaparib treatment.\n23. Unability to swallow or gastrointestinal disorders with reduced absorption of olaparib.\n24. Psychiatric or substance abuse disorders.\n25. A woman of childbearing potential who has a positive urine pregnancy test within 72 hours prior to inclusion. If the urine test is positive or cannot be confirmed as negative, a serum pregnancy test will be required.\n26. Participants being pregnant or breastfeeding, or expecting to conceive or father children within the projected duration of the study, starting with the screening visit through 120 days after the last dose of trial treatment.\n27. Any other condition in opinion of the investigator that would interfere with applied systemic treatment or other trial procedures",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "facility": "Department of Gynecology, T\u00fcbingen University Hospital",
+       "city": "T\u00fcbingen",
+       "country": "Germany"
+      },
+      {
+       "facility": "University Hospital Ulm",
+       "city": "Ulm",
+       "country": "Germany"
+      },
+      {
+       "facility": "Department of Gynecology and Obstetrics, Erlangen University Hospital",
+       "city": "Erlangen",
+       "country": "Germany"
+      },
+      {
+       "facility": "Marienhospital Bottrop",
+       "city": "Bottrop",
+       "country": "Germany"
+      },
+      {
+       "facility": "University Hospital D\u00fcsseldorf",
+       "city": "D\u00fcsseldorf",
+       "country": "Germany"
+      },
+      {
+       "facility": "Helios-Klinikum Berlin-Buch",
+       "city": "Berlin",
+       "country": "Germany"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT03503331",
+     "orgStudyIdInfo": {
+      "id": "IRB-300001005"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "1P30AG086401-01",
+       "type": "NIH",
+       "link": "https://reporter.nih.gov/quickSearch/1P30AG086401-01"
+      }
+     ],
+     "organization": {
+      "fullName": "University of Alabama at Birmingham",
+      "class": "OTHER"
+     },
+     "briefTitle": "UAB Alzheimer's Disease Center Core Cohort - Imaging Substudy",
+     "officialTitle": "UAB Alzheimer's Disease Center Core Cohort - Imaging Substudy",
+     "acronym": "PiB ADC"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-08",
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2018-04-20",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2028-10",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2028-10",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2018-02-26",
+     "studyFirstSubmitQcDate": "2018-04-18",
+     "studyFirstPostDateStruct": {
+      "date": "2018-04-19",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-08-10",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-08-12",
+      "type": "ACTUAL"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "The primary objective of this study is to measure the concentration and the regional brain distribution of pathologic amyloid deposition using the PET tracer \\[C-11\\]PiB in participants in the UAB Alzheimer's Disease Center cohort. Assessment of interactions between race and vascular risk factors, brain amyloid levels measured with \\[C-11\\]PiB-PET, and cognitive status will be the primary outcome of this imaging study.",
+     "detailedDescription": "The primary objective of this study is to measure the concentration and the regional brain distribution of pathologic amyloid deposition using the PET tracer \\[C-11\\]PiB in participants in the UAB-ADC cohort. The amount and distribution of \\[C-11\\]PiB in the brain will be correlated to demographic, clinical, genetic, and biospecimen data acquired through the separate ongoing UAB-ADC study. Assessment of interactions between race and vascular risk factors, brain amyloid levels measured with \\[C-11\\]PiB-PET, and cognitive status will be the primary outcome of this imaging study. As a secondary aim, the investigators will assess the ability of the early flow frames from \\[C-11\\]PiB-PET and brain volumetric measurements with MRI to serve as a marker of neuronal injury and to predict cognitive status in conjunction with the amyloid-PET results."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Alzheimer Disease"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2"
+     ],
+     "designInfo": {
+      "allocation": "NA",
+      "interventionModel": "SINGLE_GROUP",
+      "interventionModelDescription": "Brain amyloid PET levels will be measured with the PET tracer \\[C-11\\]PiB in all study participants.",
+      "primaryPurpose": "DIAGNOSTIC",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 160,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "[C-11]PiB-PET/MRI",
+       "type": "EXPERIMENTAL",
+       "description": "All participants in this study will undergo an amyloid-PET imaging using the tracer \\[C-11\\]PiB with a simultaneous PET/MRI system. The \\[C-11\\]PiB dosage is 300-670 MBq (8 - 18 mCi) given intravenously, and the PET/MRI imaging time is approximately 60 min.",
+       "interventionNames": [
+        "Drug: [C-11]PiB-PET/MRI"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "[C-11]PiB-PET/MRI",
+       "description": "All study participants will undergo brain imaging with \\[C-11\\]PiB-PET/MRI. \\[C-11\\]PiB is a PET imaging agent used primarily to measure the amount of abnormal protein (called beta-amyloid) in the brain. The investigator will also use this tracer to evaluate regional cerebral blood flow.",
+       "armGroupLabels": [
+        "[C-11]PiB-PET/MRI"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Measurement of pathological beta-amyloid in the brain",
+       "description": "The amount of pathological beta-amyloid in the brains of study participants will be measured with \\[C-11\\]PiB-PET/MRI using standardized uptake value ratios (SUVRs) derived from the PET images.",
+       "timeFrame": "5 years"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n\\- 1. Enrollment in the UAB-ADC study under a separate IRB-approved research protocol (IRB-300000169).\n\n2\\. Negative urine or serum B-hCG test within 2 days of \\[C-11\\]PiB administration in women of child bearing potential. Women who are post-menopausal with at least 1 year since last menses or documented surgical sterilization will not require pregnancy testing.\n\nExclusion Criteria:\n\n1. Meets any exclusion criteria for the UAB-ADC study (IRB-300000169).\n2. Inability or contraindication for undergoing MRI and/or PET imaging\n3. Inability to participate in the imaging studies due to severity of dementia",
+     "healthyVolunteers": true,
+     "sex": "ALL",
+     "minimumAge": "50 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "facility": "University of Alabama at Birmingham Medical Center",
+       "status": "RECRUITING",
+       "city": "Birmingham",
+       "country": "United States"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT02740634",
+     "orgStudyIdInfo": {
+      "id": "15-008682"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "R01AG050603",
+       "type": "NIH",
+       "link": "https://reporter.nih.gov/quickSearch/R01AG050603"
+      }
+     ],
+     "organization": {
+      "fullName": "Mayo Clinic",
+      "class": "OTHER"
+     },
+     "briefTitle": "Molecular and Structural Imaging in Alzheimer's Disease: A Longitudinal Study",
+     "officialTitle": "Molecular and Structural Imaging in Alzheimer's Disease: A Longitudinal Study"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-07",
+     "overallStatus": "RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2016-05"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2027-03",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2027-03",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2016-04-07",
+     "studyFirstSubmitQcDate": "2016-04-14",
+     "studyFirstPostDateStruct": {
+      "date": "2016-04-15",
+      "type": "ESTIMATED"
+     },
+     "lastUpdateSubmitDate": "2026-07-16",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-07-17",
+      "type": "ACTUAL"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "This is a neuroimaging study designed to learn more about amyloid and tau burden in the brain of patients with typical and atypical Alzheimer's Disease and how burden may change over a one year period."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Atypical Alzheimer's Disease",
+      "Logopenic Progressive Aphasia (LPA)",
+      "Posterior Cortical Atrophy (PCA)",
+      "Alzheimer Disease",
+      "Alzheimer Disease, Early Onset",
+      "Amnestic Disorder",
+      "Amnestic Symptoms",
+      "Amnestic Mild Cognitive Disorder"
+     ],
+     "keywords": [
+      "PCA",
+      "LPA",
+      "AD",
+      "Amnestic AD"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "NA"
+     ],
+     "designInfo": {
+      "allocation": "NON_RANDOMIZED",
+      "interventionModel": "SINGLE_GROUP",
+      "primaryPurpose": "DIAGNOSTIC",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 60,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Tau PET Scan, F-18 AV 1451",
+       "type": "EXPERIMENTAL",
+       "description": "All subjects will receive two Tau PET scans during this study.",
+       "interventionNames": [
+        "Drug: F-18 AV 1451",
+        "Drug: C-11 PiB"
+       ]
+      },
+      {
+       "label": "PiB PET Scan, C-11 PiB",
+       "type": "EXPERIMENTAL",
+       "description": "All subjects will receive two PiB PET scans during this study.",
+       "interventionNames": [
+        "Drug: F-18 AV 1451",
+        "Drug: C-11 PiB"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "F-18 AV 1451",
+       "description": "Tau binding agent",
+       "armGroupLabels": [
+        "PiB PET Scan, C-11 PiB",
+        "Tau PET Scan, F-18 AV 1451"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "C-11 PiB",
+       "description": "Amyloid binding agent",
+       "armGroupLabels": [
+        "PiB PET Scan, C-11 PiB",
+        "Tau PET Scan, F-18 AV 1451"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Amount of Amyloid protein in the brain of patients with Logopenic Aphasia (LPA) or Posterior Cortical Atrophy (PCA).",
+       "timeFrame": "5 years"
+      },
+      {
+       "measure": "Amount of Tau protein in the brain of patients with Logopenic Aphasia (LPA) or Posterior Cortical Atrophy (PCA).",
+       "timeFrame": "5 years"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "Rates of change in amyloid-PET burden over time.",
+       "timeFrame": "baseline, 1 year"
+      },
+      {
+       "measure": "Rates of change in tau-PET burden over time.",
+       "timeFrame": "baseline, 1 year"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Over the age of 21\n* Must have an informant who will be able to provide independent evaluation of functioning\n* English is primary language\n* All subjects must have insidious onset, report progression of their symptoms, and meet current clinical diagnostic criteria for typical amnestic AD or an atypical AD syndrome such as Logopenic Aphasia (LPA) or Posterior Cortical Atrophy (PCA).\n* All subjects with Logopenic Aphasia (LPA) must present with early and dominant impairments in language\n* All subjects with typical amnestic AD must have relative preservation of episodic memory compared to impairment in the non-episodic memory domain\n\nExclusion Criteria:\n\n* If you have had a stroke or tumor that could explain your symptoms\n* Subjects that present with early episodic memory impairment or meet clinical criteria for mild cognitive impairment will not be recruited into the study\n* Subjects that meet specific criteria for another neurodegenerative disorder, including behavioral variant frontotemporal dementia, semantic dementia, primary progressive apraxia of speech, probable corticobasal syndrome, or progressive supranuclear palsy, will be excluded\n* Subjects will be excluded if they have poor vision (20/400)\n* Women that are pregnant or post-partum and breast-feeding will be excluded\n* Subjects will be excluded from the study if they are unable to undergo the tau-PET scan due to a prolonged QT interval on ECG, or if they have any of the following genetic conditions which can increase the chance of cancer: Cowden disease, Lynch syndrome, hypogammaglobulinemia, Wiskott-Aldrich syndrome, and Down's syndrome\n* Subjects will also be excluded if MRI is contraindicated (metal in head, cardiac pace maker, e.t.c.), if there is severe claustrophobia, if there are conditions that may confound brain imaging studies (e.g. structural abnormalities, including subdural hematoma or intracranial neoplasm), or if they are medically unstable or are on medications that might affect brain structure or metabolism,(e.g. chemotherapy)",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "21 Years",
+     "maximumAge": "80 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "facility": "Mayo Clinic",
+       "status": "RECRUITING",
+       "city": "Rochester",
+       "country": "United States"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
