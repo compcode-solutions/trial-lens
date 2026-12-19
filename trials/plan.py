@@ -18,7 +18,7 @@ _ALIASES = {
     "usa": "United States", "u.s.a.": "United States", "u.s.": "United States", "united states of america": "United States",
     "america": "United States", "uk": "United Kingdom", "u.k.": "United Kingdom", "britain": "United Kingdom",
     "great britain": "United Kingdom", "england": "United Kingdom", "korea": "South Korea", "uae": "United Arab Emirates",
-    "czech republic": "Czechia", "turkey": "Turkey (Türkiye)",
+    "czech republic": "Czechia", "turkey": "Turkey (Türkiye)", "türkiye": "Turkey (Türkiye)",
 }
 _ROMAN = {"1": "1", "i": "1", "2": "2", "ii": "2", "3": "3", "iii": "3", "4": "4", "iv": "4"}
 _PHASE = re.compile(r"\bphases?\s*((?:[1-4]|iv|i{1,3})(?:\s*(?:/|,|-|and|or|&)\s*(?:phase\s*)?(?:[1-4]|iv|i{1,3}))*)\b", re.I)
@@ -44,12 +44,13 @@ def plan(question: str, known_countries: list[str]) -> Filters:
         found = [_ROMAN[x.lower()] for x in re.findall(r"[1-4]|iv|i{1,3}", re.sub(r"phase|and|or", " ", m.group(1), flags=re.I), re.I)]
         if "-" in m.group(1) and len(found) == 2 and found[0] < found[1]:
             found = [str(n) for n in range(int(found[0]), int(found[1]) + 1)]
-        phases += [f"PHASE{n}" for n in found]
+        early = re.search(r"\bearly\s+$", question[: m.start()], re.I) and found[0] == "1"
+        phases += [f"PHASE{n}" for n in found[1 if early else 0 :]] + (["EARLY_PHASE1"] if early else [])
     status = next((value for pattern, value in _STATUS if re.search(rf"\b(?:{pattern})\b", question, re.I)), None)
     names = {c.lower(): c for c in known_countries} | {a: c for a, c in _ALIASES.items() if c in known_countries}
     country = None
     for name in sorted(names, key=len, reverse=True):
-        if re.search(rf"(?<!\w){re.escape(name)}(?!\w)", question, re.I):
+        if re.search(rf"(?<!\w)(?<!new ){re.escape(name)}(?!\w)", question, re.I):
             country = names[name]
             break
     if country is None and "United States" in known_countries and re.search(r"\b(?:in|across|within)\s+(?:the\s+)?US\b", question):

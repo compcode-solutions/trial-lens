@@ -22,6 +22,9 @@ Rules:
 
 _CITE = re.compile(r"\[\s*(NCT\d{8}(?:\s*[,;]\s*NCT\d{8})*)\s*\]", re.I)
 _ID = re.compile(r"NCT\d{8}", re.I)
+# A full stop that does not end a sentence. Splitting "drug A vs. Placebo [NCT…]" there would show half a claim.
+_ABBR = "".join(rf"(?<!\b(?i:{a}))" for a in (r"vs\.", r"e\.g\.", r"i\.e\.", r"dr\.", r"no\.", r"st\.", r"ca\.", r"approx\.", r"u\.s\.", r"u\.k\."))
+_END = re.compile(rf"(?<=[.!?\]]){_ABBR}\s+(?=[A-Z\[\"“])")
 
 
 @dataclass(frozen=True)
@@ -41,7 +44,7 @@ def split_sentences(text: str) -> list[str]:
         line = re.sub(r"^\s*(?:[-*•]|\d{1,2}[.)])\s+", "", line).strip()
         if not line:
             continue
-        for part in re.split(r"(?<=[.!?\]])\s+(?=[A-Z\[\"“])", line):
+        for part in _END.split(line):
             if out and _CITE.sub("", part).strip(" .,;") == "":
                 out[-1] = f"{out[-1]} {part}"  # a citation alone belongs to the sentence before it
             else:

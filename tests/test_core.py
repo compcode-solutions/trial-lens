@@ -12,7 +12,7 @@ from trials.normalise import chunks, normalise, split_text
 from trials.plan import Filters, plan
 from trials.retrieve import EmbedderMismatch, Store
 
-COUNTRIES = ["Germany", "India", "Niger", "Nigeria", "South Korea", "United Kingdom", "United States"]
+COUNTRIES = ["Germany", "India", "Mexico", "Niger", "Nigeria", "South Korea", "United Kingdom", "United States"]
 INDIA_OPEN = "NCT07613307"  # recruiting, with recruiting sites in India
 INDIA_NOT_YET = {"NCT07668336", "NCT07664553"}  # recruiting overall, but no site in India has opened
 
@@ -55,6 +55,9 @@ def test_split_text_loses_nothing_and_keeps_the_limit():
     ("studies in the US that are completed", Filters((), "COMPLETED", "United States")),
     ("who can join nct07613307?", Filters(nct_ids=("NCT07613307",))),
     ("trials in Atlantis", Filters()),
+    ("early phase 1 trials", Filters(("EARLY_PHASE1",))),
+    ("trials in New Mexico", Filters()),
+    ("trials in Mexico", Filters(country="Mexico")),
 ])
 def test_plan(q, want):
     assert plan(q, COUNTRIES) == want
@@ -131,6 +134,11 @@ def test_uncited_and_invented_sentences_are_dropped():
 
 def test_sentence_split_keeps_citation_with_its_claim():
     assert split_sentences("A is open. [NCT00000001] [NCT00000002]\n1. B is closed [NCT00000003].") == ["A is open. [NCT00000001] [NCT00000002]", "B is closed [NCT00000003]."]
+
+
+def test_an_abbreviation_does_not_cut_a_claim_in_half():
+    s = "It compares drug A vs. Placebo in adults, e.g. Women over 60 in the U.S. And runs approx. two years [NCT00000001]."
+    assert keep_cited(s, {"NCT00000001"}) == ([s], ["NCT00000001"], 0)
 
 
 def test_model_saying_not_covered(store):
