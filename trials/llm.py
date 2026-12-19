@@ -39,6 +39,27 @@ class OpenAICompatible:
         return r.json()["choices"][0]["message"]["content"] or ""
 
 
+class AnthropicMessages:
+    """Anthropic's own message format: the second provider behind the same interface."""
+
+    def __init__(self, base_url: str, api_key: str, model: str, client: httpx.Client | None = None, max_tokens: int = 1024):
+        self._url, self._model, self._max = base_url.rstrip("/") + "/v1/messages", model, max_tokens
+        self._headers = {"x-api-key": api_key, "anthropic-version": "2023-06-01"}
+        self._http = client or httpx.Client(timeout=60)
+
+    def complete(self, system: str, user: str) -> str:
+        r = self._http.post(self._url, headers=self._headers, json={
+            "model": self._model, "max_tokens": self._max, "system": system, "messages": [{"role": "user", "content": user}],
+        })
+        r.raise_for_status()
+        return "".join(b.get("text", "") for b in r.json()["content"] if b.get("type") == "text")
+
+
+def count_tokens(text: str) -> int:
+    """About four characters a token. An estimate for the trace, not a bill."""
+    return (len(text) + 3) // 4
+
+
 class OpenAICompatibleEmbedder:
     def __init__(self, base_url: str, api_key: str, model: str, dim: int, min_score: float, client: httpx.Client | None = None):
         self._url, self.name, self.dim, self.min_score = base_url.rstrip("/") + "/embeddings", model, dim, min_score
@@ -81,9 +102,17 @@ class HashEmbedder:
         return [x / norm for x in v] if norm else [1.0 / math.sqrt(self.dim)] * self.dim
 
 
+PROVIDERS = {"openai": OpenAICompatible, "anthropic": AnthropicMessages}
+
+
 def llm_from_env() -> LLMClient | None:
     url, key, model = (os.environ.get(k) for k in ("LLM_BASE_URL", "LLM_API_KEY", "LLM_MODEL"))
-    return OpenAICompatible(url, key, model) if url and key and model else None
+    if not (url and key and model):
+        return None
+    kind = os.environ.get("LLM_PROVIDER", "openai")
+    if kind not in PROVIDERS:
+        raise ValueError(f"LLM_PROVIDER must be one of: {', '.join(PROVIDERS)}")
+    return PROVIDERS[kind](url, key, model)
 
 
 def embedder_from_env() -> Embedder:

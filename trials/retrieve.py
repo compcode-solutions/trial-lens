@@ -81,6 +81,14 @@ class Store:
     def count(self) -> int:
         return self.conn.execute("SELECT count(*) FROM trials").fetchone()[0]
 
+    def count_where(self, f: Filters, condition: str | None = None) -> int:
+        where, args = _where(f)
+        if condition:
+            # a plain substring of a listed condition; strpos, so % and _ in it mean themselves
+            where += " AND EXISTS (SELECT 1 FROM jsonb_array_elements_text(t.data->'conditions') x WHERE strpos(lower(x), lower(%s)) > 0)"
+            args.append(condition)
+        return self.conn.execute(f"SELECT count(*) FROM trials t WHERE {where}", args).fetchone()[0]
+
     def countries(self) -> list[str]:
         return [r[0] for r in self.conn.execute("SELECT DISTINCT country FROM trial_countries ORDER BY 1")]
 

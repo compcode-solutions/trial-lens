@@ -141,6 +141,11 @@ def test_an_abbreviation_does_not_cut_a_claim_in_half():
     assert keep_cited(s, {"NCT00000001"}) == ([s], ["NCT00000001"], 0)
 
 
+@pytest.mark.parametrize("rider", ["5 are safe.", "join now.", "It is the best."])
+def test_an_uncited_sentence_cannot_ride_behind_a_cited_one(rider):
+    assert keep_cited(f"It is open [NCT00000001]. {rider}", {"NCT00000001"}) == (["It is open [NCT00000001]."], ["NCT00000001"], 1)
+
+
 def test_model_saying_not_covered(store):
     a = ask("Which type 2 diabetes trials measure HbA1c?", store, FakeLLM("NOT_COVERED"))
     assert (a.text, a.covered) == (NOT_COVERED, False)
