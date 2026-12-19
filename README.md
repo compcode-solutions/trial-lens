@@ -34,6 +34,16 @@ python -m trials.ingest data/raw/*/*.json
 uvicorn trials.api:app
 ```
 
+## Web UI (`web/`)
+
+Next.js (App Router, TypeScript): ask box, filter chips, plain-text cited answers, agent trace panel, and `/evals` (reads `evals/last.json`).
+
+```bash
+cd web && npm install && npm run dev
+```
+
+Set `NEXT_PUBLIC_API_URL` to the FastAPI origin (see `web/.env.example`).
+
 | Setting | Meaning |
 |---|---|
 | `LLM_BASE_URL`, `LLM_API_KEY`, `LLM_MODEL` | any endpoint that speaks the OpenAI chat format; without them `/ask` answers 503 |
