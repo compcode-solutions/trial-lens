@@ -72,6 +72,43 @@ The browser calls this site only; Next passes `/api/ask` and `/api/agent` on to 
 | `LLM_PROVIDER` | `openai` (default) or `anthropic` (Anthropic's own format; base URL without `/v1`) |
 | `EMBED_BASE_URL`, `EMBED_API_KEY`, `EMBED_MODEL`, `EMBED_DIM`, `EMBED_MIN_SCORE` | the embedding model; without them a word-hashing stand-in is used, which matches words, not meaning |
 
+## How this would run on AWS, and why (`infra/aws/`, never applied)
+
+A design written as Terraform. CI checks its format and validates it against the provider's schema; that does not prove it would deploy. No AWS account was used.
+
+```
+person -> CloudFront (HTTPS) -> load balancer -> web (Fargate) -> api (Fargate) -> Postgres + pgvector (RDS)
+                                                                        |-> language model, through the NAT gateway
+raw records: S3      keys: Secrets Manager      logs: CloudWatch, 30 days
+```
+
+- **One database, not a vector service.** Filters must run before the vectors are compared, and Postgres does both in one query. A separate vector store would earn its place at millions of chunks, not at a few thousand trials.
+- **Fargate, not Lambda.** An agent answer waits on up to six model calls; a container that waits is simpler than a function billed while it waits. At a handful of questions a day Lambda would be cheaper.
+- **Only CloudFront and the load balancer face the internet.** Web, API and database have no public address, and each accepts connections only from the one before it.
+- **The model key is never in code or state:** Terraform makes an empty secret and a person fills it. The database password is in the state, so the state must be guarded like a secret.
+- **Scaling:** each service goes from one copy to four at 60 % CPU. The first real limit is the model's rate, not the CPU.
+
+**Cost at 1,000 questions a day: about US$125 a month before the model**, from AWS's public price list for Mumbai, read on 19 December 2026 (730 hours, no tax, no free tier):
+
+| Part | US$ a month |
+|---|---|
+| NAT gateway | 41 |
+| Database, db.t4g.small, 20 GB, one zone | 33 |
+| Load balancer, with one capacity unit | 23 |
+| Two Fargate services, ARM, 0.75 vCPU and 1.5 GB together | 16 |
+| Three public IPv4 addresses | 11 |
+| Two secrets | 1 |
+
+CloudFront, S3, logs and traffic are left out: small at this size, not measured. The model is left out because none has been measured yet. These are fixed costs: ten questions a day cost the same. The NAT gateway is the first saving, a third of the bill: for a demo, the services could sit in public subnets behind the same rules.
+
+**What changes for a pharma client or patient data**
+
+- `production = true`: a standby database in a second zone, two copies of each service, deletion protection.
+- HTTPS inside too: today CloudFront talks to the load balancer over plain HTTP, which is fine for public records and not for patient data.
+- The model is reached over a private link under a signed data agreement, or runs in the client's own account. No record leaves the network otherwise.
+- An audit row for every answer that cannot be changed: who asked, which records and versions were used, the model, the words shown. Validation documents for a GxP setting are work of their own, not a switch.
+- Sign-in, roles and a request limit. The public demo has none of them in this design.
+
 ## Limits
 
 - A citation shows which record a sentence points to. It does not prove that the sentence reads the record correctly; the evals measure the record, not yet the reading.

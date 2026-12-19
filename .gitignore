@@ -386,3 +386,7 @@ vite.config.ts.timestamp-*
 .nx/workspace-data
 .nx/migrate-runs
 
+# Terraform
+.terraform/
+*.tfstate*
+*.tfvars

@@ -30,3 +30,17 @@ jobs:
           git fetch --depth=1 origin main
           git show origin/main:evals/last.json > /tmp/main.json || true  # no file on main yet: no baseline
           python evals/run.py --check --baseline /tmp/main.json
+
+  aws-design:
+    # Checks the code against the provider's schema. No credentials, no plan, no apply.
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run: { working-directory: infra/aws }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with: { terraform_version: "1.9.8" }
+      - run: terraform fmt -check -diff
+      - run: terraform init -backend=false -input=false
+      - run: terraform validate
