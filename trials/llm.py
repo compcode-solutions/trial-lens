@@ -82,9 +82,9 @@ _STOP = set("a an and any are as at be by do does for from how i in into is it i
 
 class HashEmbedder:
     """Word hashing, no network: for tests and for running the app without an embedding key. It matches
-    shared words, not meaning, so the live demo should use a real embedding model."""
+    shared words, not meaning, so on its own it never makes a record relevant: the word match in retrieve.py does."""
 
-    name, dim, min_score = "hash-words-v1", 512, 0.12
+    name, dim, min_score = "hash-words-v1", 512, 2.0
 
     def embed(self, texts: list[str]) -> list[list[float]]:
         return [self._one(t) for t in texts]
