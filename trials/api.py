@@ -1,4 +1,4 @@
-"""HTTP: POST /ask and GET /health. Run: uvicorn trials.api:app"""
+"""HTTP: POST /ask, POST /agent and GET /health. Run: uvicorn trials.api:app"""
 from __future__ import annotations
 
 import logging
@@ -11,6 +11,7 @@ import psycopg
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field, field_validator
 
+from .agent import run
 from .answer import ask
 from .llm import Embedder, LLMClient, embedder_from_env, llm_from_env
 from .retrieve import Store
@@ -47,17 +48,23 @@ def create_app(database_url: str | None = None, llm: LLMClient | None = None, em
         with psycopg.connect(url, autocommit=True) as conn:
             return {"ok": True, "trials": Store(conn, vectors).count(), "embedder": vectors.name, "model_ready": model is not None}
 
-    @app.post("/ask")
-    def ask_route(q: Question) -> dict:
+    def answered(work) -> dict:
         if model is None:
             raise HTTPException(503, "No language model is set up on this server.")
         try:
             with psycopg.connect(url, autocommit=True) as conn:
-                a = ask(q.question, Store(conn, vectors), model)
+                return asdict(work(Store(conn, vectors), model))
         except (httpx.HTTPError, KeyError, ValueError) as err:
             log.warning("model call failed: %s", type(err).__name__)  # the message can hold the endpoint's address
             raise HTTPException(502, "The language model did not answer. Try again in a minute.") from None
-        return asdict(a)
+
+    @app.post("/ask")
+    def ask_route(q: Question) -> dict:
+        return answered(lambda store, llm: ask(q.question, store, llm))
+
+    @app.post("/agent")
+    def agent_route(q: Question) -> dict:
+        return answered(lambda store, llm: run(q.question, store, llm))
 
     return app
 

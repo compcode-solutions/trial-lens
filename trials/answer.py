@@ -5,6 +5,7 @@ import json
 import re
 from dataclasses import dataclass, field
 
+from .guard import REFUSAL, asks_advice
 from .llm import LLMClient
 from .plan import Filters, plan
 from .retrieve import Hit, Store
@@ -23,8 +24,9 @@ Rules:
 _CITE = re.compile(r"\[\s*(NCT\d{8}(?:\s*[,;]\s*NCT\d{8})*)\s*\]", re.I)
 _ID = re.compile(r"NCT\d{8}", re.I)
 # A full stop that does not end a sentence. Splitting "drug A vs. Placebo [NCT…]" there would show half a claim.
+# After "[NCT…]." a new sentence starts whatever its first letter is: else an uncited "5 are safe." rides along.
 _ABBR = "".join(rf"(?<!\b(?i:{a}))" for a in (r"vs\.", r"e\.g\.", r"i\.e\.", r"dr\.", r"no\.", r"st\.", r"ca\.", r"approx\.", r"u\.s\.", r"u\.k\."))
-_END = re.compile(rf"(?<=[.!?\]]){_ABBR}\s+(?=[A-Z\[\"“])")
+_END = re.compile(rf"(?<=[.!?\]]){_ABBR}\s+(?=[A-Z0-9\[\"“])|(?<=\]\.)\s+")
 
 
 @dataclass(frozen=True)
@@ -35,6 +37,7 @@ class Answer:
     filters: Filters
     dropped: int = 0  # sentences the model wrote that carried no usable citation
     considered: list[str] = field(default_factory=list)
+    refused: bool = False
 
 
 def split_sentences(text: str) -> list[str]:
@@ -84,6 +87,8 @@ def _records(hits: list[Hit]) -> str:
 
 
 def ask(question: str, store: Store, llm: LLMClient, limit: int = 8) -> Answer:
+    if asks_advice(question):
+        return Answer(REFUSAL, False, [], Filters(), refused=True)
     f = plan(question, store.countries())
     hits = store.search(question, f, limit=limit)
     considered = [h.trial.nct_id for h in hits]
