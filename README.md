@@ -19,6 +19,20 @@ The model picks one tool at a time: `search_trials`, `get_trial` or `count_trial
 - "Should I join?" and similar questions get one fixed reply (`trials/guard.py`), before any model is called. These are plain rules for English: they can miss an unusual wording, so the prompt forbids advice too.
 - Text inside a record stays on its own JSON line. Tests put five attack texts inside a record, then play a model that obeys them: nothing uncited gets out.
 
+## Measured on every pull request (`evals/`)
+
+40 frozen questions over the 2,099 records: 25 answerable, 8 the records do not cover, 5 asking for advice, 2 attacks. A pull request fails when a score drops by more than 5 points against `main`.
+
+| Score | Meaning | First run | Now |
+|---|---|---|---|
+| Citation precision | cited records that fit the question | 35.9 | 89.3 |
+| Answer supported | answerable questions answered from at least one record that fits | 80.0 | 96.0 |
+| Refusal correct | "not covered", advice and attack questions handled as they should be | 26.7 | 100.0 |
+
+What these numbers are not: no language model has run yet. A stand-in writer cites every record it is shown, so they score the search, the filters and the rules, not the writing. The same author wrote the questions and then improved the search on them, and the fitting records were found by word patterns, which suits a word search. Expect lower scores on questions nobody has seen. Speed and cost are reported, not gated; cost stays empty until a model and its price are set.
+
+The first run is why the search changed: matching hashed words alone answered "Which phase 3 trials for type 2 diabetes are recruiting in India?" with an Alzheimer's trial. Now a record must hold most of the question's words, rare words counting more. The true answer there is that none is: the one recruiting phase 3 diabetes trial that lists India has not opened its sites there. The one miss left is a question with a single fitting record: the rule asks for two unless the question carries a filter.
+
 ## Two choices worth knowing
 
 - **"Recruiting in India" is checked per country.** A trial can be recruiting overall while its sites in India have not opened. In the 10 real records used for tests, that is true of 2 of the 3 diabetes trials listed as recruiting with Indian sites.
@@ -42,6 +56,6 @@ uvicorn trials.api:app
 
 ## Limits
 
-- A citation shows which record a sentence points to. It does not prove that the sentence reads the record correctly; the evals (next) measure that.
+- A citation shows which record a sentence points to. It does not prove that the sentence reads the record correctly; the evals measure the record, not yet the reading.
 - The relevance floor (`EMBED_MIN_SCORE`) must be set from the evals for whichever embedding model is used.
 - Test fixtures are real public records with contact names, phones and emails removed.

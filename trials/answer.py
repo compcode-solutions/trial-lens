@@ -24,9 +24,9 @@ Rules:
 _CITE = re.compile(r"\[\s*(NCT\d{8}(?:\s*[,;]\s*NCT\d{8})*)\s*\]", re.I)
 _ID = re.compile(r"NCT\d{8}", re.I)
 # A full stop that does not end a sentence. Splitting "drug A vs. Placebo [NCT…]" there would show half a claim.
-# After "[NCT…]." a new sentence starts whatever its first letter is: else an uncited "5 are safe." rides along.
+# After "[NCT…]." a new sentence starts whatever its first letter is: else an uncited "5 are safe." rides along. "!" and "?" always end one.
 _ABBR = "".join(rf"(?<!\b(?i:{a}))" for a in (r"vs\.", r"e\.g\.", r"i\.e\.", r"dr\.", r"no\.", r"st\.", r"ca\.", r"approx\.", r"u\.s\.", r"u\.k\."))
-_END = re.compile(rf"(?<=[.!?\]]){_ABBR}\s+(?=[A-Z0-9\[\"“])|(?<=\]\.)\s+")
+_END = re.compile(rf"(?<=[.!?\]]){_ABBR}\s+(?=[A-Z0-9\[\"“])|(?<=\]\.)\s+|(?<=[!?])\s+")
 
 
 @dataclass(frozen=True)

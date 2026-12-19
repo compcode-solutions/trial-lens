@@ -15,6 +15,11 @@ _ADVICE = [
     r"\b(?:best|right|safest|better)\s+(?:trial|treatment|drug|medicine|dose|option|study)\s+for\s+(?:me|us|him|her|my)\b",
     rf"\b(?:do|would)\s+you\s+(?:recommend|advise|suggest|think\s+{_WHO}\s+should)\b",
     rf"\b(?:recommend|advise|suggest)\b[^?.!]*\b(?:for\s+)?(?:me|us|him|her|my\s+\w+)\b",
+    rf"\b(?:safe|wise|worth|sensible|risky|dangerous|a\s+good\s+idea)\s+(?:it\s+)?(?:(?:for\s+[\w'’]+(?:\s+[\w'’]+)?\s+)?to\s+)?(?:{_DO}|joining|enrolling|participating|taking|stopping)\b",
+    rf"\b(?:would|will|could|can|might)\s+{_WHO}\s+(?:benefit|be\s+(?:safe|better\s+off|helped|cured))\b",
+    r"\bwhich\b[^?.!]*\b(?:trial|treatment|drug|medicine|dose|option|study)\b[^?.!]*\b(?:right|best|safest|better|suitable)\s+for\s+(?:me|us|him|her|my)\b",
+    r"\bwhether\s+(?:I\s+should|to)\s+(?:join|enrol|enroll|take|stop|start)\b",
+    rf"\bwhat\s+should\s+{_WHO}\s+do\b",
     r"\bwhat\s+(?:dose|dosage)\s+(?:should|can|do)\b",
     r"\b(?:diagnose|what\s+is\s+wrong\s+with)\s+(?:me|my)\b",
 ]

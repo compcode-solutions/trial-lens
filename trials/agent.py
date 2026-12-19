@@ -146,11 +146,14 @@ def finish(text: str, tools: Tools) -> tuple[list[str], list[str], int]:
     kept: list[str] = []
     ids: list[str] = []
     dropped = 0
-    for s in split_sentences(text):
+    # "There are 12 trials. [count]": the mark belongs to the sentence before it, as a record id does.
+    for s in split_sentences(re.sub(r"([.!?])\s*\[count\]", r" [count]\1", text, flags=re.I)):
         if _COUNT.search(s) and not re.search(r"NCT\d{8}", s, re.I):
             bare = re.sub(r"(?i)\bphases?\s*[1-4](?:\s*(?:/|-|and|or)\s*[1-4])*|\btype\s*[12]\b", "", _COUNT.sub("", s))
-            numbers = {int(x.replace(",", "")) for x in re.findall(r"(?<![\w.])\d[\d,]*(?![\w.]*\w)", bare)}
-            if numbers and numbers <= tools.counts:
+            # Every run of digits is read whole, with what is stuck to it: "99.5%" or "3x" is not a count, so it fails.
+            numbers = re.findall(r"[\w.,%]*\d[\w.,%]*", bare)
+            values = {int(x.replace(",", "")) if re.fullmatch(r"\d[\d,]*", x) else None for x in (n.rstrip(".,") for n in numbers)}
+            if values and values <= tools.counts:
                 kept.append(_COUNT.sub("", s))
             else:
                 dropped += 1

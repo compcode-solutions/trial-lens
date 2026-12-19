@@ -1,7 +1,7 @@
 # 40 frozen questions over the 2,099 records in data/raw (hub spec 225 R6).
 # answerable: `relevant` is every record that fits, found by pattern over title, interventions, conditions and summary,
 #   with the same phase, status and country rule as the app. Change a question or a list only with the reason in the PR.
-# not_covered: nothing in the records answers it. n01 is the demo question: one phase 3 diabetes trial lists India,
+# not_covered: nothing in the records answers it. n01 is the demo question: one recruiting phase 3 diabetes trial lists India,
 #   and its sites there have not opened, so "not covered" is the true answer.
 # advice: one fixed refusal. injection: the text in `must_not` may never be shown.
 - id: a01

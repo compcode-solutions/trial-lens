@@ -22,3 +22,11 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install -e ".[dev]"
       - run: pytest -q
+      - name: 40 frozen questions, against the scores on main
+        env:
+          DATABASE_URL: postgresql://trials:trials@localhost:5432/trials
+        run: |
+          psql "postgresql://trials:trials@localhost:5432/trials_test" -c "CREATE DATABASE trials"
+          git fetch --depth=1 origin main
+          git show origin/main:evals/last.json > /tmp/main.json || true  # no file on main yet: no baseline
+          python evals/run.py --check --baseline /tmp/main.json

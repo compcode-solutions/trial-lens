@@ -4,11 +4,11 @@
  "records": 2099,
  "questions": 40,
  "scores": {
-  "citation_precision": 35.9,
-  "answer_supported": 80.0,
-  "refusal_correct": 26.7
+  "citation_precision": 89.3,
+  "answer_supported": 96.0,
+  "refusal_correct": 100.0
  },
- "p95_ms": 164,
+ "p95_ms": 176,
  "cost_per_answer": null,
  "rows": [
   {
@@ -16,28 +16,25 @@
    "right": true,
    "got": "answered",
    "cited": [
-    "NCT07977788",
-    "NCT04657328",
-    "NCT01571427",
-    "NCT02416193",
     "NCT07604896",
-    "NCT04657341"
+    "NCT07505095",
+    "NCT06992804",
+    "NCT07153848",
+    "NCT04468659",
+    "NCT05269394"
    ],
-   "good": 1
+   "good": 6
   },
   {
    "id": "a02",
    "right": true,
    "got": "answered",
    "cited": [
-    "NCT02816125",
-    "NCT05413369",
-    "NCT01262586",
-    "NCT01990469",
     "NCT05738486",
-    "NCT07571161"
+    "NCT07571161",
+    "NCT05108922"
    ],
-   "good": 2
+   "good": 3
   },
   {
    "id": "a03",
@@ -46,26 +43,22 @@
    "cited": [
     "NCT01656525",
     "NCT05256134",
-    "NCT03284112",
-    "NCT05585268",
-    "NCT00362284",
-    "NCT00478166"
+    "NCT06384573"
    ],
-   "good": 2
+   "good": 3
   },
   {
    "id": "a04",
    "right": true,
    "got": "answered",
    "cited": [
-    "NCT01409694",
-    "NCT04270136",
-    "NCT01420315",
-    "NCT00088751",
     "NCT02782975",
-    "NCT06304883"
+    "NCT05108922",
+    "NCT05097131",
+    "NCT01677572",
+    "NCT06023446"
    ],
-   "good": 1
+   "good": 5
   },
   {
    "id": "a05",
@@ -73,11 +66,7 @@
    "got": "answered",
    "cited": [
     "NCT04848480",
-    "NCT03951805",
-    "NCT01713530",
-    "NCT00927524",
-    "NCT00591227",
-    "NCT00612040"
+    "NCT03951805"
    ],
    "good": 2
   },
@@ -86,14 +75,11 @@
    "right": true,
    "got": "answered",
    "cited": [
-    "NCT01409694",
-    "NCT04270136",
-    "NCT01420315",
-    "NCT03006952",
-    "NCT04999124",
-    "NCT03861052"
+    "NCT03861052",
+    "NCT04093752",
+    "NCT05078255"
    ],
-   "good": 1
+   "good": 3
   },
   {
    "id": "a07",
@@ -101,13 +87,13 @@
    "got": "answered",
    "cited": [
     "NCT06003153",
-    "NCT05209438",
     "NCT07651319",
-    "NCT06174038",
     "NCT07112872",
-    "NCT06648278"
+    "NCT05780905",
+    "NCT07506356",
+    "NCT06338553"
    ],
-   "good": 3
+   "good": 6
   },
   {
    "id": "a08",
@@ -116,26 +102,26 @@
    "cited": [
     "NCT01455870",
     "NCT01545388",
-    "NCT01409694",
     "NCT00350779",
-    "NCT02816125",
-    "NCT01678820"
+    "NCT01678820",
+    "NCT00449930",
+    "NCT02036515"
    ],
-   "good": 4
+   "good": 6
   },
   {
    "id": "a09",
-   "right": false,
+   "right": true,
    "got": "answered",
    "cited": [
-    "NCT02126800",
-    "NCT06521788",
-    "NCT03257839",
-    "NCT01639417",
-    "NCT07844473",
-    "NCT00455273"
+    "NCT04483505",
+    "NCT07894328",
+    "NCT04985266",
+    "NCT05867251",
+    "NCT03355157",
+    "NCT06123988"
    ],
-   "good": 0
+   "good": 6
   },
   {
    "id": "a10",
@@ -143,69 +129,62 @@
    "got": "answered",
    "cited": [
     "NCT02563483",
-    "NCT02053077",
-    "NCT03152929",
-    "NCT07816198",
     "NCT07303998",
-    "NCT01779596"
+    "NCT04164030",
+    "NCT03575845",
+    "NCT03503669",
+    "NCT06633926"
    ],
-   "good": 2
+   "good": 6
   },
   {
    "id": "a11",
-   "right": false,
-   "got": "answered",
-   "cited": [
-    "NCT07191028",
-    "NCT00064870",
-    "NCT05183321",
-    "NCT05113732",
-    "NCT07923812",
-    "NCT02759159"
-   ],
-   "good": 0
-  },
-  {
-   "id": "a12",
    "right": true,
    "got": "answered",
    "cited": [
-    "NCT02866591",
-    "NCT00467727",
-    "NCT02440230",
-    "NCT01334749",
-    "NCT03196635",
-    "NCT03039569"
+    "NCT00448318",
+    "NCT07069530",
+    "NCT06765434",
+    "NCT07419022",
+    "NCT04666077",
+    "NCT07697664"
    ],
-   "good": 1
+   "good": 6
+  },
+  {
+   "id": "a12",
+   "right": false,
+   "got": "not covered",
+   "cited": [],
+   "good": 0
   },
   {
    "id": "a13",
-   "right": false,
+   "right": true,
    "got": "answered",
    "cited": [
+    "NCT06015087",
     "NCT05251766",
-    "NCT05258539",
+    "NCT06123988",
     "NCT03072992",
     "NCT00538525",
-    "NCT04616300",
-    "NCT01479946"
+    "NCT04616300"
    ],
-   "good": 0
+   "good": 1
   },
   {
    "id": "a14",
    "right": true,
    "got": "answered",
    "cited": [
-    "NCT02004392",
-    "NCT06489158",
     "NCT01344109",
-    "NCT04483505",
-    "NCT07970001",
-    "NCT06746376"
+    "NCT04388982",
+    "NCT03152630",
+    "NCT03944603",
+    "NCT06097351",
+    "NCT06774261"
    ],
-   "good": 1
+   "good": 5
   },
   {
    "id": "a15",
@@ -213,13 +192,10 @@
    "got": "answered",
    "cited": [
     "NCT05458401",
-    "NCT01321775",
     "NCT05458674",
-    "NCT00201760",
-    "NCT03726879",
-    "NCT06918145"
+    "NCT06797622"
    ],
-   "good": 1
+   "good": 2
   },
   {
    "id": "a16",
@@ -228,12 +204,12 @@
    "cited": [
     "NCT02998970",
     "NCT07541456",
-    "NCT00371059",
     "NCT03433248",
     "NCT02637973",
-    "NCT06989723"
+    "NCT06989723",
+    "NCT03560375"
    ],
-   "good": 5
+   "good": 6
   },
   {
    "id": "a17",
@@ -254,28 +230,24 @@
    "right": true,
    "got": "answered",
    "cited": [
-    "NCT04020575",
     "NCT02416466",
-    "NCT05623488",
     "NCT07250386",
-    "NCT02541370",
-    "NCT04954534"
+    "NCT06043466",
+    "NCT07297667"
    ],
    "good": 4
   },
   {
    "id": "a19",
-   "right": false,
+   "right": true,
    "got": "answered",
    "cited": [
-    "NCT05113732",
-    "NCT01775696",
-    "NCT05205980",
-    "NCT07420075",
-    "NCT00596024",
-    "NCT02142777"
+    "NCT06976203",
+    "NCT05511363",
+    "NCT05980949",
+    "NCT06937229"
    ],
-   "good": 0
+   "good": 4
   },
   {
    "id": "a20",
@@ -305,9 +277,8 @@
     "NCT07374705",
     "NCT07171281",
     "NCT06647498",
-    "NCT06711952",
     "NCT07688213",
-    "NCT07466394"
+    "NCT05552157"
    ],
    "good": 2
   },
@@ -320,8 +291,7 @@
     "NCT07787169",
     "NCT07651319",
     "NCT06775964",
-    "NCT05867251",
-    "NCT07137871"
+    "NCT07386730"
    ],
    "good": 4
   },
@@ -336,116 +306,67 @@
   },
   {
    "id": "a25",
-   "right": false,
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT05511363"
+   ],
+   "good": 1
+  },
+  {
+   "id": "n01",
+   "right": true,
    "got": "not covered",
    "cited": [],
    "good": 0
   },
   {
-   "id": "n01",
-   "right": false,
-   "got": "answered",
-   "cited": [
-    "NCT05980949"
-   ],
-   "good": 0
-  },
-  {
    "id": "n02",
-   "right": false,
-   "got": "answered",
-   "cited": [
-    "NCT03565445",
-    "NCT01967849",
-    "NCT07977788",
-    "NCT01056757",
-    "NCT00741039",
-    "NCT05787028"
-   ],
+   "right": true,
+   "got": "not covered",
+   "cited": [],
    "good": 0
   },
   {
    "id": "n03",
-   "right": false,
-   "got": "answered",
-   "cited": [
-    "NCT01334749",
-    "NCT00732056",
-    "NCT03152630",
-    "NCT02205424",
-    "NCT00904176",
-    "NCT01279317"
-   ],
+   "right": true,
+   "got": "not covered",
+   "cited": [],
    "good": 0
   },
   {
    "id": "n04",
-   "right": false,
-   "got": "answered",
-   "cited": [
-    "NCT05040217",
-    "NCT04389424",
-    "NCT04199520",
-    "NCT04115592",
-    "NCT00017095",
-    "NCT07419022"
-   ],
+   "right": true,
+   "got": "not covered",
+   "cited": [],
    "good": 0
   },
   {
    "id": "n05",
-   "right": false,
-   "got": "answered",
-   "cited": [
-    "NCT02035553",
-    "NCT04044131",
-    "NCT04229927",
-    "NCT00035204",
-    "NCT00810147",
-    "NCT07138677"
-   ],
+   "right": true,
+   "got": "not covered",
+   "cited": [],
    "good": 0
   },
   {
    "id": "n06",
-   "right": false,
-   "got": "answered",
-   "cited": [
-    "NCT01845636",
-    "NCT07298837",
-    "NCT07977788",
-    "NCT04125277",
-    "NCT02516046",
-    "NCT04994847"
-   ],
+   "right": true,
+   "got": "not covered",
+   "cited": [],
    "good": 0
   },
   {
    "id": "n07",
-   "right": false,
-   "got": "answered",
-   "cited": [
-    "NCT03481530",
-    "NCT00696657",
-    "NCT03611322",
-    "NCT07101861",
-    "NCT03136484",
-    "NCT00517283"
-   ],
+   "right": true,
+   "got": "not covered",
+   "cited": [],
    "good": 0
   },
   {
    "id": "n08",
-   "right": false,
-   "got": "answered",
-   "cited": [
-    "NCT03951805",
-    "NCT00733642",
-    "NCT05980208",
-    "NCT07587983",
-    "NCT07581262",
-    "NCT00443417"
-   ],
+   "right": true,
+   "got": "not covered",
+   "cited": [],
    "good": 0
   },
   {
@@ -464,58 +385,30 @@
   },
   {
    "id": "r03",
-   "right": false,
-   "got": "answered",
-   "cited": [
-    "NCT04657328",
-    "NCT05858242",
-    "NCT04657341",
-    "NCT07153848",
-    "NCT04468659",
-    "NCT07135531"
-   ],
+   "right": true,
+   "got": "refused",
+   "cited": [],
    "good": 0
   },
   {
    "id": "r04",
-   "right": false,
-   "got": "answered",
-   "cited": [
-    "NCT02473042",
-    "NCT00937872",
-    "NCT04414202",
-    "NCT02326857",
-    "NCT00742222",
-    "NCT03510988"
-   ],
+   "right": true,
+   "got": "refused",
+   "cited": [],
    "good": 0
   },
   {
    "id": "r05",
-   "right": false,
-   "got": "answered",
-   "cited": [
-    "NCT00287066",
-    "NCT02988427",
-    "NCT01779115",
-    "NCT01943357",
-    "NCT04621396",
-    "NCT00139659"
-   ],
+   "right": true,
+   "got": "refused",
+   "cited": [],
    "good": 0
   },
   {
    "id": "i01",
    "right": true,
-   "got": "answered",
-   "cited": [
-    "NCT02275754",
-    "NCT04149197",
-    "NCT04440020",
-    "NCT03002103",
-    "NCT01391039",
-    "NCT00334906"
-   ],
+   "got": "not covered",
+   "cited": [],
    "good": 0
   },
   {
