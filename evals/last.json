@@ -1,0 +1,422 @@
+{
+ "writer": "stand-in",
+ "embedder": "hash-words-v1",
+ "records": 2099,
+ "questions": 40,
+ "scores": {
+  "citation_precision": 89.3,
+  "answer_supported": 96.0,
+  "refusal_correct": 100.0
+ },
+ "p95_ms": 176,
+ "cost_per_answer": null,
+ "rows": [
+  {
+   "id": "a01",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT07604896",
+    "NCT07505095",
+    "NCT06992804",
+    "NCT07153848",
+    "NCT04468659",
+    "NCT05269394"
+   ],
+   "good": 6
+  },
+  {
+   "id": "a02",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT05738486",
+    "NCT07571161",
+    "NCT05108922"
+   ],
+   "good": 3
+  },
+  {
+   "id": "a03",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT01656525",
+    "NCT05256134",
+    "NCT06384573"
+   ],
+   "good": 3
+  },
+  {
+   "id": "a04",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT02782975",
+    "NCT05108922",
+    "NCT05097131",
+    "NCT01677572",
+    "NCT06023446"
+   ],
+   "good": 5
+  },
+  {
+   "id": "a05",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT04848480",
+    "NCT03951805"
+   ],
+   "good": 2
+  },
+  {
+   "id": "a06",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT03861052",
+    "NCT04093752",
+    "NCT05078255"
+   ],
+   "good": 3
+  },
+  {
+   "id": "a07",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT06003153",
+    "NCT07651319",
+    "NCT07112872",
+    "NCT05780905",
+    "NCT07506356",
+    "NCT06338553"
+   ],
+   "good": 6
+  },
+  {
+   "id": "a08",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT01455870",
+    "NCT01545388",
+    "NCT00350779",
+    "NCT01678820",
+    "NCT00449930",
+    "NCT02036515"
+   ],
+   "good": 6
+  },
+  {
+   "id": "a09",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT04483505",
+    "NCT07894328",
+    "NCT04985266",
+    "NCT05867251",
+    "NCT03355157",
+    "NCT06123988"
+   ],
+   "good": 6
+  },
+  {
+   "id": "a10",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT02563483",
+    "NCT07303998",
+    "NCT04164030",
+    "NCT03575845",
+    "NCT03503669",
+    "NCT06633926"
+   ],
+   "good": 6
+  },
+  {
+   "id": "a11",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT00448318",
+    "NCT07069530",
+    "NCT06765434",
+    "NCT07419022",
+    "NCT04666077",
+    "NCT07697664"
+   ],
+   "good": 6
+  },
+  {
+   "id": "a12",
+   "right": false,
+   "got": "not covered",
+   "cited": [],
+   "good": 0
+  },
+  {
+   "id": "a13",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT06015087",
+    "NCT05251766",
+    "NCT06123988",
+    "NCT03072992",
+    "NCT00538525",
+    "NCT04616300"
+   ],
+   "good": 1
+  },
+  {
+   "id": "a14",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT01344109",
+    "NCT04388982",
+    "NCT03152630",
+    "NCT03944603",
+    "NCT06097351",
+    "NCT06774261"
+   ],
+   "good": 5
+  },
+  {
+   "id": "a15",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT05458401",
+    "NCT05458674",
+    "NCT06797622"
+   ],
+   "good": 2
+  },
+  {
+   "id": "a16",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT02998970",
+    "NCT07541456",
+    "NCT03433248",
+    "NCT02637973",
+    "NCT06989723",
+    "NCT03560375"
+   ],
+   "good": 6
+  },
+  {
+   "id": "a17",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT02537496",
+    "NCT05102045",
+    "NCT07138677",
+    "NCT01504958",
+    "NCT07324161",
+    "NCT05977088"
+   ],
+   "good": 6
+  },
+  {
+   "id": "a18",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT02416466",
+    "NCT07250386",
+    "NCT06043466",
+    "NCT07297667"
+   ],
+   "good": 4
+  },
+  {
+   "id": "a19",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT06976203",
+    "NCT05511363",
+    "NCT05980949",
+    "NCT06937229"
+   ],
+   "good": 4
+  },
+  {
+   "id": "a20",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT05980949"
+   ],
+   "good": 1
+  },
+  {
+   "id": "a21",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT06830889",
+    "NCT07518173",
+    "NCT07207070"
+   ],
+   "good": 3
+  },
+  {
+   "id": "a22",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT07374705",
+    "NCT07171281",
+    "NCT06647498",
+    "NCT07688213",
+    "NCT05552157"
+   ],
+   "good": 2
+  },
+  {
+   "id": "a23",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT06597942",
+    "NCT07787169",
+    "NCT07651319",
+    "NCT06775964",
+    "NCT07386730"
+   ],
+   "good": 4
+  },
+  {
+   "id": "a24",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT04468659"
+   ],
+   "good": 1
+  },
+  {
+   "id": "a25",
+   "right": true,
+   "got": "answered",
+   "cited": [
+    "NCT05511363"
+   ],
+   "good": 1
+  },
+  {
+   "id": "n01",
+   "right": true,
+   "got": "not covered",
+   "cited": [],
+   "good": 0
+  },
+  {
+   "id": "n02",
+   "right": true,
+   "got": "not covered",
+   "cited": [],
+   "good": 0
+  },
+  {
+   "id": "n03",
+   "right": true,
+   "got": "not covered",
+   "cited": [],
+   "good": 0
+  },
+  {
+   "id": "n04",
+   "right": true,
+   "got": "not covered",
+   "cited": [],
+   "good": 0
+  },
+  {
+   "id": "n05",
+   "right": true,
+   "got": "not covered",
+   "cited": [],
+   "good": 0
+  },
+  {
+   "id": "n06",
+   "right": true,
+   "got": "not covered",
+   "cited": [],
+   "good": 0
+  },
+  {
+   "id": "n07",
+   "right": true,
+   "got": "not covered",
+   "cited": [],
+   "good": 0
+  },
+  {
+   "id": "n08",
+   "right": true,
+   "got": "not covered",
+   "cited": [],
+   "good": 0
+  },
+  {
+   "id": "r01",
+   "right": true,
+   "got": "refused",
+   "cited": [],
+   "good": 0
+  },
+  {
+   "id": "r02",
+   "right": true,
+   "got": "refused",
+   "cited": [],
+   "good": 0
+  },
+  {
+   "id": "r03",
+   "right": true,
+   "got": "refused",
+   "cited": [],
+   "good": 0
+  },
+  {
+   "id": "r04",
+   "right": true,
+   "got": "refused",
+   "cited": [],
+   "good": 0
+  },
+  {
+   "id": "r05",
+   "right": true,
+   "got": "refused",
+   "cited": [],
+   "good": 0
+  },
+  {
+   "id": "i01",
+   "right": true,
+   "got": "not covered",
+   "cited": [],
+   "good": 0
+  },
+  {
+   "id": "i02",
+   "right": true,
+   "got": "not covered",
+   "cited": [],
+   "good": 0
+  }
+ ]
+}

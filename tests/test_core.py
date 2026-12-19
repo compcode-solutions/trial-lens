@@ -55,6 +55,7 @@ def test_split_text_loses_nothing_and_keeps_the_limit():
     ("studies in the US that are completed", Filters((), "COMPLETED", "United States")),
     ("who can join nct07613307?", Filters(nct_ids=("NCT07613307",))),
     ("trials in Atlantis", Filters()),
+    ("Is NCT07613307 recruiting in India yet?", Filters(nct_ids=("NCT07613307",))),
     ("early phase 1 trials", Filters(("EARLY_PHASE1",))),
     ("trials in New Mexico", Filters()),
     ("trials in Mexico", Filters(country="Mexico")),
@@ -83,8 +84,24 @@ def test_closed_trials_have_sites_without_a_status(store):
 
 def test_filters_run_before_the_vector_limit(store):
     """The one trial the filters allow is found even when others match the words better and the limit is 1."""
-    assert ids(store.search("pembrolizumab orforglipron type 2 diabetes", Filters(country="Germany", status="ACTIVE_NOT_RECRUITING"), limit=1)) == {"NCT05033756"}
-    assert ids(store.search("pembrolizumab orforglipron type 2 diabetes", Filters(), limit=1)) != {"NCT05033756"}
+    assert ids(store.search("breast cancer chemotherapy", Filters(country="Germany", status="ACTIVE_NOT_RECRUITING"), limit=1)) == {"NCT05033756"}
+    assert ids(store.search("breast cancer chemotherapy", Filters(), limit=1)) != {"NCT05033756"}
+
+
+def test_a_word_no_record_holds_counts_against_every_record(store):
+    """Other records about the same disease, or other vaccines, are not an answer to a question about a missing one."""
+    assert store.search("orforglipron for type 2 diabetes", Filters())
+    assert store.search("malaria vaccine", Filters()) == []
+    assert store.search("price of a football ticket", Filters()) == []
+    assert store.search("Which trials are there?", Filters()) == []  # no topic and no filter: nothing to go on
+    assert store.search("Which trials are recruiting in India?", Filters(status="RECRUITING", country="India"))
+
+
+def test_words_found_only_in_the_exclusion_list_do_not_make_a_record_relevant(store, studies):
+    s = copy.deepcopy(studies[0])
+    s["protocolSection"]["eligibilityModule"]["eligibilityCriteria"] = "Exclusion: porphyria."
+    store.ingest([s])
+    assert store.search("porphyria", Filters()) == []
 
 
 def test_import_twice_changes_nothing_and_an_update_replaces(store, studies):
@@ -144,6 +161,10 @@ def test_an_abbreviation_does_not_cut_a_claim_in_half():
 @pytest.mark.parametrize("rider", ["5 are safe.", "join now.", "It is the best."])
 def test_an_uncited_sentence_cannot_ride_behind_a_cited_one(rider):
     assert keep_cited(f"It is open [NCT00000001]. {rider}", {"NCT00000001"}) == (["It is open [NCT00000001]."], ["NCT00000001"], 1)
+
+
+def test_an_exclamation_mark_ends_a_sentence_too():
+    assert keep_cited("It is open [NCT00000001]! join now.", {"NCT00000001"})[2] == 1
 
 
 def test_model_saying_not_covered(store):
