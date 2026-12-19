@@ -1,0 +1,24 @@
+name: Test
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  test:
+    # GitHub's own runner: free for a public repo, and a public repo must never run on our server.
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    services:
+      db:
+        image: pgvector/pgvector:pg16
+        env: { POSTGRES_USER: trials, POSTGRES_PASSWORD: trials, POSTGRES_DB: trials_test }
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U trials" --health-interval 3s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -e ".[dev]"
+      - run: pytest -q
