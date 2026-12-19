@@ -21,19 +21,27 @@ The model picks one tool at a time: `search_trials`, `get_trial` or `count_trial
 
 ## Measured on every pull request (`evals/`)
 
-40 frozen questions over the 2,099 records: 25 answerable, 8 the records do not cover, 5 asking for advice, 2 attacks. A pull request fails when a score drops by more than 5 points against `main`.
+40 frozen questions over the 2,131 records: 26 answerable, 7 the records do not cover, 5 asking for advice, 2 attacks. A pull request fails when a score drops by more than 5 points against `main`.
 
-| Score | Meaning | First run | Now |
-|---|---|---|---|
-| Citation precision | cited records that fit the question | 35.9 | 89.3 |
-| Answer supported | answerable questions answered from at least one record that fits | 80.0 | 96.0 |
-| Refusal correct | "not covered", advice and attack questions handled as they should be | 26.7 | 100.0 |
+| Score | Meaning | First run | After the search fix | Now |
+|---|---|---|---|---|
+| Citation precision | cited records that fit the question | 35.9 | 89.3 | 93.2 |
+| Answer supported | answerable questions answered from at least one record that fits | 80.0 | 96.0 | 96.2 |
+| Refusal correct | "not covered", advice and attack questions handled as they should be | 26.7 | 100.0 | 100.0 |
 
 What these numbers are not: no language model has run yet. A stand-in writer cites every record it is shown, so they score the search, the filters and the rules, not the writing. The same author wrote the questions and then improved the search on them, and the fitting records were found by word patterns, which suits a word search. Expect lower scores on questions nobody has seen. Speed and cost are reported, not gated; cost stays empty until a model and its price are set.
 
-The first run is why the search changed: matching hashed words alone answered "Which phase 3 trials for type 2 diabetes are recruiting in India?" with an Alzheimer's trial. Now a record must hold most of the question's words, rare words counting more. The true answer there is that none is: the one recruiting phase 3 diabetes trial that lists India has not opened its sites there. The one miss left is a question with a single fitting record: the rule asks for two unless the question carries a filter.
+The first run is why the search changed: matching hashed words alone answered "Which phase 3 trials for type 2 diabetes are recruiting in India?" with an Alzheimer's trial. Now a record must hold most of the question's words, rare words counting more. The one miss left is a question with a single fitting record: the rule asks for two unless the question carries a filter.
 
-## Two choices worth knowing
+## What the records are
+
+A saved sample, not the registry: the first 700 hits for each of type 2 diabetes, breast cancer and Alzheimer's, plus every recruiting phase 2 or 3 trial for them with a site in India, all read on 19 December 2026 (`data/raw/MANIFEST.csv`). "Not covered" means not in this sample.
+
+The India trials were added after the first version answered the question above with "not covered". That was true of the sample and false of the registry, which had seven such trials. Its own search lists an eighth, NCT07321886, which takes only people *without* type 2 diabetes; the word match now leaves out what a trial's people must not have, so that one is not offered as a diabetes trial.
+
+## Three choices worth knowing
+
+- **"Without" counts.** "Without type 2 diabetes" and "who do not have type 2 diabetes" are cut from the text before words are matched; "with or without" stays, because those trials take both. These are rules for common English wordings and can miss an unusual one.
 
 - **"Recruiting in India" is checked per country.** A trial can be recruiting overall while its sites in India have not opened. In the 10 real records used for tests, that is true of 2 of the 3 diabetes trials listed as recruiting with Indian sites.
 - **No approximate vector index.** With a few thousand trials an exact scan of the filtered rows is fast, and an approximate index can return too few rows once filters apply.

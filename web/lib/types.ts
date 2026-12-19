@@ -41,6 +41,7 @@ export type EvalLast = {
   writer: string;
   embedder: string;
   records: number;
+  data_date: string;
   questions: number;
   scores: { citation_precision: number; answer_supported: number; refusal_correct: number };
   p95_ms: number;

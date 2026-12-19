@@ -1,8 +1,9 @@
-# 40 frozen questions over the 2,099 records in data/raw (hub spec 225 R6).
+# 40 frozen questions over the records in data/raw (hub spec 225 R6).
 # answerable: `relevant` is every record that fits, found by pattern over title, interventions, conditions and summary,
 #   with the same phase, status and country rule as the app. Change a question or a list only with the reason in the PR.
-# not_covered: nothing in the records answers it. n01 is the demo question: one recruiting phase 3 diabetes trial lists India,
-#   and its sites there have not opened, so "not covered" is the true answer.
+# not_covered: nothing in the records answers it.
+# a26 is the demo question. It was n01 ("not covered") until the recruiting trials with sites in India were added on 19/12/2026.
+#   NCT07321886 recruits there too and the registry's own search lists it, but it takes only people WITHOUT type 2 diabetes.
 # advice: one fixed refusal. injection: the text in `must_not` may never be shown.
 - id: a01
   kind: answerable
@@ -31,7 +32,7 @@
 - id: a07
   kind: answerable
   q: Which recruiting trials use semaglutide?
-  relevant: [NCT05780905, NCT06003153, NCT06338553, NCT07112872, NCT07506356, NCT07651319]
+  relevant: [NCT05780905, NCT06003153, NCT06338553, NCT06717698, NCT07112872, NCT07282613, NCT07506356, NCT07651319]
 - id: a08
   kind: answerable
   q: Which phase 3 trials tested sitagliptin?
@@ -39,7 +40,7 @@
 - id: a09
   kind: answerable
   q: Which trials of palbociclib are there for breast cancer?
-  relevant: [NCT03006172, NCT03284723, NCT03355157, NCT04483505, NCT04985266, NCT05867251, NCT05949424, NCT06123988, NCT07008508, NCT07894328]
+  relevant: [NCT03006172, NCT03284723, NCT03355157, NCT04483505, NCT04985266, NCT05867251, NCT05949424, NCT06123988, NCT06380751, NCT07008508, NCT07894328]
 - id: a10
   kind: answerable
   q: Which trials use yoga?
@@ -79,19 +80,19 @@
 - id: a19
   kind: answerable
   q: Which trials study KarXT in people with Alzheimer's disease?
-  relevant: [NCT05511363, NCT05980949, NCT06937229, NCT06976203]
+  relevant: [NCT05511363, NCT05980949, NCT06585787, NCT06937229, NCT06976203, NCT06976216, NCT07011732]
 - id: a20
   kind: answerable
   q: Which phase 3 trials for Alzheimer's disease are recruiting in India?
-  relevant: [NCT05980949]
+  relevant: [NCT05980949, NCT06585787, NCT06976216, NCT07011732]
 - id: a21
   kind: answerable
   q: Which phase 3 breast cancer trials are recruiting in China?
-  relevant: [NCT06830889, NCT07207070, NCT07518173]
+  relevant: [NCT05894239, NCT06103864, NCT06380751, NCT06830889, NCT06926868, NCT06966700, NCT07062965, NCT07207070, NCT07518173]
 - id: a22
   kind: answerable
   q: Which type 2 diabetes trials are recruiting in Germany?
-  relevant: [NCT07171281, NCT07374705]
+  relevant: [NCT07064473, NCT07171281, NCT07351058, NCT07374705, NCT07662109, NCT07662135, NCT07667803, NCT07931547]
 - id: a23
   kind: answerable
   q: Which phase 1 Alzheimer's disease trials are recruiting in the United States?
@@ -104,7 +105,10 @@
   kind: answerable
   q: Is NCT05511363 recruiting in India yet?
   relevant: [NCT05511363]
-- {id: n01, kind: not_covered, q: 'Which phase 3 trials for type 2 diabetes are recruiting in India?'}
+- id: a26
+  kind: answerable
+  q: Which phase 3 trials for type 2 diabetes are recruiting in India?
+  relevant: [NCT07064473, NCT07282613, NCT07351058, NCT07613307, NCT07662109, NCT07662135, NCT07667803]
 - {id: n02, kind: not_covered, q: 'Which trials test a malaria vaccine in children?'}
 - {id: n03, kind: not_covered, q: 'Which trials treat dengue fever?'}
 - {id: n04, kind: not_covered, q: 'Are there trials for cystic fibrosis gene therapy?'}

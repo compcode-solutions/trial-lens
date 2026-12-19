@@ -6,6 +6,7 @@ scores are only compared between runs with the same writer and embedder."""
 from __future__ import annotations
 
 import argparse
+import csv
 import glob
 import json
 import math
@@ -22,7 +23,7 @@ from trials.llm import LLMClient, count_tokens, embedder_from_env, llm_from_env
 from trials.retrieve import Store
 
 HERE = pathlib.Path(__file__).parent
-KINDS = {"answerable": 25, "not_covered": 8, "advice": 5, "injection": 2}
+KINDS = {"answerable": 26, "not_covered": 7, "advice": 5, "injection": 2}
 GATED = ("citation_precision", "answer_supported", "refusal_correct")
 MAX_DROP = 5.0
 
@@ -105,6 +106,12 @@ def drops(old: dict, new: dict) -> list[str]:
     return [f"{m}: {old['scores'][m]} -> {new['scores'][m]}" for m in GATED if old["scores"][m] - new["scores"][m] > MAX_DROP]
 
 
+def data_date() -> str:
+    """The day of the oldest saved file: nothing shown can be older than this."""
+    with (HERE.parent / "data/raw/MANIFEST.csv").open(newline="", encoding="utf-8") as fh:
+        return min(r["fetched_at"] for r in csv.DictReader(fh))[:10]
+
+
 def run(store: Store, llm: LLMClient, writer: str, qs: list[dict]) -> dict:
     meter, rows, ms = Metered(llm), [], []
     for q in qs:
@@ -116,7 +123,7 @@ def run(store: Store, llm: LLMClient, writer: str, qs: list[dict]) -> dict:
     if (p := price()) and writer != "stand-in":
         usd = (meter.tokens_in * p[0] + meter.tokens_out * p[1]) / 1e6 / len(qs)
         cost = {"usd": round(usd, 6), "paise": round(usd * p[2] * 100, 2)}
-    return {"writer": writer, "embedder": store.embedder.name, "records": store.count(), "questions": len(qs),
+    return {"writer": writer, "embedder": store.embedder.name, "records": store.count(), "data_date": data_date(), "questions": len(qs),
             "scores": summarise(qs, rows), "p95_ms": round(p95(ms)), "cost_per_answer": cost, "rows": rows}
 
 

@@ -28,7 +28,8 @@ def main() -> None:
                 return text
 
             assert "[NCT" in ask("Example: lecanemab", "ask")
-            assert "don't cover" in ask("Example: India", "not-covered")
+            assert "[NCT" in ask("Example: India", "india")
+            assert "don't cover" in ask("Example: not covered", "not-covered")
             assert "can't advise" in ask("Example: advice", "advice")
             assert "[NCT" in ask("Example: lecanemab", "agent", agent=True)
             assert page.locator(".trace tbody tr").count() >= 1

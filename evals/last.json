@@ -1,14 +1,15 @@
 {
  "writer": "stand-in",
  "embedder": "hash-words-v1",
- "records": 2099,
+ "records": 2131,
+ "data_date": "2026-12-19",
  "questions": 40,
  "scores": {
-  "citation_precision": 89.3,
-  "answer_supported": 96.0,
+  "citation_precision": 93.2,
+  "answer_supported": 96.2,
   "refusal_correct": 100.0
  },
- "p95_ms": 176,
+ "p95_ms": 302,
  "cost_per_answer": null,
  "rows": [
   {
@@ -90,8 +91,8 @@
     "NCT07651319",
     "NCT07112872",
     "NCT05780905",
-    "NCT07506356",
-    "NCT06338553"
+    "NCT07282613",
+    "NCT06717698"
    ],
    "good": 6
   },
@@ -166,9 +167,9 @@
     "NCT06015087",
     "NCT05251766",
     "NCT06123988",
+    "NCT06926543",
     "NCT03072992",
-    "NCT00538525",
-    "NCT04616300"
+    "NCT00538525"
    ],
    "good": 1
   },
@@ -242,45 +243,54 @@
    "right": true,
    "got": "answered",
    "cited": [
+    "NCT06976216",
     "NCT06976203",
     "NCT05511363",
     "NCT05980949",
-    "NCT06937229"
+    "NCT06585787",
+    "NCT07011732"
    ],
-   "good": 4
+   "good": 6
   },
   {
    "id": "a20",
    "right": true,
    "got": "answered",
    "cited": [
-    "NCT05980949"
+    "NCT05980949",
+    "NCT07011732",
+    "NCT06976216",
+    "NCT06585787"
    ],
-   "good": 1
+   "good": 4
   },
   {
    "id": "a21",
    "right": true,
    "got": "answered",
    "cited": [
+    "NCT06926868",
     "NCT06830889",
+    "NCT06103864",
+    "NCT05894239",
     "NCT07518173",
-    "NCT07207070"
+    "NCT06966700"
    ],
-   "good": 3
+   "good": 6
   },
   {
    "id": "a22",
    "right": true,
    "got": "answered",
    "cited": [
+    "NCT07662135",
+    "NCT07351058",
     "NCT07374705",
-    "NCT07171281",
-    "NCT06647498",
-    "NCT07688213",
-    "NCT05552157"
+    "NCT07662109",
+    "NCT07931547",
+    "NCT07064473"
    ],
-   "good": 2
+   "good": 6
   },
   {
    "id": "a23",
@@ -314,11 +324,18 @@
    "good": 1
   },
   {
-   "id": "n01",
+   "id": "a26",
    "right": true,
-   "got": "not covered",
-   "cited": [],
-   "good": 0
+   "got": "answered",
+   "cited": [
+    "NCT07662135",
+    "NCT07282613",
+    "NCT07613307",
+    "NCT07351058",
+    "NCT07662109",
+    "NCT07064473"
+   ],
+   "good": 6
   },
   {
    "id": "n02",

@@ -8,7 +8,7 @@ _STATUS = [  # longest phrase first: "not yet recruiting" must not read as "recr
     (r"not\s+yet\s+recruiting|not\s+yet\s+open", "NOT_YET_RECRUITING"),
     (r"active,?\s+(?:but\s+)?not\s+recruiting|(?:no\s+longer|not|stopped|closed\s+to)\s+(?:currently\s+)?recruit(?:ing|ment)", "ACTIVE_NOT_RECRUITING"),
     (r"enrolling\s+by\s+invitation", "ENROLLING_BY_INVITATION"),
-    (r"recruiting|enrolling|open\s+to\s+(?:new\s+)?(?:patients|participants)", "RECRUITING"),
+    (r"recruiting|recruits?\s+(?:in|from|at|people|patients|participants|adults|children)|enrolling|open\s+to\s+(?:new\s+)?(?:patients|participants)", "RECRUITING"),
     (r"completed|finished", "COMPLETED"),
     (r"terminated", "TERMINATED"),
     (r"withdrawn", "WITHDRAWN"),
@@ -65,9 +65,25 @@ def plan(question: str, known_countries: list[str]) -> Filters:
     )
 
 
+_T2D = re.compile(r"\bT2DM?\b|\btype\s+II\s+diabetes\b", re.I)
+# "Without type 2 diabetes", "who do not have type 2 diabetes": up to five words, stopping at punctuation or and/or.
+# "With or without" keeps its words, because those trials do take people who have it.
+_LACKS = re.compile(r"(?<!\bor )(?<!\band )\b(?:without|do(?:es)?\s+not\s+have|not\s+diagnosed\s+with)(?:\s+(?!(?:and|or|but)\b)[\w'’/-]+){1,5}", re.I)
+
+
+def one_wording(text: str) -> str:
+    """Records and questions write the same illness in different ways; both sides go through here."""
+    return _T2D.sub("type 2 diabetes", text)
+
+
+def affirmed(text: str) -> str:
+    """A record's text without what its people must NOT have: a trial in adults without diabetes is no diabetes trial."""
+    return _LACKS.sub(" ", one_wording(text))
+
+
 def topic(question: str, known_countries: list[str]) -> str:
     """The question without the words the filters already used, so "recruiting" or "India" is not searched for again."""
-    out = _PHASE.sub(" ", question)
+    out = _PHASE.sub(" ", one_wording(question))
     for pattern, _ in _STATUS:
         out = re.sub(rf"\b(?:{pattern})\b", " ", out, flags=re.I)
     for name in sorted({c.lower() for c in known_countries} | set(_ALIASES), key=len, reverse=True):

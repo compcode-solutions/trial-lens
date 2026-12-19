@@ -9,7 +9,7 @@ from trials.answer import NOT_COVERED, ask, keep_cited, split_sentences
 from trials.api import create_app
 from trials.llm import HashEmbedder
 from trials.normalise import chunks, normalise, split_text
-from trials.plan import Filters, plan
+from trials.plan import Filters, affirmed, plan
 from trials.retrieve import EmbedderMismatch, Store
 
 COUNTRIES = ["Germany", "India", "Mexico", "Niger", "Nigeria", "South Korea", "United Kingdom", "United States"]
@@ -55,6 +55,8 @@ def test_split_text_loses_nothing_and_keeps_the_limit():
     ("studies in the US that are completed", Filters((), "COMPLETED", "United States")),
     ("who can join nct07613307?", Filters(nct_ids=("NCT07613307",))),
     ("trials in Atlantis", Filters()),
+    ("Which Alzheimer trials recruit in India?", Filters(status="RECRUITING", country="India")),
+    ("how many people were recruited?", Filters()),
     ("Is NCT07613307 recruiting in India yet?", Filters(nct_ids=("NCT07613307",))),
     ("early phase 1 trials", Filters(("EARLY_PHASE1",))),
     ("trials in New Mexico", Filters()),
@@ -102,6 +104,38 @@ def test_words_found_only_in_the_exclusion_list_do_not_make_a_record_relevant(st
     s["protocolSection"]["eligibilityModule"]["eligibilityCriteria"] = "Exclusion: porphyria."
     store.ingest([s])
     assert store.search("porphyria", Filters()) == []
+
+
+def _described(study, nct, title, summary):
+    s = copy.deepcopy(study)
+    p = s["protocolSection"]
+    p["identificationModule"] |= {"nctId": nct, "briefTitle": title}
+    p["conditionsModule"]["conditions"] = ["Obesity"]
+    p["descriptionModule"]["briefSummary"] = summary
+    p["armsInterventionsModule"]["interventions"], p["outcomesModule"]["primaryOutcomes"] = [], []
+    return s
+
+
+def test_a_trial_for_people_without_the_illness_is_not_a_trial_of_it(store, studies):
+    """Real wording of NCT07321886 and NCT07667803, which the registry's own search returns side by side."""
+    store.ingest([
+        _described(studies[0], "NCT99000001", "Obesity, or Overweight Without Type 2 Diabetes", "For adults with obesity who do not have type 2 diabetes. It has two phases."),
+        _described(studies[0], "NCT99000002", "Obesity or Overweight With or Without T2DM", "Adults with obesity, without T2DM (Study 1) or with T2DM (Study 2)."),
+        _described(studies[0], "NCT99000003", "Obesity and Type II Diabetes", "Adults."),
+    ])
+    for q in ("type 2 diabetes", "T2D", "type II diabetes"):
+        found = ids(store.search(q, Filters(), limit=50))
+        assert "NCT99000001" not in found and {"NCT99000002", "NCT99000003"} <= found, q
+
+
+@pytest.mark.parametrize("text,kept", [
+    ("without type 2 diabetes and with hypertension", "and with hypertension"),
+    ("placebo, without insulin, plus diet", "placebo, , plus diet"),
+    ("with or without metformin", "with or without metformin"),
+    ("patients who do not have diabetes. Metformin is given", "patients who . Metformin is given"),
+])
+def test_what_is_cut_after_without(text, kept):
+    assert " ".join(affirmed(text).split()) == kept
 
 
 def test_import_twice_changes_nothing_and_an_update_replaces(store, studies):
