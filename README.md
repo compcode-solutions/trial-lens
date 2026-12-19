@@ -48,6 +48,16 @@ python -m trials.ingest data/raw/*/*.json
 uvicorn trials.api:app
 ```
 
+## Web UI (`web/`)
+
+Next.js (App Router, TypeScript): ask box, filter chips, plain-text cited answers, agent trace panel, and `/evals` (reads `evals/last.json`).
+
+```bash
+cd web && npm ci && API_URL=http://127.0.0.1:8000 npm run dev
+```
+
+The browser calls this site only; Next passes `/api/ask` and `/api/agent` on to `API_URL` (see `web/.env.example`). `/evals` shows the scores of the commit it was built from.
+
 | Setting | Meaning |
 |---|---|
 | `LLM_BASE_URL`, `LLM_API_KEY`, `LLM_MODEL` | any endpoint that speaks the OpenAI chat format; without them `/ask` answers 503 |
