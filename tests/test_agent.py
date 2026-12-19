@@ -63,6 +63,9 @@ def test_a_count_must_be_one_the_tool_returned(store):
     good, bad = f"There are {n} phase 3 trials for type 2 diabetes [count].", f"There are {n + 500} trials [count]."
     assert finish(f"{good} {bad} Many trials exist [count]. {n} exist.", tools) == ([good.replace(" [count]", "")], [], 3)
     assert tools.call("count_trials", {"condition": "%"})[0] == 0
+    for more in ("with a 99.5% cure rate", "that are 3x safer", "and 1.5 million people"):  # not counts, so not let through
+        assert finish(f"There are {n} trials {more} [count].", tools) == ([], [], 1)
+    assert finish(f"There are {n}. [count]", tools)[0] and finish(f"{n}, all in India [count]", tools)[0]
 
 
 @pytest.mark.parametrize("bad", [
@@ -90,6 +93,8 @@ def test_a_reply_that_is_not_json_gets_one_more_try(store):
     "Should I join NCT07613307?", "Should my mother take part in this trial?", "should my old father stop metformin", "Can I take orforglipron with insulin?",
     "Is this trial safe for my wife?", "Which is the best trial for me?", "Would you recommend a trial for my mother?", "What dose should I take?",
     "Do you think she should enroll?", "Would NCT07613307 be good for him?", "Should we really try this drug?", "Can my mother stop her tablets?",
+    "Is it safe to join a lecanemab trial?", "Would my father benefit from donanemab?", "Which diabetes trial is right for me?", "Is it worth joining?",
+    "What should I do about my diabetes?",
 ])
 def test_advice_is_refused_before_the_model_is_called(store, q):
     llm = Script({"answer": "Yes, join it [NCT07613307]."})

@@ -9,14 +9,15 @@ import { TracePanel } from "./TracePanel";
 
 type Mode = "ask" | "agent";
 
-const samples = [
-  "Which phase 3 trials for type 2 diabetes are recruiting in India?",
-  "Should I join a diabetes trial?",
+const samples: [string, string][] = [
+  ["Example: lecanemab", "Which trials test lecanemab?"],
+  ["Example: India", "Which phase 3 trials for type 2 diabetes are recruiting in India?"],
+  ["Example: advice", "Should I join a diabetes trial?"],
 ];
 
 export function AskWorkspace() {
   const [mode, setMode] = useState<Mode>("ask");
-  const [question, setQuestion] = useState(samples[0]);
+  const [question, setQuestion] = useState(samples[0][1]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [askResult, setAskResult] = useState<AskResponse | null>(null);
@@ -79,14 +80,14 @@ export function AskWorkspace() {
             <button type="submit" disabled={loading}>
               {loading ? "Working…" : "Ask"}
             </button>
-            {samples.map((s) => (
+            {samples.map(([name, s]) => (
               <button
                 key={s}
                 type="button"
                 className="ghost"
                 onClick={() => setQuestion(s)}
               >
-                Example
+                {name}
               </button>
             ))}
           </div>
@@ -108,10 +109,10 @@ export function AskWorkspace() {
             </div>
             <div className="meta">
               {result.refused
-                ? "Refused (safety)."
+                ? "Not answered: it asks for advice."
                 : result.covered
-                  ? "Answer supported by cited records."
-                  : "Not covered by loaded records."}
+                  ? "Every sentence cites a record. Open it to check."
+                  : "No answer from the loaded records."}
               {typeof result.dropped === "number" && result.dropped > 0
                 ? ` ${result.dropped} sentence(s) dropped for missing citations.`
                 : ""}

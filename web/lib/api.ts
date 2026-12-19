@@ -1,13 +1,7 @@
 import type { AgentResponse, AskResponse } from "./types";
 
-const base = () =>
-  (process.env.NEXT_PUBLIC_API_URL ?? "http://127.0.0.1:8000").replace(
-    /\/$/,
-    "",
-  );
-
 async function post<T>(path: string, question: string): Promise<T> {
-  const res = await fetch(`${base()}${path}`, {
+  const res = await fetch(path, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ question }),
@@ -24,9 +18,9 @@ async function post<T>(path: string, question: string): Promise<T> {
 }
 
 export function askQuestion(question: string) {
-  return post<AskResponse>("/ask", question);
+  return post<AskResponse>("/api/ask", question);
 }
 
 export function agentQuestion(question: string) {
-  return post<AgentResponse>("/agent", question);
+  return post<AgentResponse>("/api/agent", question);
 }

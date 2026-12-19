@@ -15,7 +15,7 @@ export type AskResponse = {
   text: string;
   covered: boolean;
   citations: Citation[];
-  filters: Filters;
+  filters?: Filters;
   dropped?: number;
   considered?: string[];
   refused?: boolean;
@@ -37,16 +37,13 @@ export type AgentResponse = AskResponse & {
   tokens?: number;
 };
 
-export type EvalMetrics = Record<
-  string,
-  { value: number; baseline: number; delta_pp: number }
->;
-
 export type EvalLast = {
-  run_at: string;
-  commit: string;
+  writer: string;
+  embedder: string;
+  records: number;
   questions: number;
-  passed: boolean;
-  metrics: EvalMetrics;
-  note?: string;
+  scores: { citation_precision: number; answer_supported: number; refusal_correct: number };
+  p95_ms: number;
+  cost_per_answer: { usd: number; paise: number } | null;
+  rows: { id: string; right: boolean }[];
 };

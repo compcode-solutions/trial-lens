@@ -39,6 +39,9 @@ class Filters:
 
 def plan(question: str, known_countries: list[str]) -> Filters:
     """`known_countries`: the country names the stored records use; only those can become a filter."""
+    if named := tuple(dict.fromkeys(x.upper() for x in _NCT.findall(question))):
+        # "Is NCT… recruiting in India yet?" asks about that record. Filtering on the rest would hide it when the answer is no.
+        return Filters(nct_ids=named)
     phases: list[str] = []
     for m in _PHASE.finditer(question):
         found = [_ROMAN[x.lower()] for x in re.findall(r"[1-4]|iv|i{1,3}", re.sub(r"phase|and|or", " ", m.group(1), flags=re.I), re.I)]
@@ -59,5 +62,14 @@ def plan(question: str, known_countries: list[str]) -> Filters:
         phases=tuple(dict.fromkeys(phases)),
         status=status,
         country=country,
-        nct_ids=tuple(dict.fromkeys(x.upper() for x in _NCT.findall(question))),
     )
+
+
+def topic(question: str, known_countries: list[str]) -> str:
+    """The question without the words the filters already used, so "recruiting" or "India" is not searched for again."""
+    out = _PHASE.sub(" ", question)
+    for pattern, _ in _STATUS:
+        out = re.sub(rf"\b(?:{pattern})\b", " ", out, flags=re.I)
+    for name in sorted({c.lower() for c in known_countries} | set(_ALIASES), key=len, reverse=True):
+        out = re.sub(rf"(?<!\w)(?<!new ){re.escape(name)}(?!\w)", " ", out, flags=re.I)
+    return re.sub(r"\bUS\b", " ", out)

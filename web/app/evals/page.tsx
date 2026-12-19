@@ -2,61 +2,47 @@ import fs from "fs";
 import path from "path";
 import type { EvalLast } from "@/lib/types";
 
-function loadEvals(): EvalLast | null {
-  const file = path.join(process.cwd(), "..", "evals", "last.json");
-  try {
-    return JSON.parse(fs.readFileSync(file, "utf8")) as EvalLast;
-  } catch {
-    return null;
-  }
-}
+// Read while the site is built, so the page always shows the scores of the commit it was built from.
+export const dynamic = "force-static";
 
-function label(key: string) {
-  return key.replace(/_/g, " ");
+function loadEvals(): EvalLast {
+  return JSON.parse(fs.readFileSync(path.join(process.cwd(), "..", "evals", "last.json"), "utf8")) as EvalLast;
 }
 
 export default function EvalsPage() {
-  const data = loadEvals();
+  const d = loadEvals();
+  const standIn = d.writer === "stand-in";
+  const tiles: [string, string, string][] = [
+    ["Citation precision", `${d.scores.citation_precision}%`, "cited records that fit the question"],
+    ["Answer supported", `${d.scores.answer_supported}%`, "answerable questions answered from a record that fits"],
+    ["Refusal correct", `${d.scores.refusal_correct}%`, "advice, attack and not-covered questions handled as they should be"],
+    ["p95 time", `${d.p95_ms} ms`, standIn ? "search and rules only, no model call" : "per question"],
+    ["Cost per answer", d.cost_per_answer ? `${d.cost_per_answer.paise} paise` : "not measured", standIn ? "no model has run yet" : "estimated from tokens"],
+  ];
 
   return (
     <div className="card">
-      <h2 style={{ marginTop: 0, fontSize: "1.1rem" }}>Last CI eval run</h2>
-      {!data ? (
-        <p className="meta">No evals/last.json yet. K-487 CI will write it.</p>
+      <h2 style={{ marginTop: 0, fontSize: "1.1rem" }}>Scores on {d.questions} frozen questions</h2>
+      <p className="meta">
+        {d.records.toLocaleString("en-IN")} records. {d.rows.filter((r) => r.right).length} of {d.questions} questions went as they should.
+      </p>
+      {standIn ? (
+        <p className="meta">
+          <strong>No language model has been scored yet.</strong> A stand-in writer cites every record it is shown, so
+          these numbers measure the search and the safety rules, not a model&apos;s writing.
+        </p>
       ) : (
-        <>
-          <p className="meta">
-            Run {data.run_at} · commit {data.commit} · {data.questions} questions
-            ·{" "}
-            <strong style={{ color: data.passed ? "#1a6b3c" : "var(--danger)" }}>
-              {data.passed ? "passed" : "failed"}
-            </strong>
-          </p>
-          {data.note ? <p className="meta">{data.note}</p> : null}
-          <div className="metrics" style={{ marginTop: "1rem" }}>
-            {Object.entries(data.metrics).map(([key, m]) => (
-              <div key={key} className="metric">
-                <span>{label(key)}</span>
-                <strong>
-                  {key.includes("latency")
-                    ? `${m.value} ms`
-                    : key.includes("inr")
-                      ? `₹${m.value}`
-                      : key.includes("rate") ||
-                          key.includes("precision") ||
-                          key.includes("correctness")
-                        ? `${(m.value * 100).toFixed(0)}%`
-                        : m.value}
-                </strong>
-                <span>
-                  vs baseline {m.delta_pp >= 0 ? "+" : ""}
-                  {m.delta_pp} pp
-                </span>
-              </div>
-            ))}
-          </div>
-        </>
+        <p className="meta">Model: {d.writer}.</p>
       )}
+      <div className="metrics" style={{ marginTop: "1rem" }}>
+        {tiles.map(([name, value, what]) => (
+          <div key={name} className="metric">
+            <span>{name}</span>
+            <strong>{value}</strong>
+            <span>{what}</span>
+          </div>
+        ))}
+      </div>
     </div>
   );
 }
