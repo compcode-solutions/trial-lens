@@ -43,7 +43,9 @@ services:
       ASK_DAILY_PER_VISITOR: ${ASK_DAILY_PER_VISITOR:-40}
       ASK_DAILY_TOTAL: ${ASK_DAILY_TOTAL:-300}
     mem_limit: 512m
-    networks: [inside]
+    # `web` is also on the shared network, where other apps answer to the name "api".
+    networks:
+      inside: { aliases: [triallens-api] }
 
   web:
     build:

@@ -6,7 +6,7 @@ RUN npm ci
 COPY web ./
 COPY evals/last.json /srv/evals/last.json
 # Read while the site is built, not when it runs.
-ARG API_URL=http://api:8000
+ARG API_URL=http://triallens-api:8000
 RUN API_URL=$API_URL npm run build && chmod -R a+rX .next
 
 FROM node:22-slim
