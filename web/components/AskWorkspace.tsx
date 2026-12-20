@@ -12,10 +12,11 @@ type Mode = "ask" | "agent";
 const samples: [string, string][] = [
   ["Example: lecanemab", "Which trials test lecanemab?"],
   ["Example: India", "Which phase 3 trials for type 2 diabetes are recruiting in India?"],
+  ["Example: not covered", "Which trials treat dengue fever?"],
   ["Example: advice", "Should I join a diabetes trial?"],
 ];
 
-export function AskWorkspace() {
+export function AskWorkspace({ records, day }: { records: string; day: string }) {
   const [mode, setMode] = useState<Mode>("ask");
   const [question, setQuestion] = useState(samples[0][1]);
   const [loading, setLoading] = useState(false);
@@ -48,8 +49,10 @@ export function AskWorkspace() {
     <>
       <div className="card">
         <p className="meta" style={{ marginTop: 0 }}>
-          Ask questions about public clinical trial records. Answers cite NCT
-          ids only; this is not medical advice.
+          Ask about a saved sample of {records} public records from{" "}
+          <a href="https://clinicaltrials.gov" target="_blank" rel="noopener noreferrer">ClinicalTrials.gov</a>{" "}
+          (type 2 diabetes, breast cancer, Alzheimer&apos;s), saved on {day}. It is not the whole registry, and this is
+          not medical advice.
         </p>
         <div className="row">
           <button
@@ -111,8 +114,8 @@ export function AskWorkspace() {
               {result.refused
                 ? "Not answered: it asks for advice."
                 : result.covered
-                  ? "Every sentence cites a record. Open it to check."
-                  : "No answer from the loaded records."}
+                  ? "Every sentence cites a record. Open it to check. These are the best fits, not always all of them."
+                  : "No answer in this saved sample. The full registry may have one."}
               {typeof result.dropped === "number" && result.dropped > 0
                 ? ` ${result.dropped} sentence(s) dropped for missing citations.`
                 : ""}

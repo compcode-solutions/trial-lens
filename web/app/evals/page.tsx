@@ -1,13 +1,6 @@
-import fs from "fs";
-import path from "path";
-import type { EvalLast } from "@/lib/types";
+import { loadEvals } from "@/lib/evals";
 
-// Read while the site is built, so the page always shows the scores of the commit it was built from.
 export const dynamic = "force-static";
-
-function loadEvals(): EvalLast {
-  return JSON.parse(fs.readFileSync(path.join(process.cwd(), "..", "evals", "last.json"), "utf8")) as EvalLast;
-}
 
 export default function EvalsPage() {
   const d = loadEvals();

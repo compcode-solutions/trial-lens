@@ -11,10 +11,10 @@ from psycopg.rows import dict_row
 
 from .llm import Embedder
 from .normalise import Trial, chunks, normalise
-from .plan import Filters, topic
+from .plan import Filters, affirmed, topic
 
 # Words that say "a question about trials", not what the trial is about. Postgres drops "the", "for" and the like itself.
-_ASKING = set("trial trials study studies studied studying test tests tested testing use uses used using look looks looking record records early currently open opened available people person patient patients participant participants adult adults treat treats treated treatment treatments measure measures show tell list find give compare compares many also still yet exist there".split())
+_ASKING = set("trial trials study studies studied studying test tests tested testing use uses used using look looks looking record records early currently open opened available people person patient patients participant participants adult adults treat treats treated cure cures treatment treatments measure measures show tell list find give compare compares many also still yet exist there".split())
 MIN_COVERAGE = 0.6  # share of the question's words, rare ones counting more, that a record must hold
 
 
@@ -67,7 +67,7 @@ class Store:
             self.conn.execute("DELETE FROM trials WHERE nct_id = %s", (t.nct_id,))
             # Eligibility text is left out of the word match: it names every illness that keeps someone out.
             self.conn.execute("INSERT INTO trials VALUES (%s, %s, %s, %s, to_tsvector('english', %s))", (t.nct_id, t.status, list(t.phases), json.dumps(asdict(t)),
-                "\n".join([t.title, *t.conditions, *t.interventions, t.summary, *t.outcomes])[:200_000]))
+                affirmed("\n".join([t.title, *t.conditions, *t.interventions, t.summary, *t.outcomes]))[:200_000]))
             with self.conn.cursor() as cur:
                 cur.executemany("INSERT INTO trial_countries VALUES (%s, %s, %s)", [(t.nct_id, c, list(s)) for c, s in t.countries.items()])
                 cur.executemany("INSERT INTO chunks VALUES (%s, %s, %s, %s, %s::vector)",
