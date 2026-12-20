@@ -1,0 +1,69 @@
+# TrialLens behind Traefik on one server (hub spec 225 R8). From the repository root:
+#
+#   docker compose -f deploy/compose.prod.yml -p trial-lens --env-file <trial-lens.env> up -d --build
+#
+# In the env file (never in git): DB_PASSWORD, LLM_BASE_URL, LLM_API_KEY, LLM_MODEL, and LLM_PROVIDER if it is not "openai".
+# Only `web` joins the public network. The API trusts X-Real-IP, which Traefik writes itself, so it stays inside.
+networks:
+  inside:
+  coolify:
+    external: true
+
+volumes:
+  trial-lens-db:
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: trials
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD}
+      POSTGRES_DB: trials
+    volumes: ["trial-lens-db:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U trials"]
+      interval: 5s
+      retries: 20
+    mem_limit: 512m
+    networks: [inside]
+
+  api:
+    build:
+      context: ..
+    restart: unless-stopped
+    depends_on:
+      db: { condition: service_healthy }
+    environment:
+      DATABASE_URL: postgresql://trials:${DB_PASSWORD}@db:5432/trials
+      LLM_BASE_URL: ${LLM_BASE_URL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-}
+      LLM_PROVIDER: ${LLM_PROVIDER:-openai}
+      ASK_DAILY_PER_VISITOR: ${ASK_DAILY_PER_VISITOR:-40}
+      ASK_DAILY_TOTAL: ${ASK_DAILY_TOTAL:-300}
+    mem_limit: 512m
+    networks: [inside]
+
+  web:
+    build:
+      context: ..
+      dockerfile: deploy/web.Dockerfile
+    restart: unless-stopped
+    depends_on:
+      api: { condition: service_healthy }
+    mem_limit: 256m
+    networks: [inside, coolify]
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=coolify
+      - traefik.http.routers.triallens.rule=Host(`${TRIALS_HOST:-trials.compcodesolutions.com}`)
+      - traefik.http.routers.triallens.entrypoints=https
+      - traefik.http.routers.triallens.tls=true
+      - traefik.http.routers.triallens.tls.certresolver=letsencrypt
+      - traefik.http.routers.triallens-http.rule=Host(`${TRIALS_HOST:-trials.compcodesolutions.com}`)
+      - traefik.http.routers.triallens-http.entrypoints=http
+      - traefik.http.routers.triallens-http.middlewares=triallens-https
+      - traefik.http.middlewares.triallens-https.redirectscheme.scheme=https
+      - traefik.http.services.triallens.loadbalancer.server.port=3000
+      - coolify.managed=false

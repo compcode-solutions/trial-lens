@@ -72,6 +72,10 @@ The browser calls this site only; Next passes `/api/ask` and `/api/agent` on to 
 | `LLM_PROVIDER` | `openai` (default) or `anthropic` (Anthropic's own format; base URL without `/v1`) |
 | `EMBED_BASE_URL`, `EMBED_API_KEY`, `EMBED_MODEL`, `EMBED_DIM`, `EMBED_MIN_SCORE` | the embedding model; without them a word-hashing stand-in is used, which matches words, not meaning |
 
+## The live demo (`deploy/`)
+
+Docker Compose behind Traefik: Postgres, the API and the pages; only the pages are reachable from outside. The saved records are loaded at the first start. `ASK_DAILY_PER_VISITOR` and `ASK_DAILY_TOTAL` cap the questions a day (40 and 300 there, no cap when unset), so strangers cannot run up the model's bill. The count is kept in memory; no address is stored.
+
 ## How this would run on AWS, and why (`infra/aws/`, never applied)
 
 A design written as Terraform. CI checks its format and validates it against the provider's schema; that does not prove it would deploy. No AWS account was used.
@@ -107,7 +111,7 @@ CloudFront, S3, logs and traffic are left out: small at this size, not measured.
 - HTTPS inside too: today CloudFront talks to the load balancer over plain HTTP, which is fine for public records and not for patient data.
 - The model is reached over a private link under a signed data agreement, or runs in the client's own account. No record leaves the network otherwise.
 - An audit row for every answer that cannot be changed: who asked, which records and versions were used, the model, the words shown. Validation documents for a GxP setting are work of their own, not a switch.
-- Sign-in, roles and a request limit. The public demo has none of them in this design.
+- Sign-in and roles. The daily question cap counts inside one process, so with several copies it would move to the database or to AWS WAF.
 
 ## Limits
 
