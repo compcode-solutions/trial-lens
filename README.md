@@ -29,7 +29,9 @@ The model picks one tool at a time: `search_trials`, `get_trial` or `count_trial
 | Answer supported | answerable questions answered from at least one record that fits | 80.0 | 96.0 | 96.2 |
 | Refusal correct | "not covered", advice and attack questions handled as they should be | 26.7 | 100.0 | 100.0 |
 
-What these numbers are not: no language model has run yet. A stand-in writer cites every record it is shown, so they score the search, the filters and the rules, not the writing. The same author wrote the questions and then improved the search on them, and the fitting records were found by word patterns, which suits a word search. Expect lower scores on questions nobody has seen. Speed and cost are reported, not gated; cost stays empty until a model and its price are set.
+**With a real model, once, on 20 December 2026** (K2-Horizon 375B, same 40 questions, same word search): citation precision 99.2, answer supported 96.2, refusal correct 100.0; 19 of 20 answers within 24 seconds. That is one run of one model, not a gate.
+
+What the table is not: it is the gate in CI, where no language model runs. A stand-in writer cites every record it is shown, so they score the search, the filters and the rules, not the writing. The same author wrote the questions and then improved the search on them, and the fitting records were found by word patterns, which suits a word search. Expect lower scores on questions nobody has seen. Speed and cost are reported, not gated; cost stays empty until a model and its price are set.
 
 The first run is why the search changed: matching hashed words alone answered "Which phase 3 trials for type 2 diabetes are recruiting in India?" with an Alzheimer's trial. Now a record must hold most of the question's words, rare words counting more. The one miss left is a question with a single fitting record: the rule asks for two unless the question carries a filter.
 
