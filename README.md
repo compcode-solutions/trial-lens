@@ -29,7 +29,9 @@ The model picks one tool at a time: `search_trials`, `get_trial` or `count_trial
 | Answer supported | answerable questions answered from at least one record that fits | 80.0 | 96.0 | 96.2 |
 | Refusal correct | "not covered", advice and attack questions handled as they should be | 26.7 | 100.0 | 100.0 |
 
-What these numbers are not: no language model has run yet. A stand-in writer cites every record it is shown, so they score the search, the filters and the rules, not the writing. The same author wrote the questions and then improved the search on them, and the fitting records were found by word patterns, which suits a word search. Expect lower scores on questions nobody has seen. Speed and cost are reported, not gated; cost stays empty until a model and its price are set.
+**With a real model, once, on 20 December 2026** (K2-Horizon 375B, same 40 questions, same word search): citation precision 99.2, answer supported 96.2, refusal correct 100.0; 19 of 20 answers within 24 seconds. That is one run of one model, not a gate.
+
+What the table is not: it is the gate in CI, where no language model runs. A stand-in writer cites every record it is shown, so they score the search, the filters and the rules, not the writing. The same author wrote the questions and then improved the search on them, and the fitting records were found by word patterns, which suits a word search. Expect lower scores on questions nobody has seen. Speed and cost are reported, not gated; cost stays empty until a model and its price are set.
 
 The first run is why the search changed: matching hashed words alone answered "Which phase 3 trials for type 2 diabetes are recruiting in India?" with an Alzheimer's trial. Now a record must hold most of the question's words, rare words counting more. The one miss left is a question with a single fitting record: the rule asks for two unless the question carries a filter.
 
@@ -72,6 +74,10 @@ The browser calls this site only; Next passes `/api/ask` and `/api/agent` on to 
 | `LLM_PROVIDER` | `openai` (default) or `anthropic` (Anthropic's own format; base URL without `/v1`) |
 | `EMBED_BASE_URL`, `EMBED_API_KEY`, `EMBED_MODEL`, `EMBED_DIM`, `EMBED_MIN_SCORE` | the embedding model; without them a word-hashing stand-in is used, which matches words, not meaning |
 
+## The live demo (`deploy/`)
+
+Docker Compose behind Traefik: Postgres, the API and the pages; only the pages are reachable from outside. The saved records are loaded at the first start. `ASK_DAILY_PER_VISITOR` and `ASK_DAILY_TOTAL` cap the questions a day (40 and 300 there, no cap when unset), so strangers cannot run up the model's bill. The count is kept in memory; no address is stored.
+
 ## How this would run on AWS, and why (`infra/aws/`, never applied)
 
 A design written as Terraform. CI checks its format and validates it against the provider's schema; that does not prove it would deploy. No AWS account was used.
@@ -107,7 +113,7 @@ CloudFront, S3, logs and traffic are left out: small at this size, not measured.
 - HTTPS inside too: today CloudFront talks to the load balancer over plain HTTP, which is fine for public records and not for patient data.
 - The model is reached over a private link under a signed data agreement, or runs in the client's own account. No record leaves the network otherwise.
 - An audit row for every answer that cannot be changed: who asked, which records and versions were used, the model, the words shown. Validation documents for a GxP setting are work of their own, not a switch.
-- Sign-in, roles and a request limit. The public demo has none of them in this design.
+- Sign-in and roles. The daily question cap counts inside one process, so with several copies it would move to the database or to AWS WAF.
 
 ## Limits
 
