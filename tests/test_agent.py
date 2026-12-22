@@ -56,6 +56,13 @@ def test_only_records_the_tools_returned_can_be_cited(store):
     assert run("Is it open?", store, Script({"answer": f"Yes [{OPEN}]."})).text == NOT_COVERED
 
 
+def test_an_answer_that_names_its_records_without_brackets_is_shown(store):
+    a = run("Is it open?", store, Script(call("get_trial", nct_id=OPEN), {"answer": f"{OPEN} is recruiting in India."}))
+    assert (a.text, a.covered, a.dropped) == (f"{OPEN} is recruiting in India [{OPEN}].", True, 0)
+    assert [c["nct_id"] for c in a.citations] == [OPEN]
+    assert run("Is it open?", store, Script({"answer": f"{OPEN} is recruiting in India."})).text == NOT_COVERED  # no tool returned it
+
+
 def test_a_count_must_be_one_the_tool_returned(store):
     tools = Tools(store)
     n, _ = tools.call("count_trials", {"country": "India"})

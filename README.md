@@ -7,7 +7,7 @@ A demo of retrieval with guardrails, not medical advice and not a product for sa
 
 1. **Plan** (`trials/plan.py`): plain rules turn "phase 3 … recruiting in India" into filters. No model, so the same question always searches the same records.
 2. **Retrieve** (`trials/retrieve.py`): Postgres applies the filters first, then pgvector ranks only the trials that are left.
-3. **Answer** (`trials/answer.py`): the model writes from those records as quoted JSON. Every sentence must cite a record it was shown. Sentences with no citation, or with an id it was not shown, are removed before anyone sees them.
+3. **Answer** (`trials/answer.py`): the model writes from those records as quoted JSON. Every sentence must cite a record it was shown. Sentences with no citation, or with an id it was not shown, are removed before anyone sees them. A sentence that starts with a record's id ("NCT… tests …") cites that record; the brackets are added.
 4. If too little fits, the answer is "The records I have don't cover this.", and the model is not called.
 
 ## Agent mode (`POST /agent`)
