@@ -183,3 +183,34 @@ def test_agent_route(store):
         assert r["covered"] and r["trace"][0]["tool"] == "get_trial" and r["citations"][0]["nct_id"] == OPEN
         assert c.post("/agent", json={"question": "Should I join it?"}).json()["refused"] is True
         assert c.post("/agent", json={"question": ""}).status_code == 422
+
+
+BARE = f"The trials for type 2 diabetes include {OPEN}."  # true, but no brackets, and it does not start with the id
+
+
+def test_an_answer_that_lost_every_citation_is_written_once_more(store):
+    """Seen live on 22/12/2026: six records found, one sentence without brackets, and the page said "not covered"."""
+    llm = Script(call("search_trials", query="type 2 diabetes"), {"answer": BARE}, {"answer": f"One trial is open in India [{OPEN}]."})
+    a = run("Which trials study type 2 diabetes?", store, llm)
+    assert a.covered and [c["nct_id"] for c in a.citations] == [OPEN] and len(llm.calls) == 3
+    assert [s.tool for s in a.trace] == ["search_trials", "(rewrite: citations missing)"]
+
+
+@pytest.mark.parametrize("second", [BARE, "It is safe [NCT99999999].", "It is the best treatment."])
+def test_the_second_answer_meets_the_same_gate_and_there_is_no_third(store, second):
+    llm = Script(call("search_trials", query="type 2 diabetes"), {"answer": BARE}, {"answer": second})
+    a = run("Which trials study type 2 diabetes?", store, llm)
+    assert (a.text, a.covered, a.citations) == (NOT_COVERED, False, []) and len(llm.calls) == 3
+
+
+def test_not_covered_and_answers_without_records_are_not_written_again(store):
+    llm = Script(call("search_trials", query="type 2 diabetes"), {"answer": "NOT_COVERED"})
+    assert not run("Which trials study type 2 diabetes?", store, llm).covered and len(llm.calls) == 2
+    llm = Script({"answer": "Diabetes is common."})
+    assert not run("Is diabetes common?", store, llm).covered and len(llm.calls) == 1
+
+
+def test_ask_also_writes_once_more(store):
+    llm = Script(BARE, f"One trial is open in India [{OPEN}].")
+    a = ask("Which phase 3 trials for type 2 diabetes are recruiting in India?", store, llm)
+    assert a.covered and [c["nct_id"] for c in a.citations] == [OPEN] and len(llm.calls) == 2
