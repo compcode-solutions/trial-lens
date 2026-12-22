@@ -56,6 +56,21 @@ def test_only_records_the_tools_returned_can_be_cited(store):
     assert run("Is it open?", store, Script({"answer": f"Yes [{OPEN}]."})).text == NOT_COVERED
 
 
+def test_an_answer_that_names_its_records_without_brackets_is_shown(store):
+    a = run("Is it open?", store, Script(call("get_trial", nct_id=OPEN), {"answer": f"{OPEN} is recruiting in India."}))
+    assert (a.text, a.covered, a.dropped) == (f"{OPEN} is recruiting in India [{OPEN}].", True, 0)
+    assert [c["nct_id"] for c in a.citations] == [OPEN]
+    assert run("Is it open?", store, Script({"answer": f"{OPEN} is recruiting in India."})).text == NOT_COVERED  # no tool returned it
+
+
+def test_a_count_sentence_that_starts_with_an_id_is_not_vouched_for_by_it():
+    class Seen:
+        seen, counts = {OPEN: None}, {3}
+    assert finish(f"{OPEN} and 40 other trials are recruiting in India [count].", Seen())[0] == []
+    assert finish(f"{OPEN} is recruiting in India.", Seen())[0] == [f"{OPEN} is recruiting in India [{OPEN}]."]
+    assert finish(f"{OPEN} and 2 others are recruiting [{OPEN}] [count].", Seen())[0]  # bracketed: unchanged from before
+
+
 def test_a_count_must_be_one_the_tool_returned(store):
     tools = Tools(store)
     n, _ = tools.call("count_trials", {"country": "India"})

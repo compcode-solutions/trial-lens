@@ -158,7 +158,8 @@ def finish(text: str, tools: Tools) -> tuple[list[str], list[str], int]:
             else:
                 dropped += 1
             continue
-        k, i, d = keep_cited(_COUNT.sub("", s), set(tools.seen))
+        # A sentence the model marked as a count is not vouched for by the id it starts with: "NCT… and 40 others [count]".
+        k, i, d = keep_cited(_COUNT.sub("", s), set(tools.seen), subject=not _COUNT.search(s))
         kept, dropped = kept + k, dropped + d
         ids += [x for x in i if x not in ids]
     return kept, ids, dropped

@@ -24,6 +24,8 @@ Rules:
 
 _CITE = re.compile(r"\[\s*(NCT\d{8}(?:\s*[,;]\s*NCT\d{8})*)\s*\]", re.I)
 _ID = re.compile(r"NCT\d{8}", re.I)
+# "NCT01234567 tests drug A." names its record as the subject. A real model writes this in about one answer in three.
+_SUBJECT = re.compile(r"\W*NCT\d{8}\b", re.I)
 # A full stop that does not end a sentence. Splitting "drug A vs. Placebo [NCT…]" there would show half a claim.
 # After "[NCT…]." a new sentence starts whatever its first letter is: else an uncited "5 are safe." rides along. "!" and "?" always end one.
 _ABBR = "".join(rf"(?<!\b(?i:{a}))" for a in (r"vs\.", r"e\.g\.", r"i\.e\.", r"dr\.", r"no\.", r"st\.", r"ca\.", r"approx\.", r"u\.s\.", r"u\.k\."))
@@ -56,15 +58,21 @@ def split_sentences(text: str) -> list[str]:
     return out
 
 
-def keep_cited(text: str, allowed: set[str]) -> tuple[list[str], list[str], int]:
+def keep_cited(text: str, allowed: set[str], subject: bool = True) -> tuple[list[str], list[str], int]:
     """(sentences to show, ids they cite in order, how many were dropped). One unknown id drops the sentence:
-    a claim resting on a record we never showed the model is a claim it made up."""
+    a claim resting on a record we never showed the model is a claim it made up. A sentence with no bracketed id
+    that starts with an id rests on the records it names: they are held to the same rule, and the brackets are added.
+    subject=False turns that off: the agent's [count] sentences, whose numbers no record can vouch for."""
     kept: list[str] = []
     ids: list[str] = []
     dropped = 0
     for s in split_sentences(text):
         cited = [i.upper() for group in _CITE.findall(s) for i in _ID.findall(group)]
-        named = {i.upper() for i in _ID.findall(s)}
+        names = list(dict.fromkeys(i.upper() for i in _ID.findall(s)))
+        named = set(names)
+        if subject and not cited and _SUBJECT.match(s) and re.search(r"[A-Za-z]{2}", _ID.sub("", s)):
+            cited = names
+            s = re.sub(r"\s*([.!?]*)$", lambda m: f" [{', '.join(names)}]{m.group(1)}", s, count=1)
         words = re.sub(r"\W+", "", _CITE.sub("", s))
         if not cited or not words or not named <= allowed:
             dropped += 1

@@ -201,6 +201,29 @@ def test_an_exclamation_mark_ends_a_sentence_too():
     assert keep_cited("It is open [NCT00000001]! join now.", {"NCT00000001"})[2] == 1
 
 
+def test_a_sentence_that_starts_with_a_record_id_cites_that_record():
+    """Seen live on 22/12/2026: K2-Horizon left the brackets out, every sentence was dropped, and the page said "not covered"."""
+    allowed = {"NCT07505095", "NCT04468659", "NCT06384573"}
+    text = ("Six trials test lecanemab. NCT07505095 evaluates different doses and is not yet recruiting. "
+            "NCT04468659 is the phase 3 AHEAD 3-45 study, and NCT06384573 is the DIAN-TU trial; both are active.")
+    assert keep_cited(text, allowed) == (
+        ["NCT07505095 evaluates different doses and is not yet recruiting [NCT07505095].",
+         "NCT04468659 is the phase 3 AHEAD 3-45 study, and NCT06384573 is the DIAN-TU trial; both are active [NCT04468659, NCT06384573]."],
+        ["NCT07505095", "NCT04468659", "NCT06384573"], 1)
+
+
+@pytest.mark.parametrize("s", [
+    "NCT00000009 tests drug A.",  # never shown to the model
+    "NCT00000001 tests drug A, unlike NCT00000009.",  # one of the two was never shown
+    "There are 12 trials, such as NCT00000001.",  # the id is an example, not what the count rests on
+    "It is the best treatment, see NCT00000001.",
+    "NCT00000001.",  # no claim
+    "NCT000000012 tests drug A.",  # not an id
+])
+def test_a_bare_id_does_not_open_the_gate(s):
+    assert keep_cited(s, {"NCT00000001"}) == ([], [], 1)
+
+
 def test_model_saying_not_covered(store):
     a = ask("Which type 2 diabetes trials measure HbA1c?", store, FakeLLM("NOT_COVERED"))
     assert (a.text, a.covered) == (NOT_COVERED, False)
