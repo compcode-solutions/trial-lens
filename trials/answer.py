@@ -22,6 +22,9 @@ Rules:
 - If the records do not answer the question, reply with exactly: NOT_COVERED
 - Be short: at most six sentences, plain words, no headings."""
 
+REWRITE = ("None of its sentences could be shown, because no sentence ended with the id of a record you were given. "
+           "Write it again from the same records: every sentence ends with its ids in square brackets, like [NCT01234567].")
+
 _CITE = re.compile(r"\[\s*(NCT\d{8}(?:\s*[,;]\s*NCT\d{8})*)\s*\]", re.I)
 _ID = re.compile(r"NCT\d{8}", re.I)
 # "NCT01234567 tests drug A." names its record as the subject. A real model writes this in about one answer in three.
@@ -82,6 +85,11 @@ def keep_cited(text: str, allowed: set[str], subject: bool = True) -> tuple[list
     return kept, ids, dropped
 
 
+def worth_a_rewrite(text: str, dropped: int) -> bool:
+    """True when the model did answer but nothing could be shown. "NOT_COVERED" is an answer in itself: it stands."""
+    return dropped > 0 and "NOT_COVERED" not in text and NOT_COVERED not in text
+
+
 def _records(hits: list[Hit]) -> str:
     rows = []
     for h in hits:
@@ -105,8 +113,12 @@ def ask(question: str, store: Store, llm: LLMClient, limit: int = 8) -> Answer:
     # the search ("phase 3, recruiting, India") and exactly one trial fits.
     if len(hits) < (1 if f.any else 2):
         return Answer(NOT_COVERED, False, [], f, considered=considered)
-    raw = llm.complete(SYSTEM, f"Question: {json.dumps(question, ensure_ascii=False)}\n\nRecords (JSON):\n{_records(hits)}")
+    prompt = f"Question: {json.dumps(question, ensure_ascii=False)}\n\nRecords (JSON):\n{_records(hits)}"
+    raw = llm.complete(SYSTEM, prompt)
     kept, ids, dropped = keep_cited(raw, set(considered))
+    if not kept and worth_a_rewrite(raw, dropped):
+        raw = llm.complete(SYSTEM, f"{prompt}\n\nYour answer: {json.dumps(raw[:4000], ensure_ascii=False)}\n{REWRITE}")
+        kept, ids, dropped = keep_cited(raw, set(considered))
     if not kept:
         return Answer(NOT_COVERED, False, [], f, dropped=dropped, considered=considered)
     by_id = {h.trial.nct_id: h.trial for h in hits}

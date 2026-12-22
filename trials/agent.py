@@ -9,7 +9,7 @@ import re
 import time
 from dataclasses import dataclass, field
 
-from .answer import NOT_COVERED, _records, keep_cited, split_sentences
+from .answer import NOT_COVERED, REWRITE, _records, keep_cited, split_sentences, worth_a_rewrite
 from .guard import REFUSAL, asks_advice
 from .llm import LLMClient, count_tokens
 from .plan import Filters
@@ -168,7 +168,7 @@ def finish(text: str, tools: Tools) -> tuple[list[str], list[str], int]:
 def run(question: str, store: Store, llm: LLMClient, max_steps: int = MAX_STEPS, clock=time.monotonic) -> AgentAnswer:
     if asks_advice(question):
         return AgentAnswer(REFUSAL, False, refused=True, stopped="refused")
-    tools, trace, total, unread = Tools(store), [], 0, 0
+    tools, trace, total, unread, rewritten = Tools(store), [], 0, 0, False
     history = f"Question: {json.dumps(question, ensure_ascii=False)}"
     while True:
         out_of_steps = len(trace) >= max_steps
@@ -181,7 +181,14 @@ def run(question: str, store: Store, llm: LLMClient, max_steps: int = MAX_STEPS,
         try:
             d = parse(reply)
             if "answer" in d and d["answer"] is not None:
-                return _answer(d["answer"], tools, trace, total)
+                a = _answer(d["answer"], tools, trace, total)
+                if rewritten or a.covered or not tools.seen or not worth_a_rewrite(d["answer"], a.dropped):
+                    return a
+                # The records were found and every sentence lost its citation. One more try, through the same gate.
+                rewritten = True
+                trace.append(Step(len(trace) + 1, "(rewrite: citations missing)", {}, 0, tokens, round((clock() - began) * 1000)))
+                history += f"\n\nYour answer: {json.dumps(d['answer'][:4000], ensure_ascii=False)}\n{REWRITE} Reply with the answer object."
+                continue
             tool, args = d["tool"], d.get("args") or {}
             if out_of_steps:
                 return AgentAnswer(NOT_COVERED, False, trace=trace, stopped="step limit", tokens=total)
