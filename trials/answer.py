@@ -58,10 +58,11 @@ def split_sentences(text: str) -> list[str]:
     return out
 
 
-def keep_cited(text: str, allowed: set[str]) -> tuple[list[str], list[str], int]:
+def keep_cited(text: str, allowed: set[str], subject: bool = True) -> tuple[list[str], list[str], int]:
     """(sentences to show, ids they cite in order, how many were dropped). One unknown id drops the sentence:
     a claim resting on a record we never showed the model is a claim it made up. A sentence with no bracketed id
-    that starts with an id rests on the records it names: they are held to the same rule, and the brackets are added."""
+    that starts with an id rests on the records it names: they are held to the same rule, and the brackets are added.
+    subject=False turns that off: the agent's [count] sentences, whose numbers no record can vouch for."""
     kept: list[str] = []
     ids: list[str] = []
     dropped = 0
@@ -69,7 +70,7 @@ def keep_cited(text: str, allowed: set[str]) -> tuple[list[str], list[str], int]
         cited = [i.upper() for group in _CITE.findall(s) for i in _ID.findall(group)]
         names = list(dict.fromkeys(i.upper() for i in _ID.findall(s)))
         named = set(names)
-        if not cited and _SUBJECT.match(s) and re.search(r"[A-Za-z]{2}", _ID.sub("", s)):
+        if subject and not cited and _SUBJECT.match(s) and re.search(r"[A-Za-z]{2}", _ID.sub("", s)):
             cited = names
             s = re.sub(r"\s*([.!?]*)$", lambda m: f" [{', '.join(names)}]{m.group(1)}", s, count=1)
         words = re.sub(r"\W+", "", _CITE.sub("", s))
