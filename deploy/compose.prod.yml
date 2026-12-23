@@ -4,6 +4,9 @@
 #
 # In the env file (never in git): DB_PASSWORD, LLM_BASE_URL, LLM_API_KEY, LLM_MODEL, and LLM_PROVIDER if it is not "openai".
 # Only `web` joins the public network. The API trusts X-Real-IP, which Traefik writes itself, so it stays inside.
+# The project name the server uses: a run without -p must not start a second copy under the folder name.
+name: trial-lens
+
 networks:
   inside:
   coolify:
