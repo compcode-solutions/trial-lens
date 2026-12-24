@@ -18,6 +18,12 @@ _ASKING = set("trial trials study studies studied studying test tests tested tes
 MIN_COVERAGE = 0.6  # share of the question's words, rare ones counting more, that a record must hold
 
 
+# One wording for a listed condition and for the one asked about: T2DM, "Type II" and "Type2" are type 2, and the
+# registry's own index says "Breast Neoplasms" for breast cancer.
+_SAME_WORDS = r"""regexp_replace(regexp_replace(regexp_replace({}, '\mT2DM?\M', 'type 2 diabetes', 'gi'),
+    '\mtype\s*(ii|2)\M', 'type 2', 'gi'), '\mneoplasms?\M', 'cancer', 'gi')"""
+
+
 class EmbedderMismatch(RuntimeError):
     """The stored vectors came from another embedding model; comparing them would give nonsense, not an error."""
 
@@ -93,8 +99,10 @@ class Store:
     def count_where(self, f: Filters, condition: str | None = None) -> int:
         where, args = _where(f)
         if condition:
-            # a plain substring of a listed condition; strpos, so % and _ in it mean themselves
-            where += " AND EXISTS (SELECT 1 FROM jsonb_array_elements_text(t.data->'conditions') x WHERE strpos(lower(x), lower(%s)) > 0)"
+            # Every word of it in one listed condition, in any order: the registry writes "Diabetes Mellitus, Type 2"
+            # as often as "Type 2 Diabetes", and a substring counted only the second.
+            where += f""" AND EXISTS (SELECT 1 FROM jsonb_array_elements_text(t.data->'conditions') x
+                WHERE to_tsvector('english', {_SAME_WORDS.format("x")}) @@ plainto_tsquery('english', {_SAME_WORDS.format("%s::text")}))"""
             args.append(condition)
         return self.conn.execute(f"SELECT count(*) FROM trials t WHERE {where}", args).fetchone()[0]
 

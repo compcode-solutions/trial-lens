@@ -83,6 +83,27 @@ def test_a_count_must_be_one_the_tool_returned(store):
     assert finish(f"There are {n}. [count]", tools)[0] and finish(f"{n}, all in India [count]", tools)[0]
 
 
+def test_a_count_finds_every_wording_of_the_condition(store, studies):
+    def listed(*conditions):
+        s = copy.deepcopy(studies[0])
+        s["protocolSection"]["conditionsModule"]["conditions"] = list(conditions)
+        return s
+    def count(asked, *conditions):
+        assert store.ingest([listed(*conditions)])["stored"] == 1
+        nct = studies[0]["protocolSection"]["identificationModule"]["nctId"]
+        return store.count_where(Filters(nct_ids=(nct,)), asked)
+    for wording in ("Type 2 Diabetes", "Diabetes Mellitus, Type 2", "Type 2 Diabetes Mellitus (T2DM)", "T2DM", "Type II Diabetes Mellitus",
+                    "Diabetes Mellitus, Type II", "Type2 Diabetes"):
+        for asked in ("type 2 diabetes", "T2D", "type II diabetes", "Diabetes Mellitus, Type 2" if "ellitus" in wording else "type 2 diabetes"):
+            assert count(asked, wording) == 1, (asked, wording)
+    for wording in ("Diabetes Mellitus, Type 1", "Diabetes", "Prediabetic State"):
+        assert count("type 2 diabetes", wording) == 0, wording
+    assert count("type 2 diabetes", "Diabetes Mellitus, Type 1", "Hepatitis Type 2") == 0  # the words must be in one condition
+    assert count("breast cancer", "Triple Negative Breast Neoplasms") == 1
+    assert count("Alzheimer's disease", "Alzheimer Disease") == 1
+    assert count("%", "Breast Cancer") == count("the", "Breast Cancer") == 0  # no word to look for is no match, not every record
+
+
 @pytest.mark.parametrize("bad", [
     call("delete_trials"), call("search_trials"), call("search_trials", query="x", sql="DROP TABLE trials"),
     call("search_trials", query="x", phases=["PHASE9"]), call("search_trials", query="x", status="open'; --"),
